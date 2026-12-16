@@ -1,0 +1,688 @@
+[
+{
+"ref": "met:256530",
+"g": "m",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 0,
+"modo": "objeto"
+},
+{
+"ref": "met:257825",
+"g": "m",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 1,
+"modo": "objeto"
+},
+{
+"ref": "met:259248",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_roma",
+"idx": 2,
+"modo": "objeto"
+},
+{
+"ref": "met:248314",
+"g": "m",
+"idade": "velho",
+"tags": [],
+"lote": "met_roma",
+"idx": 3,
+"modo": "objeto"
+},
+{
+"ref": "met:256758",
+"g": "f",
+"idade": "adulto",
+"tags": [],
+"lote": "met_roma",
+"idx": 4,
+"modo": "objeto"
+},
+{
+"ref": "met:248800",
+"g": "m",
+"idade": "velho",
+"tags": [],
+"lote": "met_roma",
+"idx": 5,
+"modo": "objeto"
+},
+{
+"ref": "met:251787",
+"g": "m",
+"idade": "velho",
+"tags": [],
+"lote": "met_roma",
+"idx": 6,
+"modo": "objeto"
+},
+{
+"ref": "met:252884",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_roma",
+"idx": 7,
+"modo": "objeto"
+},
+{
+"ref": "met:251061",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 9,
+"modo": "objeto"
+},
+{
+"ref": "met:248475",
+"g": "m",
+"idade": "velho",
+"tags": [
+"eru"
+],
+"lote": "met_roma",
+"idx": 10,
+"modo": "objeto"
+},
+{
+"ref": "met:257882",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_roma",
+"idx": 11,
+"modo": "objeto"
+},
+{
+"ref": "met:251040",
+"g": "m",
+"idade": "velho",
+"tags": [],
+"lote": "met_roma",
+"idx": 12,
+"modo": "objeto"
+},
+{
+"ref": "met:247990",
+"g": "m",
+"idade": "velho",
+"tags": [],
+"lote": "met_roma",
+"idx": 13,
+"modo": "objeto"
+},
+{
+"ref": "met:252919",
+"g": "f",
+"idade": "adulto",
+"tags": [
+"nob"
+],
+"lote": "met_roma",
+"idx": 15,
+"modo": "objeto"
+},
+{
+"ref": "met:246992",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_roma",
+"idx": 16,
+"modo": "objeto"
+},
+{
+"ref": "met:246997",
+"g": "f",
+"idade": "adulto",
+"tags": [
+"nob"
+],
+"lote": "met_roma",
+"idx": 17,
+"modo": "objeto"
+},
+{
+"ref": "met:248310",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 18,
+"modo": "objeto"
+},
+{
+"ref": "met:253592",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"sold"
+],
+"lote": "met_roma",
+"idx": 19,
+"modo": "objeto"
+},
+{
+"ref": "met:246984",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_roma",
+"idx": 21,
+"modo": "objeto"
+},
+{
+"ref": "met:248119",
+"g": "m",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 22,
+"modo": "objeto"
+},
+{
+"ref": "met:248783",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_roma",
+"idx": 23,
+"modo": "objeto"
+},
+{
+"ref": "met:251520",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"sold"
+],
+"lote": "met_roma",
+"idx": 24,
+"modo": "objeto"
+},
+{
+"ref": "met:249051",
+"g": "m",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 25,
+"modo": "objeto"
+},
+{
+"ref": "met:257433",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_roma",
+"idx": 27,
+"modo": "objeto"
+},
+{
+"ref": "met:255693",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"sold"
+],
+"lote": "met_roma",
+"idx": 28,
+"modo": "objeto"
+},
+{
+"ref": "met:250927",
+"g": "m",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 29,
+"modo": "objeto"
+},
+{
+"ref": "met:254639",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 30,
+"modo": "objeto"
+},
+{
+"ref": "met:248897",
+"g": "f",
+"idade": "adulto",
+"tags": [],
+"lote": "met_roma",
+"idx": 33,
+"modo": "objeto"
+},
+{
+"ref": "met:253386",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_roma",
+"idx": 36,
+"modo": "objeto"
+},
+{
+"ref": "met:250953",
+"g": "f",
+"idade": "adulto",
+"tags": [
+"nob"
+],
+"lote": "met_roma",
+"idx": 38,
+"modo": "objeto"
+},
+{
+"ref": "met:252887",
+"g": "m",
+"idade": "velho",
+"tags": [
+"eru"
+],
+"lote": "met_roma",
+"idx": 39,
+"modo": "objeto"
+},
+{
+"ref": "met:256431",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 40,
+"modo": "objeto"
+},
+{
+"ref": "met:256845",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 41,
+"modo": "objeto"
+},
+{
+"ref": "met:251114",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_roma",
+"idx": 42,
+"modo": "objeto"
+},
+{
+"ref": "met:253055",
+"g": "f",
+"idade": "adulto",
+"tags": [
+"rel"
+],
+"lote": "met_roma",
+"idx": 43,
+"modo": "objeto"
+},
+{
+"ref": "met:248895",
+"g": "m",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 44,
+"modo": "objeto"
+},
+{
+"ref": "met:250657",
+"g": "m",
+"idade": "velho",
+"tags": [],
+"lote": "met_roma",
+"idx": 45,
+"modo": "objeto"
+},
+{
+"ref": "met:247991",
+"g": "f",
+"idade": "adulto",
+"tags": [
+"rel"
+],
+"lote": "met_roma",
+"idx": 47,
+"modo": "objeto"
+},
+{
+"ref": "met:256778",
+"g": "f",
+"idade": "adulto",
+"tags": [],
+"lote": "met_roma",
+"idx": 48,
+"modo": "objeto"
+},
+{
+"ref": "met:251493",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"sold"
+],
+"lote": "met_roma",
+"idx": 49,
+"modo": "objeto"
+},
+{
+"ref": "met:255057",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 50,
+"modo": "objeto"
+},
+{
+"ref": "met:248701",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"sold"
+],
+"lote": "met_roma",
+"idx": 51,
+"modo": "objeto"
+},
+{
+"ref": "met:252953",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"nob"
+],
+"lote": "met_roma",
+"idx": 52,
+"modo": "objeto"
+},
+{
+"ref": "met:257603",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 55,
+"modo": "objeto"
+},
+{
+"ref": "met:248579",
+"g": "f",
+"idade": "jovem",
+"tags": [
+"nob"
+],
+"lote": "met_roma",
+"idx": 57,
+"modo": "objeto"
+},
+{
+"ref": "met:258540",
+"g": "m",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 58,
+"modo": "objeto"
+},
+{
+"ref": "met:248311",
+"g": "m",
+"idade": "crianca",
+"tags": [],
+"lote": "met_roma",
+"idx": 59,
+"modo": "objeto"
+},
+{
+"ref": "met:255422",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 60,
+"modo": "objeto"
+},
+{
+"ref": "met:248268",
+"g": "f",
+"idade": "adulto",
+"tags": [],
+"lote": "met_roma",
+"idx": 61,
+"modo": "objeto"
+},
+{
+"ref": "met:248751",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"sold"
+],
+"lote": "met_roma",
+"idx": 63,
+"modo": "objeto"
+},
+{
+"ref": "met:252470",
+"g": "m",
+"idade": "velho",
+"tags": [],
+"lote": "met_roma",
+"idx": 65,
+"modo": "objeto"
+},
+{
+"ref": "met:253379",
+"g": "m",
+"idade": "crianca",
+"tags": [],
+"lote": "met_roma",
+"idx": 66,
+"modo": "objeto"
+},
+{
+"ref": "met:251813",
+"g": "m",
+"idade": "crianca",
+"tags": [],
+"lote": "met_roma",
+"idx": 67,
+"modo": "objeto"
+},
+{
+"ref": "met:248852",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_roma",
+"idx": 68,
+"modo": "objeto"
+},
+{
+"ref": "met:248142",
+"g": "m",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 69,
+"modo": "objeto"
+},
+{
+"ref": "met:248467",
+"g": "m",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 70,
+"modo": "objeto"
+},
+{
+"ref": "met:255215",
+"g": "m",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 71,
+"modo": "objeto"
+},
+{
+"ref": "met:248803",
+"g": "m",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 74,
+"modo": "objeto"
+},
+{
+"ref": "met:249050",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_roma",
+"idx": 75,
+"modo": "objeto"
+},
+{
+"ref": "met:248117",
+"g": "m",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 77,
+"modo": "objeto"
+},
+{
+"ref": "met:251367",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"sold"
+],
+"lote": "met_roma",
+"idx": 78,
+"modo": "objeto"
+},
+{
+"ref": "met:248851",
+"g": "m",
+"idade": "jovem",
+"tags": [
+"nob"
+],
+"lote": "met_roma",
+"idx": 79,
+"modo": "objeto"
+},
+{
+"ref": "met:250675",
+"g": "m",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 82,
+"modo": "objeto"
+},
+{
+"ref": "met:245829",
+"g": "m",
+"idade": "velho",
+"tags": [
+"eru"
+],
+"lote": "met_roma",
+"idx": 87,
+"modo": "objeto"
+},
+{
+"ref": "met:251037",
+"g": "m",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 89,
+"modo": "objeto"
+},
+{
+"ref": "met:250701",
+"g": "f",
+"idade": "adulto",
+"tags": [],
+"lote": "met_roma",
+"idx": 91,
+"modo": "objeto"
+},
+{
+"ref": "met:248722",
+"g": "m",
+"idade": "velho",
+"tags": [],
+"lote": "met_roma",
+"idx": 92,
+"modo": "objeto"
+},
+{
+"ref": "met:251198",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_roma",
+"idx": 97,
+"modo": "objeto"
+},
+{
+"ref": "met:251350",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 101,
+"modo": "objeto"
+},
+{
+"ref": "met:248892",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"sold"
+],
+"lote": "met_roma",
+"idx": 104,
+"modo": "objeto"
+},
+{
+"ref": "met:251821",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_roma",
+"idx": 106,
+"modo": "objeto"
+},
+{
+"ref": "met:251411",
+"g": "m",
+"idade": "jovem",
+"tags": [],
+"lote": "met_roma",
+"idx": 108,
+"modo": "objeto"
+}
+]

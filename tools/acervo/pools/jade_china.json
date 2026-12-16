@@ -1,0 +1,95 @@
+[
+{
+"ref": "met:48939",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"nob"
+],
+"lote": "met_china",
+"idx": 7,
+"modo": "rosto"
+},
+{
+"ref": "met:854220",
+"g": "m",
+"idade": "velho",
+"tags": [
+"nob"
+],
+"lote": "met_china",
+"idx": 8,
+"modo": "rosto"
+},
+{
+"ref": "met:42558",
+"g": "m",
+"idade": "jovem",
+"tags": [
+"eru"
+],
+"lote": "met_china",
+"idx": 15,
+"modo": "rosto"
+},
+{
+"ref": "met:656430",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"nob"
+],
+"lote": "met_china",
+"idx": 6,
+"crop": [
+0.3,
+0.08,
+0.7,
+0.36
+]
+},
+{
+"ref": "met:36034",
+"g": "f",
+"idade": "adulto",
+"tags": [
+"nob"
+],
+"crop": [
+0.25,
+0.02,
+0.75,
+0.4
+],
+"lote": "met_mais",
+"idx": 218
+},
+{
+"ref": "met:51780",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"crop": [
+0.15,
+0.2,
+0.75,
+0.665
+],
+"lote": "met_mais",
+"idx": 222
+},
+{
+"ref": "met:48936",
+"g": "f",
+"idade": "adulto",
+"tags": [],
+"crop": [
+0.25,
+0.02,
+0.75,
+0.4
+],
+"lote": "met_mais",
+"idx": 223
+}
+]

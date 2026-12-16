@@ -1,0 +1,5313 @@
+{
+ "abertura_1812": {
+  "I": -23.3,
+  "I_fonte": -14.5,
+  "LRA": 20.3,
+  "TP": -7.1,
+  "TP_fonte": 1.7,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/04/Pyotr_Ilyich_Tchaikovsky_-_1812_overture.ogg/Pyotr_Ilyich_Tchaikovsky_-_1812_overture.ogg.mp3",
+  "bytes": 5143473,
+  "climax": 388.0,
+  "corte": [
+   420,
+   999.14
+  ],
+  "duracao": 579.14,
+  "entradas": [
+   16.0,
+   42.0,
+   114.0,
+   187.0,
+   212.5,
+   233.5,
+   269.0,
+   355.5,
+   381.0,
+   479.5,
+   524.0
+  ],
+  "ganho": 0.3,
+  "ganho_aplicado": -8.5,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pyotr_Ilyich_Tchaikovsky_-_1812_overture.ogg",
+  "titulo": "File:Pyotr Ilyich Tchaikovsky - 1812 overture.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Pyotr_Ilyich_Tchaikovsky_-_1812_overture.ogg"
+ },
+ "agua_hornpipe": {
+  "I": -23.1,
+  "I_fonte": -20.0,
+  "LRA": 10.6,
+  "TP": -5.4,
+  "TP_fonte": -2.7,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5c/Handel%27s_Water_Music_-_12._Alla_hornpipe_-_Chamber_Orchestra_-_United_States_Marine_Band.opus/Handel%27s_Water_Music_-_12._Alla_hornpipe_-_Chamber_Orchestra_-_United_States_Marine_Band.opus.mp3",
+  "bytes": 2399478,
+  "climax": 211.0,
+  "corte": [
+   0,
+   228.66
+  ],
+  "duracao": 228.66,
+  "entradas": [
+   45.0,
+   116.0,
+   167.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -3.0,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Handel%27s_Water_Music_-_12._Alla_hornpipe_-_Chamber_Orchestra_-_United_States_Marine_Band.opus",
+  "titulo": "File:Handel's Water Music - 12. Alla hornpipe - Chamber Orchestra - United States Marine Band.opus",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Handel%27s_Water_Music_-_12._Alla_hornpipe_-_Chamber_Orchestra_-_United_States_Marine_Band.opus"
+ },
+ "aida_triunfal": {
+  "I": -23.1,
+  "I_fonte": -20.3,
+  "LRA": 12.6,
+  "TP": -6.7,
+  "TP_fonte": -3.7,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/32/Triumphal_March_from_Aida.ogg/Triumphal_March_from_Aida.ogg.mp3",
+  "bytes": 3237731,
+  "climax": 270.5,
+  "corte": [
+   0,
+   307.6
+  ],
+  "duracao": 307.6,
+  "entradas": [
+   11.0,
+   71.5,
+   112.5,
+   142.0,
+   165.5,
+   262.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -2.7,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Triumphal_March_from_Aida.ogg",
+  "titulo": "File:Triumphal March from Aida.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Triumphal_March_from_Aida.ogg"
+ },
+ "aida_trompetes": {
+  "I": -23.1,
+  "I_fonte": -26.2,
+  "LRA": 5.0,
+  "TP": -6.5,
+  "TP_fonte": -8.3,
+  "baixado": "transcodificação do Commons (.mp3)",
+  "bytes": 514909,
+  "climax": 37.0,
+  "corte": [
+   0,
+   50.88
+  ],
+  "duracao": 50.88,
+  "entradas": [
+   20.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": 3.2,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Aida-Trompeten.ogg",
+  "titulo": "File:Aida-Trompeten.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Aida-Trompeten.ogg"
+ },
+ "aleluia": {
+  "I": -23.1,
+  "I_fonte": -16.5,
+  "LRA": 9.5,
+  "TP": -6.7,
+  "TP_fonte": -3.1,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5d/Handel_-_Messiah%2C_Part_2_%28Scherchen%29_-_45._Hallelujah.ogg/Handel_-_Messiah%2C_Part_2_%28Scherchen%29_-_45._Hallelujah.ogg.mp3",
+  "bytes": 1503393,
+  "climax": 128.0,
+  "corte": [
+   0,
+   201.01
+  ],
+  "duracao": 201.01,
+  "entradas": [
+   31.0,
+   51.5,
+   75.0,
+   106.0,
+   163.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -6.5,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Handel_-_Messiah,_Part_2_(Scherchen)_-_45._Hallelujah.ogg",
+  "titulo": "File:Handel - Messiah, Part 2 (Scherchen) - 45. Hallelujah.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Handel_-_Messiah%2C_Part_2_%28Scherchen%29_-_45._Hallelujah.ogg"
+ },
+ "anitra": {
+  "I": -23.0,
+  "I_fonte": -22.6,
+  "LRA": 15.7,
+  "TP": -2.6,
+  "TP_fonte": -2.0,
+  "baixado": "transcodificação do Commons (.mp3)",
+  "bytes": 2558627,
+  "climax": 189.0,
+  "corte": [
+   0,
+   239.69
+  ],
+  "duracao": 239.69,
+  "entradas": [
+   29.5,
+   54.0,
+   87.0,
+   142.0,
+   175.5
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -0.4,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Grieg,_Peer_Gynt_Suite_No._1,_Op._46_-_III._Anitra%27s_Dance.ogg",
+  "titulo": "File:Grieg, Peer Gynt Suite No. 1, Op. 46 - III. Anitra's Dance.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Grieg%2C_Peer_Gynt_Suite_No._1%2C_Op._46_-_III._Anitra%27s_Dance.ogg"
+ },
+ "argelina_preludio": {
+  "I": -23.2,
+  "I_fonte": -18.5,
+  "LRA": 17.7,
+  "TP": -2.0,
+  "TP_fonte": -1.0,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Camille_Saint-Sa%C3%ABns_-_Suite_Alg%C3%A9rienne%2C_I._Pr%C3%A9lude_%28en_vue_d%27Alger%29.flac",
+  "bytes": 1741349,
+  "climax": 82.5,
+  "corte": [
+   0,
+   229.08
+  ],
+  "duracao": 229.08,
+  "entradas": [
+   114.0,
+   157.0,
+   194.5
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -4.5,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Camille_Saint-Sa%C3%ABns_-_Suite_Alg%C3%A9rienne,_I._Pr%C3%A9lude_(en_vue_d%27Alger).flac",
+  "titulo": "File:Camille Saint-Saëns - Suite Algérienne, I. Prélude (en vue d'Alger).flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Camille_Saint-Sa%C3%ABns_-_Suite_Alg%C3%A9rienne%2C_I._Pr%C3%A9lude_%28en_vue_d%27Alger%29.flac"
+ },
+ "argelina_rapsodia": {
+  "I": -23.1,
+  "I_fonte": -19.5,
+  "LRA": 17.8,
+  "TP": -0.9,
+  "TP_fonte": -0.7,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Camille_Saint-Sa%C3%ABns_-_Suite_Alg%C3%A9rienne_II._Rapsodie_mauresque.flac",
+  "bytes": 2281366,
+  "climax": 273.5,
+  "corte": [
+   0,
+   295.72
+  ],
+  "duracao": 295.72,
+  "entradas": [
+   29.5,
+   71.0,
+   110.0,
+   142.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -3.5,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Camille_Saint-Sa%C3%ABns_-_Suite_Alg%C3%A9rienne_II._Rapsodie_mauresque.flac",
+  "titulo": "File:Camille Saint-Saëns - Suite Algérienne II. Rapsodie mauresque.flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Camille_Saint-Sa%C3%ABns_-_Suite_Alg%C3%A9rienne_II._Rapsodie_mauresque.flac"
+ },
+ "argelina_reverie": {
+  "I": -24.0,
+  "I_fonte": -23.5,
+  "LRA": 17.2,
+  "TP": -1.1,
+  "TP_fonte": -3.5,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/5/59/Camille_Saint-Sa%C3%ABns_-_Suite_Alg%C3%A9rienne%2C_III._R%C3%AAverie_du_soir_%28%C3%A0_Blida%29.flac",
+  "bytes": 2379559,
+  "climax": 217.5,
+  "corte": [
+   0,
+   301.2
+  ],
+  "duracao": 301.2,
+  "entradas": [
+   20.5,
+   58.0,
+   86.5,
+   107.0,
+   215.0,
+   241.0
+  ],
+  "ganho": 1.0,
+  "ganho_aplicado": -0.4,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Camille_Saint-Sa%C3%ABns_-_Suite_Alg%C3%A9rienne,_III._R%C3%AAverie_du_soir_(%C3%A0_Blida).flac",
+  "titulo": "File:Camille Saint-Saëns - Suite Algérienne, III. Rêverie du soir (à Blida).flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Camille_Saint-Sa%C3%ABns_-_Suite_Alg%C3%A9rienne%2C_III._R%C3%AAverie_du_soir_%28%C3%A0_Blida%29.flac"
+ },
+ "baba_yaga": {
+  "I": -23.2,
+  "I_fonte": -23.1,
+  "LRA": 19.9,
+  "TP": -2.0,
+  "TP_fonte": -2.1,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0d/Skidmore_College_Orchestra_-_14_-_IX_La_Cabane_sur_des_pattes_de_poule_Allegro_con_brio_feroce_An.ogg/Skidmore_College_Orchestra_-_14_-_IX_La_Cabane_sur_des_pattes_de_poule_Allegro_con_brio_feroce_An.ogg.mp3",
+  "bytes": 2239767,
+  "climax": 19.0,
+  "corte": [
+   0,
+   212.81
+  ],
+  "duracao": 212.81,
+  "entradas": [
+   14.5,
+   45.0,
+   73.5,
+   106.5,
+   148.0,
+   169.0
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": 0.1,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Skidmore_College_Orchestra_-_14_-_IX_La_Cabane_sur_des_pattes_de_poule_Allegro_con_brio_feroce_An.ogg",
+  "titulo": "File:Skidmore College Orchestra - 14 - IX La Cabane sur des pattes de poule Allegro con brio feroce An.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Skidmore_College_Orchestra_-_14_-_IX_La_Cabane_sur_des_pattes_de_poule_Allegro_con_brio_feroce_An.ogg"
+ },
+ "bacanal": {
+  "I": -23.1,
+  "I_fonte": -18.2,
+  "LRA": 19.2,
+  "TP": -3.9,
+  "TP_fonte": 0.3,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/2/23/Danse_Bacchanale_-_Concert_Band_-_United_States_Air_Force_Band.mp3",
+  "bytes": 4790648,
+  "climax": 415.0,
+  "corte": [
+   0,
+   446.9
+  ],
+  "duracao": 446.9,
+  "entradas": [
+   59.0,
+   128.0,
+   164.0,
+   193.5,
+   213.5,
+   234.5,
+   270.5,
+   310.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -4.8,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Danse_Bacchanale_-_Concert_Band_-_United_States_Air_Force_Band.mp3",
+  "titulo": "File:Danse Bacchanale - Concert Band - United States Air Force Band.mp3",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Danse_Bacchanale_-_Concert_Band_-_United_States_Air_Force_Band.mp3"
+ },
+ "beethoven5_i": {
+  "I": -23.0,
+  "I_fonte": -22.3,
+  "LRA": 16.5,
+  "TP": -4.6,
+  "TP_fonte": -4.1,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e6/Ludwig_van_Beethoven_-_symphony_no._5_in_c_minor%2C_op._67_-_i._allegro_con_brio.ogg/Ludwig_van_Beethoven_-_symphony_no._5_in_c_minor%2C_op._67_-_i._allegro_con_brio.ogg.mp3",
+  "bytes": 4608037,
+  "climax": 289.0,
+  "corte": [
+   0,
+   500.11
+  ],
+  "duracao": 500.11,
+  "entradas": [
+   21.5,
+   51.0,
+   101.5,
+   123.5,
+   152.5,
+   202.0,
+   239.0,
+   303.5,
+   350.0,
+   371.0,
+   413.5,
+   463.5
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -0.7,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_symphony_no._5_in_c_minor,_op._67_-_i._allegro_con_brio.ogg",
+  "titulo": "File:Ludwig van Beethoven - symphony no. 5 in c minor, op. 67 - i. allegro con brio.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ludwig_van_Beethoven_-_symphony_no._5_in_c_minor%2C_op._67_-_i._allegro_con_brio.ogg"
+ },
+ "borodin_estepes": {
+  "I": -23.1,
+  "I_fonte": -21.0,
+  "LRA": 22.5,
+  "TP": -2.2,
+  "TP_fonte": -0.6,
+  "bytes": 4497350,
+  "climax": 188.5,
+  "corte": [
+   0,
+   458.24
+  ],
+  "duracao": 458.24,
+  "entradas": [
+   17.5,
+   42.0,
+   81.5,
+   118.0,
+   151.0,
+   186.5,
+   237.0,
+   269.5,
+   314.0,
+   386.5,
+   406.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -2.0,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Alexander_Borodin_-_In_The_Steppes_Of_Central_Asia.ogg",
+  "titulo": "File:Alexander Borodin - In The Steppes Of Central Asia.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Alexander_Borodin_-_In_The_Steppes_Of_Central_Asia.ogg"
+ },
+ "brahms4_andante": {
+  "I": -23.1,
+  "I_fonte": -19.1,
+  "LRA": 16.8,
+  "TP": -5.4,
+  "TP_fonte": -1.6,
+  "bytes": 6127223,
+  "climax": 641.0,
+  "corte": [
+   0,
+   674.18
+  ],
+  "duracao": 674.18,
+  "entradas": [
+   42.5,
+   64.5,
+   104.5,
+   131.0,
+   195.5,
+   219.0,
+   253.0,
+   286.0,
+   316.5,
+   412.0,
+   484.5,
+   507.0,
+   567.0,
+   617.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -3.9,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Brahms,_Symphony_No._4_in_E_Minor,_Op._98_-_II._Andante_Moderato.ogg",
+  "titulo": "File:Brahms, Symphony No. 4 in E Minor, Op. 98 - II. Andante Moderato.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Brahms%2C_Symphony_No._4_in_E_Minor%2C_Op._98_-_II._Andante_Moderato.ogg"
+ },
+ "brahms4_finale": {
+  "I": -23.2,
+  "I_fonte": -16.9,
+  "LRA": 19.0,
+  "TP": -6.0,
+  "TP_fonte": -0.7,
+  "baixado": "transcodificação do Commons (.mp3)",
+  "bytes": 3768279,
+  "climax": 366.5,
+  "corte": [
+   0,
+   420
+  ],
+  "duracao": 420.0,
+  "entradas": [
+   29.0,
+   59.0,
+   85.0,
+   115.5,
+   170.0,
+   217.5,
+   245.0,
+   278.0,
+   302.5,
+   332.5,
+   364.0
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -6.1,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Brahms,_Symphony_No._4_in_E_Minor,_Op._98_-_IV._Allegro_Energico_e_Passionato.ogg",
+  "titulo": "File:Brahms, Symphony No. 4 in E Minor, Op. 98 - IV. Allegro Energico e Passionato.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Brahms%2C_Symphony_No._4_in_E_Minor%2C_Op._98_-_IV._Allegro_Energico_e_Passionato.ogg"
+ },
+ "brian_boru": {
+  "I": -23.1,
+  "I_fonte": -32.9,
+  "LRA": 9.5,
+  "TP": -6.3,
+  "TP_fonte": -16.1,
+  "bytes": 1688079,
+  "climax": 98.5,
+  "corte": [
+   0,
+   146.93
+  ],
+  "duracao": 146.93,
+  "entradas": [],
+  "ganho": 0.1,
+  "ganho_aplicado": 9.9,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Brian_Boru%27s_March_-_U.S._Marine_Band.ogg",
+  "titulo": "File:Brian Boru's March - U.S. Marine Band.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Brian_Boru%27s_March_-_U.S._Marine_Band.ogg"
+ },
+ "bydlo": {
+  "I": -23.1,
+  "I_fonte": -25.2,
+  "LRA": 21.0,
+  "TP": -3.4,
+  "TP_fonte": -5.4,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f4/Skidmore_College_Orchestra_-_07_-_IV_Bydlo_Sempre_moderato_pesante.ogg/Skidmore_College_Orchestra_-_07_-_IV_Bydlo_Sempre_moderato_pesante.ogg.mp3",
+  "bytes": 1466842,
+  "climax": 84.5,
+  "corte": [
+   0,
+   140.61
+  ],
+  "duracao": 140.61,
+  "entradas": [
+   10.0,
+   46.0,
+   76.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": 2.2,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Skidmore_College_Orchestra_-_07_-_IV_Bydlo_Sempre_moderato_pesante.ogg",
+  "titulo": "File:Skidmore College Orchestra - 07 - IV Bydlo Sempre moderato pesante.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Skidmore_College_Orchestra_-_07_-_IV_Bydlo_Sempre_moderato_pesante.ogg"
+ },
+ "byrd_ave_verum": {
+  "I": -23.1,
+  "I_fonte": -19.4,
+  "LRA": 14.3,
+  "TP": -3.9,
+  "TP_fonte": -0.4,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/11/Byrd_-_Ave_Verum_Corpus_%28Stile_Antico%29.ogg/Byrd_-_Ave_Verum_Corpus_%28Stile_Antico%29.ogg.mp3",
+  "bytes": 2722915,
+  "climax": 131.5,
+  "corte": [
+   0,
+   258.23
+  ],
+  "duracao": 258.23,
+  "entradas": [
+   47.0,
+   72.5,
+   97.5,
+   126.0,
+   148.0,
+   185.0,
+   207.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -3.6,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Byrd_-_Ave_Verum_Corpus_(Stile_Antico).ogg",
+  "titulo": "File:Byrd - Ave Verum Corpus (Stile Antico).ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Byrd_-_Ave_Verum_Corpus_%28Stile_Antico%29.ogg"
+ },
+ "canto_hindu": {
+  "I": -25.0,
+  "I_fonte": -16.4,
+  "LRA": 8.9,
+  "TP": -5.6,
+  "TP_fonte": 1.1,
+  "baixado": "transcodificação do Commons (.mp3)",
+  "bytes": 1125417,
+  "climax": 15.5,
+  "corte": [
+   0,
+   170.64
+  ],
+  "duracao": 170.64,
+  "entradas": [
+   30.5,
+   59.5,
+   82.5,
+   104.0,
+   140.5
+  ],
+  "ganho": 2.0,
+  "ganho_aplicado": -6.6,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rimsky-Korsakov_-_Vasa_Prihoda_(1929)_Chant_Hindou.ogg",
+  "titulo": "File:Rimsky-Korsakov - Vasa Prihoda (1929) Chant Hindou.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Rimsky-Korsakov_-_Vasa_Prihoda_%281929%29_Chant_Hindou.ogg"
+ },
+ "carnaval_romano": {
+  "I": -23.1,
+  "I_fonte": -17.7,
+  "LRA": 21.4,
+  "TP": -3.6,
+  "TP_fonte": 0.9,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b2/Hector_Berlioz_-_roman_carnival_overture%2C_op._9.ogg/Hector_Berlioz_-_roman_carnival_overture%2C_op._9.ogg.mp3",
+  "bytes": 5551305,
+  "climax": 550.5,
+  "corte": [
+   0,
+   585.56
+  ],
+  "duracao": 585.56,
+  "entradas": [
+   53.5,
+   83.0,
+   103.0,
+   139.5,
+   187.5,
+   221.0,
+   248.5,
+   309.5,
+   360.5,
+   393.0,
+   419.0,
+   462.0,
+   499.0,
+   538.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -5.3,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Hector_Berlioz_-_roman_carnival_overture,_op._9.ogg",
+  "titulo": "File:Hector Berlioz - roman carnival overture, op. 9.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Hector_Berlioz_-_roman_carnival_overture%2C_op._9.ogg"
+ },
+ "catacumba": {
+  "I": -23.1,
+  "I_fonte": -16.1,
+  "LRA": 26.6,
+  "TP": -8.4,
+  "TP_fonte": -1.0,
+  "bytes": 3214303,
+  "climax": 283.0,
+  "corte": [
+   0,
+   379.68
+  ],
+  "duracao": 379.68,
+  "entradas": [],
+  "ganho": 0.1,
+  "ganho_aplicado": -6.9,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Respighi_Pines_near_a_catacomb.ogg",
+  "titulo": "File:Respighi Pines near a catacomb.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Respighi_Pines_near_a_catacomb.ogg"
+ },
+ "catacumbas": {
+  "I": -23.1,
+  "I_fonte": -15.6,
+  "LRA": 19.7,
+  "TP": -6.1,
+  "TP_fonte": 0.7,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/08/Modest_Mussorgsky_-_pictures_at_an_exhibition_-_viii._catacombae._sepulcrum_romanum_-_largo.ogg/Modest_Mussorgsky_-_pictures_at_an_exhibition_-_viii._catacombae._sepulcrum_romanum_-_largo.ogg.mp3",
+  "bytes": 1152999,
+  "climax": 80.5,
+  "corte": [
+   0,
+   113.19
+  ],
+  "duracao": 113.19,
+  "entradas": [
+   24.0,
+   54.5,
+   80.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -7.4,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Modest_Mussorgsky_-_pictures_at_an_exhibition_-_viii._catacombae._sepulcrum_romanum_-_largo.ogg",
+  "titulo": "File:Modest Mussorgsky - pictures at an exhibition - viii. catacombae. sepulcrum romanum - largo.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Modest_Mussorgsky_-_pictures_at_an_exhibition_-_viii._catacombae._sepulcrum_romanum_-_largo.ogg"
+ },
+ "cavalaria_ligeira": {
+  "I": -23.2,
+  "I_fonte": -18.9,
+  "LRA": 17.3,
+  "TP": -4.8,
+  "TP_fonte": -0.3,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/88/Overture_to_Light_Cavalry_-_U.S._Marine_Band.ogg/Overture_to_Light_Cavalry_-_U.S._Marine_Band.ogg.mp3",
+  "bytes": 4531372,
+  "climax": 402.0,
+  "corte": [
+   0,
+   419.1
+  ],
+  "duracao": 419.1,
+  "entradas": [
+   19.0,
+   49.5,
+   105.0,
+   148.0,
+   199.0,
+   225.0,
+   276.0,
+   301.0,
+   326.5,
+   363.0
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -4.1,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Overture_to_Light_Cavalry_-_U.S._Marine_Band.ogg",
+  "titulo": "File:Overture to Light Cavalry - U.S. Marine Band.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Overture_to_Light_Cavalry_-_U.S._Marine_Band.ogg"
+ },
+ "comediantes": {
+  "I": -23.2,
+  "I_fonte": -18.2,
+  "LRA": 18.6,
+  "TP": -4.4,
+  "TP_fonte": 0.2,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9d/Three_Dances_from_the_Bartered_Bride_-_III._Dance_of_the_Comedians_-_U.S._Marine_Band.ogg/Three_Dances_from_the_Bartered_Bride_-_III._Dance_of_the_Comedians_-_U.S._Marine_Band.ogg.mp3",
+  "bytes": 2688626,
+  "climax": 229.0,
+  "corte": [
+   0,
+   251.02
+  ],
+  "duracao": 251.02,
+  "entradas": [
+   20.0,
+   56.5,
+   81.0,
+   135.5,
+   164.0,
+   190.5
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -4.8,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Three_Dances_from_the_Bartered_Bride_-_III._Dance_of_the_Comedians_-_U.S._Marine_Band.ogg",
+  "titulo": "File:Three Dances from the Bartered Bride - III. Dance of the Comedians - U.S. Marine Band.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Three_Dances_from_the_Bartered_Bride_-_III._Dance_of_the_Comedians_-_U.S._Marine_Band.ogg"
+ },
+ "confutatis": {
+  "I": -23.1,
+  "I_fonte": -21.2,
+  "LRA": 19.8,
+  "TP": -3.8,
+  "TP_fonte": -4.8,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a9/Mozart_-_Requiem_%28Krips%29_-_VII._Confutatis.flac/Mozart_-_Requiem_%28Krips%29_-_VII._Confutatis.flac.mp3",
+  "bytes": 1375702,
+  "climax": 44.5,
+  "corte": [
+   0,
+   185.0
+  ],
+  "duracao": 185.0,
+  "entradas": [
+   27.0,
+   88.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -1.8,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mozart_-_Requiem_(Krips)_-_VII._Confutatis.flac",
+  "titulo": "File:Mozart - Requiem (Krips) - VII. Confutatis.flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Mozart_-_Requiem_%28Krips%29_-_VII._Confutatis.flac"
+ },
+ "coriolano": {
+  "I": -23.2,
+  "I_fonte": -14.9,
+  "LRA": 19.6,
+  "TP": -8.3,
+  "TP_fonte": -1.0,
+  "bytes": 5099277,
+  "climax": 327.5,
+  "corte": [
+   0,
+   498.7
+  ],
+  "duracao": 498.7,
+  "entradas": [
+   17.0,
+   77.5,
+   110.0,
+   161.5,
+   202.0,
+   274.5,
+   299.5,
+   362.5,
+   398.0
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -8.1,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Beethoven_-_Coriolan_Overture,_Op._62_(Musopen_Symphony).flac",
+  "titulo": "File:Beethoven - Coriolan Overture, Op. 62 (Musopen Symphony).flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Beethoven_-_Coriolan_Overture%2C_Op._62_%28Musopen_Symphony%29.flac"
+ },
+ "cum_mortuis": {
+  "I": -24.0,
+  "I_fonte": -42.0,
+  "LRA": 10.2,
+  "TP": -8.9,
+  "TP_fonte": -26.8,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b5/Skidmore_College_Orchestra_-_13_-_Cum_mortuis_in_lingua_mortua_Andante_non_troppo_con_lamento.ogg/Skidmore_College_Orchestra_-_13_-_Cum_mortuis_in_lingua_mortua_Andante_non_troppo_con_lamento.ogg.mp3",
+  "bytes": 1232538,
+  "climax": 60.5,
+  "corte": [
+   0,
+   112.56
+  ],
+  "duracao": 112.56,
+  "entradas": [
+   32.0,
+   59.5,
+   80.5
+  ],
+  "ganho": 1.0,
+  "ganho_aplicado": 18.0,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Skidmore_College_Orchestra_-_13_-_Cum_mortuis_in_lingua_mortua_Andante_non_troppo_con_lamento.ogg",
+  "titulo": "File:Skidmore College Orchestra - 13 - Cum mortuis in lingua mortua Andante non troppo con lamento.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Skidmore_College_Orchestra_-_13_-_Cum_mortuis_in_lingua_mortua_Andante_non_troppo_con_lamento.ogg"
+ },
+ "danca_macabra": {
+  "I": -23.2,
+  "I_fonte": -17.5,
+  "LRA": 17.9,
+  "TP": -3.1,
+  "TP_fonte": -0.5,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8b/Saint-Sa%C3%ABns_-_Danse_macabre_%28Fourestier%2C_1953%29.flac/Saint-Sa%C3%ABns_-_Danse_macabre_%28Fourestier%2C_1953%29.flac.mp3",
+  "bytes": 3253378,
+  "climax": 241.0,
+  "corte": [
+   0,
+   439.04
+  ],
+  "duracao": 439.04,
+  "entradas": [
+   18.5,
+   75.0,
+   110.5,
+   159.0,
+   273.0,
+   304.0,
+   331.0,
+   355.0,
+   405.0
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -5.5,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Saint-Sa%C3%ABns_-_Danse_macabre_(Fourestier,_1953).flac",
+  "titulo": "File:Saint-Saëns - Danse macabre (Fourestier, 1953).flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Saint-Sa%C3%ABns_-_Danse_macabre_%28Fourestier%2C_1953%29.flac"
+ },
+ "danca_persa": {
+  "I": -23.2,
+  "I_fonte": -29.1,
+  "LRA": 7.1,
+  "TP": -6.8,
+  "TP_fonte": -15.4,
+  "baixado": "transcodificação do Commons (.mp3)",
+  "bytes": 2239446,
+  "climax": 158.5,
+  "corte": [
+   0,
+   268.24
+  ],
+  "duracao": 268.24,
+  "entradas": [
+   18.5,
+   38.5,
+   73.0,
+   93.0,
+   131.0,
+   157.0
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": 6.1,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:PDP-CH_-_Howard_Barlow_and_the_Firestone_Symphony_Orchestra_-_Khovanshchina_-_Persian_Dance_-_Modest_Mussorgsky_-_Vdisc-247b-vp677.flac",
+  "titulo": "File:PDP-CH - Howard Barlow and the Firestone Symphony Orchestra - Khovanshchina - Persian Dance - Modest Mussorgsky - Vdisc-247b-vp677.flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/PDP-CH_-_Howard_Barlow_and_the_Firestone_Symphony_Orchestra_-_Khovanshchina_-_Persian_Dance_-_Modest_Mussorgsky_-_Vdisc-247b-vp677.flac"
+ },
+ "danca_profana": {
+  "I": -23.1,
+  "I_fonte": -23.4,
+  "LRA": 14.9,
+  "TP": -1.8,
+  "TP_fonte": -2.0,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d8/Danse_Profane.ogg/Danse_Profane.ogg.mp3",
+  "bytes": 3846076,
+  "climax": 289.0,
+  "corte": [
+   0,
+   340.5
+  ],
+  "duracao": 340.5,
+  "entradas": [
+   31.0,
+   107.0,
+   136.5,
+   164.0,
+   193.0,
+   243.0,
+   277.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": 0.4,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Danse_Profane.ogg",
+  "titulo": "File:Danse Profane.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Danse_Profane.ogg"
+ },
+ "danca_sagrada": {
+  "I": -23.1,
+  "I_fonte": -28.1,
+  "LRA": 14.3,
+  "TP": -5.1,
+  "TP_fonte": -9.8,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b2/Danse_Sacr%C3%A9e.ogg/Danse_Sacr%C3%A9e.ogg.mp3",
+  "bytes": 3302855,
+  "climax": 89.0,
+  "corte": [
+   0,
+   290.16
+  ],
+  "duracao": 290.16,
+  "entradas": [
+   24.0,
+   51.0,
+   86.0,
+   125.0,
+   149.0,
+   191.5,
+   218.0,
+   240.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": 5.1,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Danse_Sacr%C3%A9e.ogg",
+  "titulo": "File:Danse Sacrée.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Danse_Sacr%C3%A9e.ogg"
+ },
+ "dies_irae": {
+  "I": -23.0,
+  "I_fonte": -24.0,
+  "LRA": 15.9,
+  "TP": -2.1,
+  "TP_fonte": -3.1,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f2/Dies.irae.ogg/Dies.irae.ogg.mp3",
+  "bytes": 4971780,
+  "climax": 374.0,
+  "corte": [
+   0,
+   434.02
+  ],
+  "duracao": 434.02,
+  "entradas": [
+   35.0,
+   56.5,
+   79.5,
+   104.5,
+   129.5,
+   168.5,
+   191.0,
+   213.5,
+   256.0,
+   303.0,
+   327.0,
+   349.0,
+   373.0,
+   400.0
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": 1.0,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dies.irae.ogg",
+  "titulo": "File:Dies.irae.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Dies.irae.ogg"
+ },
+ "dies_irae_krips": {
+  "I": -23.1,
+  "I_fonte": -15.4,
+  "LRA": 5.5,
+  "TP": -7.9,
+  "TP_fonte": -3.4,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d9/Mozart_-_Requiem_%28Krips%29_-_III._Dies_ir%C3%A6.flac/Mozart_-_Requiem_%28Krips%29_-_III._Dies_ir%C3%A6.flac.mp3",
+  "bytes": 839846,
+  "climax": 14.5,
+  "corte": [
+   0,
+   110.0
+  ],
+  "duracao": 110.0,
+  "entradas": [
+   47.5,
+   78.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -7.6,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mozart_-_Requiem_(Krips)_-_III._Dies_ir%C3%A6.flac",
+  "titulo": "File:Mozart - Requiem (Krips) - III. Dies iræ.flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Mozart_-_Requiem_%28Krips%29_-_III._Dies_ir%C3%A6.flac"
+ },
+ "digno_cordeiro": {
+  "I": -23.1,
+  "I_fonte": -18.1,
+  "LRA": 14.0,
+  "TP": -4.7,
+  "TP_fonte": -2.5,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/55/Handel_-_Messiah%2C_Part_3_%28Scherchen%29_-_54._Worthy_is_the_Lamb._Amen.ogg/Handel_-_Messiah%2C_Part_3_%28Scherchen%29_-_54._Worthy_is_the_Lamb._Amen.ogg.mp3",
+  "bytes": 4442287,
+  "climax": 222.0,
+  "corte": [
+   0,
+   606.91
+  ],
+  "duracao": 606.91,
+  "entradas": [
+   42.5,
+   68.0,
+   90.5,
+   113.0,
+   146.0,
+   200.5,
+   226.5,
+   270.5,
+   316.5,
+   360.0,
+   408.5,
+   552.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -4.9,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Handel_-_Messiah,_Part_3_(Scherchen)_-_54._Worthy_is_the_Lamb._Amen.ogg",
+  "titulo": "File:Handel - Messiah, Part 3 (Scherchen) - 54. Worthy is the Lamb. Amen.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Handel_-_Messiah%2C_Part_3_%28Scherchen%29_-_54._Worthy_is_the_Lamb._Amen.ogg"
+ },
+ "don_giovanni": {
+  "I": -23.0,
+  "I_fonte": -19.4,
+  "LRA": 21.4,
+  "TP": -5.8,
+  "TP_fonte": -2.0,
+  "baixado": "transcodificação do Commons (.mp3)",
+  "bytes": 1445765,
+  "climax": 0.0,
+  "corte": [
+   0,
+   136
+  ],
+  "duracao": 136.0,
+  "entradas": [
+   13.5,
+   72.0
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -3.6,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:W._A._Mozart_-_Don_Giovanni_-_01._Ouverture_(Josef_Krips,_Wiener_Staatsoper,_1955).ogg",
+  "titulo": "File:W. A. Mozart - Don Giovanni - 01. Ouverture (Josef Krips, Wiener Staatsoper, 1955).ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/W._A._Mozart_-_Don_Giovanni_-_01._Ouverture_%28Josef_Krips%2C_Wiener_Staatsoper%2C_1955%29.ogg"
+ },
+ "dvorak9_finale": {
+  "I": -23.1,
+  "I_fonte": -14.7,
+  "LRA": 22.2,
+  "TP": -6.6,
+  "TP_fonte": 0.8,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/17/Antonin_Dvorak_-_symphony_no._9_in_e_minor_%27from_the_new_world%27%2C_op._95_-_iv._allegro_con_fuoco.ogg/Antonin_Dvorak_-_symphony_no._9_in_e_minor_%27from_the_new_world%27%2C_op._95_-_iv._allegro_con_fuoco.ogg.mp3",
+  "bytes": 4774356,
+  "climax": 11.0,
+  "corte": [
+   0,
+   450
+  ],
+  "duracao": 450.0,
+  "entradas": [
+   10.5,
+   53.5,
+   75.0,
+   96.5,
+   140.5,
+   185.5,
+   228.0,
+   261.0,
+   292.0,
+   324.5,
+   349.0,
+   377.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -8.3,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Antonin_Dvorak_-_symphony_no._9_in_e_minor_%27from_the_new_world%27,_op._95_-_iv._allegro_con_fuoco.ogg",
+  "titulo": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - iv. allegro con fuoco.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Antonin_Dvorak_-_symphony_no._9_in_e_minor_%27from_the_new_world%27%2C_op._95_-_iv._allegro_con_fuoco.ogg"
+ },
+ "dvorak9_largo": {
+  "I": -25.6,
+  "I_fonte": -24.3,
+  "LRA": 17.5,
+  "TP": -0.8,
+  "TP_fonte": 0.2,
+  "bytes": 4477656,
+  "climax": 138.0,
+  "corte": [
+   0,
+   420
+  ],
+  "duracao": 420.0,
+  "entradas": [
+   12.0,
+   47.0,
+   71.5,
+   96.0,
+   117.0,
+   138.0,
+   232.5,
+   281.5,
+   334.0,
+   378.5
+  ],
+  "ganho": 2.6,
+  "ganho_aplicado": -1.2,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Antonin_Dvorak_-_symphony_no._9_in_e_minor_%27from_the_new_world%27,_op._95_-_ii._largo.ogg",
+  "titulo": "File:Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Antonin_Dvorak_-_symphony_no._9_in_e_minor_%27from_the_new_world%27%2C_op._95_-_ii._largo.ogg"
+ },
+ "egipcio_andante": {
+  "I": -24.5,
+  "I_fonte": -21.9,
+  "LRA": 16.8,
+  "TP": -0.8,
+  "TP_fonte": -1.3,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/5/56/Saint-Sa%C3%ABns_-_Concerto_pour_piano_n%C2%B05%2C_op.103_-_II._Andante_%28Magda_Tagliaferro%2C_Jean_Fournet_1954%29.flac",
+  "bytes": 3723905,
+  "climax": 381.5,
+  "corte": [
+   0,
+   480
+  ],
+  "duracao": 480.0,
+  "entradas": [
+   13.0,
+   61.0,
+   92.5,
+   126.5,
+   152.5,
+   174.0,
+   194.0,
+   233.5,
+   332.5,
+   366.5,
+   396.5,
+   432.5
+  ],
+  "ganho": 1.5,
+  "ganho_aplicado": -2.5,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Saint-Sa%C3%ABns_-_Concerto_pour_piano_n%C2%B05,_op.103_-_II._Andante_(Magda_Tagliaferro,_Jean_Fournet_1954).flac",
+  "titulo": "File:Saint-Saëns - Concerto pour piano n°5, op.103 - II. Andante (Magda Tagliaferro, Jean Fournet 1954).flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Saint-Sa%C3%ABns_-_Concerto_pour_piano_n%C2%B05%2C_op.103_-_II._Andante_%28Magda_Tagliaferro%2C_Jean_Fournet_1954%29.flac"
+ },
+ "eroica_funebre": {
+  "I": -23.1,
+  "I_fonte": -24.4,
+  "LRA": 16.1,
+  "TP": -2.3,
+  "TP_fonte": -3.8,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/14/Beethoven_SymphonyNo.3Eroica_LudwigVanBeethoven-SymphonyNo.3InEFlatMajorEroicaOp.55-02-MarciaFunebreAdagioAssai.ogg/Beethoven_SymphonyNo.3Eroica_LudwigVanBeethoven-SymphonyNo.3InEFlatMajorEroicaOp.55-02-MarciaFunebreAdagioAssai.ogg.mp3",
+  "bytes": 3355333,
+  "climax": 292.0,
+  "corte": [
+   0,
+   335
+  ],
+  "duracao": 335.0,
+  "entradas": [
+   8.0,
+   31.5,
+   52.5,
+   79.5,
+   106.0,
+   133.0,
+   159.0,
+   183.5,
+   211.5,
+   232.0,
+   267.0,
+   299.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": 1.4,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Beethoven_SymphonyNo.3Eroica_LudwigVanBeethoven-SymphonyNo.3InEFlatMajorEroicaOp.55-02-MarciaFunebreAdagioAssai.ogg",
+  "titulo": "File:Beethoven SymphonyNo.3Eroica LudwigVanBeethoven-SymphonyNo.3InEFlatMajorEroicaOp.55-02-MarciaFunebreAdagioAssai.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Beethoven_SymphonyNo.3Eroica_LudwigVanBeethoven-SymphonyNo.3InEFlatMajorEroicaOp.55-02-MarciaFunebreAdagioAssai.ogg"
+ },
+ "fackeltanz": {
+  "I": -23.1,
+  "I_fonte": -18.8,
+  "LRA": 14.8,
+  "TP": -5.1,
+  "TP_fonte": -1.2,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9d/Fackeltanz_No._1_in_B_flat_-_U.S._Marine_Band.ogg/Fackeltanz_No._1_in_B_flat_-_U.S._Marine_Band.ogg.mp3",
+  "bytes": 3822945,
+  "climax": 99.0,
+  "corte": [
+   0,
+   360
+  ],
+  "duracao": 360.0,
+  "entradas": [
+   29.5,
+   50.0,
+   83.5,
+   125.0,
+   155.5,
+   180.5,
+   205.0,
+   242.5,
+   278.5,
+   298.5,
+   329.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -4.2,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Fackeltanz_No._1_in_B_flat_-_U.S._Marine_Band.ogg",
+  "titulo": "File:Fackeltanz No. 1 in B flat - U.S. Marine Band.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Fackeltanz_No._1_in_B_flat_-_U.S._Marine_Band.ogg"
+ },
+ "faeton": {
+  "I": -23.1,
+  "I_fonte": -17.7,
+  "LRA": 17.5,
+  "TP": -2.7,
+  "TP_fonte": -0.6,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c0/Camille_Saint-Sa%C3%ABns_-_Pha%C3%A9ton.flac/Camille_Saint-Sa%C3%ABns_-_Pha%C3%A9ton.flac.mp3",
+  "bytes": 4310521,
+  "climax": 394.5,
+  "corte": [
+   0,
+   589.6
+  ],
+  "duracao": 589.6,
+  "entradas": [
+   11.5,
+   36.5,
+   75.5,
+   167.5,
+   220.0,
+   240.5,
+   261.5,
+   283.0,
+   367.0,
+   392.5,
+   437.0,
+   464.5,
+   491.0,
+   529.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -5.3,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Camille_Saint-Sa%C3%ABns_-_Pha%C3%A9ton.flac",
+  "titulo": "File:Camille Saint-Saëns - Phaéton.flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Camille_Saint-Sa%C3%ABns_-_Pha%C3%A9ton.flac"
+ },
+ "furiant": {
+  "I": -23.2,
+  "I_fonte": -17.9,
+  "LRA": 15.1,
+  "TP": -7.0,
+  "TP_fonte": -1.7,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/65/Three_Dances_from_the_Bartered_Bride_-_II._Furiant_-_U.S._Marine_Band.ogg/Three_Dances_from_the_Bartered_Bride_-_II._Furiant_-_U.S._Marine_Band.ogg.mp3",
+  "bytes": 1337799,
+  "climax": 107.5,
+  "corte": [
+   0,
+   126.12
+  ],
+  "duracao": 126.12,
+  "entradas": [
+   54.0,
+   79.0
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -5.1,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Three_Dances_from_the_Bartered_Bride_-_II._Furiant_-_U.S._Marine_Band.ogg",
+  "titulo": "File:Three Dances from the Bartered Bride - II. Furiant - U.S. Marine Band.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Three_Dances_from_the_Bartered_Bride_-_II._Furiant_-_U.S._Marine_Band.ogg"
+ },
+ "gagliarda": {
+  "I": -23.1,
+  "I_fonte": -25.1,
+  "LRA": 13.7,
+  "TP": -5.8,
+  "TP_fonte": -7.7,
+  "bytes": 2379050,
+  "climax": 206.0,
+  "corte": [
+   0,
+   228.67
+  ],
+  "duracao": 228.65,
+  "entradas": [
+   18.0,
+   79.5,
+   102.5,
+   125.5,
+   153.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": 2.1,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Gagliarda.ogg",
+  "titulo": "File:Gagliarda.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Gagliarda.ogg"
+ },
+ "gimnopedia": {
+  "I": -23.1,
+  "I_fonte": -19.1,
+  "LRA": 14.8,
+  "TP": -4.5,
+  "TP_fonte": -0.5,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b7/Gymnopedie_No._1..ogg/Gymnopedie_No._1..ogg.mp3",
+  "bytes": 1600356,
+  "climax": 159.5,
+  "corte": [
+   0,
+   204.79
+  ],
+  "duracao": 204.79,
+  "entradas": [
+   12.0,
+   32.0,
+   54.5,
+   76.5,
+   101.0,
+   130.0,
+   155.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -3.9,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Gymnopedie_No._1..ogg",
+  "titulo": "File:Gymnopedie No. 1..ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Gymnopedie_No._1..ogg"
+ },
+ "gnomus": {
+  "I": -27.3,
+  "I_fonte": -27.7,
+  "LRA": 16.1,
+  "TP": -1.2,
+  "TP_fonte": -2.1,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b3/Skidmore_College_Orchestra_-_02_-_I_Gnomus_Vivo.ogg/Skidmore_College_Orchestra_-_02_-_I_Gnomus_Vivo.ogg.mp3",
+  "bytes": 1692909,
+  "climax": 117.5,
+  "corte": [
+   0,
+   163.61
+  ],
+  "duracao": 163.61,
+  "entradas": [
+   21.5,
+   45.5,
+   78.5,
+   105.0
+  ],
+  "ganho": 4.3,
+  "ganho_aplicado": 0.5,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Skidmore_College_Orchestra_-_02_-_I_Gnomus_Vivo.ogg",
+  "titulo": "File:Skidmore College Orchestra - 02 - I Gnomus Vivo.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Skidmore_College_Orchestra_-_02_-_I_Gnomus_Vivo.ogg"
+ },
+ "goldberg_aria": {
+  "I": -23.0,
+  "I_fonte": -18.9,
+  "LRA": 12.4,
+  "TP": -7.2,
+  "TP_fonte": -3.2,
+  "bytes": 2861833,
+  "climax": 263.0,
+  "corte": [
+   0,
+   287.05
+  ],
+  "duracao": 287.05,
+  "entradas": [
+   8.0,
+   55.0,
+   79.0,
+   105.0,
+   140.5,
+   178.0,
+   198.5,
+   219.5,
+   248.5
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -4.1,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bach,_Goldberg_Variations,_Aria_(Musopen_version).ogg",
+  "titulo": "File:Bach, Goldberg Variations, Aria (Musopen version).ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Bach%2C_Goldberg_Variations%2C_Aria_%28Musopen_version%29.ogg"
+ },
+ "grieg_manha": {
+  "I": -23.1,
+  "I_fonte": -19.2,
+  "LRA": 16.2,
+  "TP": -4.9,
+  "TP_fonte": -0.8,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1a/Musopen_-_Morning.ogg/Musopen_-_Morning.ogg.mp3",
+  "bytes": 2358038,
+  "climax": 46.5,
+  "corte": [
+   0,
+   229.19
+  ],
+  "duracao": 229.19,
+  "entradas": [
+   10.0,
+   77.5,
+   109.0,
+   137.0,
+   157.5,
+   180.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -3.8,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Musopen_-_Morning.ogg",
+  "titulo": "File:Musopen - Morning.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Musopen_-_Morning.ogg"
+ },
+ "hebridas": {
+  "I": -23.2,
+  "I_fonte": -20.3,
+  "LRA": 18.4,
+  "TP": -3.4,
+  "TP_fonte": -1.0,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/24/Mendelssohn_-_Hebrides_Overture%2C_Op._26_%28Musopen_Symphony%29.flac/Mendelssohn_-_Hebrides_Overture%2C_Op._26_%28Musopen_Symphony%29.flac.mp3",
+  "bytes": 6168431,
+  "climax": 200.5,
+  "corte": [
+   0,
+   682.58
+  ],
+  "duracao": 682.58,
+  "entradas": [
+   41.5,
+   67.0,
+   104.0,
+   129.5,
+   159.0,
+   187.0,
+   274.0,
+   300.5,
+   330.0,
+   371.0,
+   455.0,
+   514.5,
+   537.5,
+   558.5
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -2.7,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mendelssohn_-_Hebrides_Overture,_Op._26_(Musopen_Symphony).flac",
+  "titulo": "File:Mendelssohn - Hebrides Overture, Op. 26 (Musopen Symphony).flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Mendelssohn_-_Hebrides_Overture%2C_Op._26_%28Musopen_Symphony%29.flac"
+ },
+ "holberg_aria": {
+  "I": -23.1,
+  "I_fonte": -24.8,
+  "LRA": 16.3,
+  "TP": -6.5,
+  "TP_fonte": -8.1,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/28/Grieg%27s_Suite_for_Strings%2C_Op._40%2C_%22From_Holberg%E2%80%99s_Time%22_-_IV._Air_-_Chamber_Orchestra_-_United_States_Marine_Band.mp3/Grieg%27s_Suite_for_Strings%2C_Op._40%2C_%22From_Holberg%E2%80%99s_Time%22_-_IV._Air_-_Chamber_Orchestra_-_United_States_Marine_Band.mp3.ogg",
+  "bytes": 3443423,
+  "climax": 276.5,
+  "corte": [
+   0,
+   316.88
+  ],
+  "duracao": 316.88,
+  "entradas": [
+   13.5,
+   40.0,
+   69.5,
+   95.0,
+   127.0,
+   155.0,
+   199.5,
+   228.0,
+   254.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": 1.8,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Grieg%27s_Suite_for_Strings,_Op._40,_%22From_Holberg%E2%80%99s_Time%22_-_IV._Air_-_Chamber_Orchestra_-_United_States_Marine_Band.mp3",
+  "titulo": "File:Grieg's Suite for Strings, Op. 40, \"From Holberg’s Time\" - IV. Air - Chamber Orchestra - United States Marine Band.mp3",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Grieg%27s_Suite_for_Strings%2C_Op._40%2C_%22From_Holberg%E2%80%99s_Time%22_-_IV._Air_-_Chamber_Orchestra_-_United_States_Marine_Band.mp3"
+ },
+ "holberg_sarabanda": {
+  "I": -23.1,
+  "I_fonte": -24.7,
+  "LRA": 14.7,
+  "TP": -6.4,
+  "TP_fonte": -8.0,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/20/Grieg%27s_Suite_for_Strings%2C_Op._40%2C_%22From_Holberg%E2%80%99s_Time%22_-_II._Sarabande_-_Chamber_Orchestra_-_United_States_Marine_Band.mp3/Grieg%27s_Suite_for_Strings%2C_Op._40%2C_%22From_Holberg%E2%80%99s_Time%22_-_II._Sarabande_-_Chamber_Orchestra_-_United_States_Marine_Band.mp3.ogg",
+  "bytes": 2555821,
+  "climax": 116.5,
+  "corte": [
+   0,
+   252.28
+  ],
+  "duracao": 252.28,
+  "entradas": [
+   10.0,
+   31.5,
+   63.5,
+   111.0,
+   136.5,
+   158.0,
+   199.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": 1.7,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Grieg%27s_Suite_for_Strings,_Op._40,_%22From_Holberg%E2%80%99s_Time%22_-_II._Sarabande_-_Chamber_Orchestra_-_United_States_Marine_Band.mp3",
+  "titulo": "File:Grieg's Suite for Strings, Op. 40, \"From Holberg’s Time\" - II. Sarabande - Chamber Orchestra - United States Marine Band.mp3",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Grieg%27s_Suite_for_Strings%2C_Op._40%2C_%22From_Holberg%E2%80%99s_Time%22_-_II._Sarabande_-_Chamber_Orchestra_-_United_States_Marine_Band.mp3"
+ },
+ "holst_chaconne": {
+  "I": -23.2,
+  "I_fonte": -19.0,
+  "LRA": 22.3,
+  "TP": -4.5,
+  "TP_fonte": -0.1,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9e/Holst_First_Suite_Chaconne.ogg/Holst_First_Suite_Chaconne.ogg.mp3",
+  "bytes": 2928654,
+  "climax": 234.0,
+  "corte": [
+   0,
+   290.11
+  ],
+  "duracao": 290.11,
+  "entradas": [
+   10.5,
+   150.5,
+   171.0,
+   203.0,
+   250.0
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -4.0,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Holst_First_Suite_Chaconne.ogg",
+  "titulo": "File:Holst First Suite Chaconne.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Holst_First_Suite_Chaconne.ogg"
+ },
+ "holst_marcha": {
+  "I": -23.1,
+  "I_fonte": -19.0,
+  "LRA": 12.8,
+  "TP": -4.2,
+  "TP_fonte": -0.3,
+  "bytes": 1779441,
+  "climax": 110.0,
+  "corte": [
+   0,
+   172.57
+  ],
+  "duracao": 172.57,
+  "entradas": [
+   14.5,
+   36.0,
+   89.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -4.0,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Holst_First_Suite_March.ogg",
+  "titulo": "File:Holst First Suite March.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Holst_First_Suite_March.ogg"
+ },
+ "hunnenschlacht": {
+  "I": -23.2,
+  "I_fonte": -17.3,
+  "LRA": 21.8,
+  "TP": -1.6,
+  "TP_fonte": 0.2,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/08/Liszt_-_Hunnenschlacht_%28Golovanov%2C_1953%29.flac/Liszt_-_Hunnenschlacht_%28Golovanov%2C_1953%29.flac.mp3",
+  "bytes": 3597282,
+  "climax": 339.0,
+  "corte": [
+   0,
+   480
+  ],
+  "duracao": 480.0,
+  "entradas": [
+   33.5,
+   125.5,
+   165.5,
+   217.5,
+   252.0,
+   289.5,
+   331.0,
+   371.0,
+   419.5
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -5.7,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Liszt_-_Hunnenschlacht_(Golovanov,_1953).flac",
+  "titulo": "File:Liszt - Hunnenschlacht (Golovanov, 1953).flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Liszt_-_Hunnenschlacht_%28Golovanov%2C_1953%29.flac"
+ },
+ "igor_marcha": {
+  "I": -23.1,
+  "I_fonte": -19.9,
+  "LRA": 11.2,
+  "TP": -4.8,
+  "TP_fonte": -3.9,
+  "baixado": "transcodificação do Commons (.mp3)",
+  "bytes": 2067576,
+  "climax": 193.0,
+  "corte": [
+   0,
+   238.11
+  ],
+  "duracao": 238.11,
+  "entradas": [
+   80.0,
+   103.0,
+   169.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -3.1,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:PDP-CH_-_Staatskapelle_Berlin_-_Leo_Blech_-_Prince_Igor_-_Alexander_Borodin_-_March_-_Electrola-ej609-62-789.flac",
+  "titulo": "File:PDP-CH - Staatskapelle Berlin - Leo Blech - Prince Igor - Alexander Borodin - March - Electrola-ej609-62-789.flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/PDP-CH_-_Staatskapelle_Berlin_-_Leo_Blech_-_Prince_Igor_-_Alexander_Borodin_-_March_-_Electrola-ej609-62-789.flac"
+ },
+ "india_guerreiros": {
+  "I": -23.2,
+  "I_fonte": -17.9,
+  "LRA": 7.7,
+  "TP": -4.9,
+  "TP_fonte": 0.1,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/8/8c/The_Crown_of_India_Suite%2C_3._Warriors%27_Dance_-_U.S._Marine_Band.ogg",
+  "bytes": 1307837,
+  "climax": 97.5,
+  "corte": [
+   0,
+   120.92
+  ],
+  "duracao": 120.92,
+  "entradas": [
+   9.5,
+   54.0,
+   74.0
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -5.1,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Crown_of_India_Suite,_3._Warriors%27_Dance_-_U.S._Marine_Band.ogg",
+  "titulo": "File:The Crown of India Suite, 3. Warriors' Dance - U.S. Marine Band.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/The_Crown_of_India_Suite%2C_3._Warriors%27_Dance_-_U.S._Marine_Band.ogg"
+ },
+ "india_intermezzo": {
+  "I": -23.0,
+  "I_fonte": -33.2,
+  "LRA": 8.5,
+  "TP": -5.2,
+  "TP_fonte": -15.2,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_Crown_of_India_Suite%2C_4._Intermezzo_-_U.S._Marine_Band.ogg",
+  "bytes": 2219113,
+  "climax": 119.0,
+  "corte": [
+   0,
+   209.05
+  ],
+  "duracao": 209.05,
+  "entradas": [
+   28.0,
+   75.0,
+   117.5,
+   145.5
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": 10.2,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Crown_of_India_Suite,_4._Intermezzo_-_U.S._Marine_Band.ogg",
+  "titulo": "File:The Crown of India Suite, 4. Intermezzo - U.S. Marine Band.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_Crown_of_India_Suite%2C_4._Intermezzo_-_U.S._Marine_Band.ogg"
+ },
+ "india_mogol": {
+  "I": -23.2,
+  "I_fonte": -14.9,
+  "LRA": 9.8,
+  "TP": -6.9,
+  "TP_fonte": 1.3,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/e/e7/The_Crown_of_India_Suite%2C_5._March_of_the_Mogul_Emperors_-_U.S._Marine_Band.ogg",
+  "bytes": 2456979,
+  "climax": 205.5,
+  "corte": [
+   0,
+   228.02
+  ],
+  "duracao": 228.02,
+  "entradas": [
+   46.0,
+   103.5,
+   164.0
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -8.1,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Crown_of_India_Suite,_5._March_of_the_Mogul_Emperors_-_U.S._Marine_Band.ogg",
+  "titulo": "File:The Crown of India Suite, 5. March of the Mogul Emperors - U.S. Marine Band.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/The_Crown_of_India_Suite%2C_5._March_of_the_Mogul_Emperors_-_U.S._Marine_Band.ogg"
+ },
+ "india_nautch": {
+  "I": -23.2,
+  "I_fonte": -18.6,
+  "LRA": 21.3,
+  "TP": -4.0,
+  "TP_fonte": 0.1,
+  "baixado": "transcodificação do Commons (.mp3)",
+  "bytes": 3027240,
+  "climax": 269.5,
+  "corte": [
+   0,
+   297.77
+  ],
+  "duracao": 297.77,
+  "entradas": [
+   36.0,
+   83.5,
+   134.0,
+   159.5,
+   197.5,
+   254.0
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -4.4,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Crown_of_India_Suite,_1._Introduction_and_Dance_of_Nautch_Girls_-_U.S._Marine_Band.ogg",
+  "titulo": "File:The Crown of India Suite, 1. Introduction and Dance of Nautch Girls - U.S. Marine Band.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/The_Crown_of_India_Suite%2C_1._Introduction_and_Dance_of_Nautch_Girls_-_U.S._Marine_Band.ogg"
+ },
+ "inverno_allegro": {
+  "I": -23.1,
+  "I_fonte": -21.1,
+  "LRA": 17.6,
+  "TP": -5.9,
+  "TP_fonte": -4.0,
+  "bytes": 2231278,
+  "climax": 182.5,
+  "corte": [
+   0,
+   205.51
+  ],
+  "duracao": 205.51,
+  "entradas": [
+   42.5,
+   103.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -1.9,
+  "lic_commons": "PDM-owner",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Winter,_RV_297_-_I._Allegro_non_molto.ogg",
+  "titulo": "File:The Modena Chamber Orchestra - Vivaldi's Winter, RV 297 - I. Allegro non molto.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Winter%2C_RV_297_-_I._Allegro_non_molto.ogg"
+ },
+ "inverno_iii": {
+  "I": -23.1,
+  "I_fonte": -20.4,
+  "LRA": 18.3,
+  "TP": -4.2,
+  "TP_fonte": -1.5,
+  "baixado": "transcodificação do Commons (.mp3)",
+  "bytes": 1943952,
+  "climax": 164.0,
+  "corte": [
+   0,
+   178.58
+  ],
+  "duracao": 178.58,
+  "entradas": [
+   9.0,
+   30.0,
+   62.0,
+   106.5,
+   135.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -2.6,
+  "lic_commons": "PDM-owner",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Winter,_RV_297_-_III._Allegro.ogg",
+  "titulo": "File:The Modena Chamber Orchestra - Vivaldi's Winter, RV 297 - III. Allegro.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Winter%2C_RV_297_-_III._Allegro.ogg"
+ },
+ "inverno_largo": {
+  "I": -23.0,
+  "I_fonte": -29.1,
+  "LRA": 11.2,
+  "TP": -7.3,
+  "TP_fonte": -13.1,
+  "baixado": "transcodificação do Commons (.mp3)",
+  "bytes": 1847694,
+  "climax": 100.5,
+  "corte": [
+   0,
+   163.86
+  ],
+  "duracao": 163.86,
+  "entradas": [
+   16.5,
+   71.5,
+   114.5
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": 6.1,
+  "lic_commons": "PDM-owner",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Winter,_RV_297_-_II._Largo.ogg",
+  "titulo": "File:The Modena Chamber Orchestra - Vivaldi's Winter, RV 297 - II. Largo.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Winter%2C_RV_297_-_II._Largo.ogg"
+ },
+ "janiculo": {
+  "I": -23.1,
+  "I_fonte": -31.5,
+  "LRA": 20.1,
+  "TP": -6.4,
+  "TP_fonte": -14.8,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/42/Respighi_Pines_of_the_Janiculum.ogg/Respighi_Pines_of_the_Janiculum.ogg.mp3",
+  "bytes": 3816127,
+  "climax": 236.5,
+  "corte": [
+   0,
+   411.68
+  ],
+  "duracao": 411.68,
+  "entradas": [
+   25.5,
+   69.5,
+   95.5,
+   118.5,
+   160.0,
+   185.5,
+   217.0,
+   257.5,
+   295.5,
+   344.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": 8.5,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Respighi_Pines_of_the_Janiculum.ogg",
+  "titulo": "File:Respighi Pines of the Janiculum.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Respighi_Pines_of_the_Janiculum.ogg"
+ },
+ "jesus_alegria": {
+  "I": -23.2,
+  "I_fonte": -16.6,
+  "LRA": 11.1,
+  "TP": -7.1,
+  "TP_fonte": -0.8,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/27/Bach%2C_BWV_147%2C_10._Jesus_bleibet_meine_Freude.ogg/Bach%2C_BWV_147%2C_10._Jesus_bleibet_meine_Freude.ogg.mp3",
+  "bytes": 2143909,
+  "climax": 116.0,
+  "corte": [
+   0,
+   202.29
+  ],
+  "duracao": 202.29,
+  "entradas": [
+   21.0,
+   60.5,
+   101.0,
+   134.0
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -6.4,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bach,_BWV_147,_10._Jesus_bleibet_meine_Freude.ogg",
+  "titulo": "File:Bach, BWV 147, 10. Jesus bleibet meine Freude.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Bach%2C_BWV_147%2C_10._Jesus_bleibet_meine_Freude.ogg"
+ },
+ "km_achaidh_cheide": {
+  "I": -23.1,
+  "I_fonte": -16.3,
+  "LRA": 8.0,
+  "TP": -6.9,
+  "TP_fonte": -0.3,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Achaidh%20Cheide.mp3",
+  "bytes": 1416761,
+  "climax": 104.0,
+  "corte": [
+   0,
+   134.06
+  ],
+  "duracao": 134.06,
+  "entradas": [
+   41.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -6.7,
+  "isrc": "USUAN1100340",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100340",
+  "titulo": "incompetech: Achaidh Cheide",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Achaidh%20Cheide.mp3"
+ },
+ "km_angevin": {
+  "I": -23.0,
+  "I_fonte": -15.3,
+  "LRA": 3.1,
+  "TP": -7.7,
+  "TP_fonte": -0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Angevin.mp3",
+  "bytes": 3027503,
+  "climax": 191.5,
+  "corte": [
+   0,
+   280.55
+  ],
+  "duracao": 280.55,
+  "entradas": [
+   27.0,
+   82.0,
+   116.0,
+   144.0,
+   164.0,
+   212.0,
+   246.5
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -7.7,
+  "isrc": "USUAN1200110",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200110",
+  "titulo": "incompetech: Angevin",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Angevin.mp3"
+ },
+ "km_ascending_vale": {
+  "I": -23.1,
+  "I_fonte": -18.9,
+  "LRA": 5.3,
+  "TP": -8.7,
+  "TP_fonte": -4.3,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ascending%20the%20Vale.mp3",
+  "bytes": 2721762,
+  "climax": 110.0,
+  "corte": [
+   0,
+   247.64
+  ],
+  "duracao": 247.64,
+  "entradas": [
+   24.0,
+   74.5,
+   100.5,
+   165.5,
+   195.0,
+   216.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -4.1,
+  "isrc": "USUAN1600064",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600064",
+  "titulo": "incompetech: Ascending the Vale",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ascending%20the%20Vale.mp3"
+ },
+ "km_celtic_impulse": {
+  "I": -23.0,
+  "I_fonte": -16.9,
+  "LRA": 3.6,
+  "TP": -6.5,
+  "TP_fonte": -0.2,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Celtic%20Impulse.mp3",
+  "bytes": 1915212,
+  "climax": 124.0,
+  "corte": [
+   0,
+   158.23
+  ],
+  "duracao": 158.23,
+  "entradas": [
+   26.5,
+   66.5
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -6.1,
+  "isrc": "USUAN1100297",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100297",
+  "titulo": "incompetech: Celtic Impulse",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Celtic%20Impulse.mp3"
+ },
+ "km_clash_defiant": {
+  "I": -23.1,
+  "I_fonte": -11.1,
+  "LRA": 3.5,
+  "TP": -10.2,
+  "TP_fonte": 2.2,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clash%20Defiant.mp3",
+  "bytes": 4487689,
+  "climax": 167.5,
+  "corte": [
+   0,
+   375.58
+  ],
+  "duracao": 375.58,
+  "entradas": [
+   258.0,
+   291.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -11.9,
+  "isrc": "USUAN1600003",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600003",
+  "titulo": "incompetech: Clash Defiant",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clash%20Defiant.mp3"
+ },
+ "km_colossus": {
+  "I": -23.1,
+  "I_fonte": -19.9,
+  "LRA": 14.4,
+  "TP": -4.0,
+  "TP_fonte": -0.8,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Colossus.mp3",
+  "bytes": 2979565,
+  "climax": 236.0,
+  "corte": [
+   0,
+   270.75
+  ],
+  "duracao": 270.75,
+  "entradas": [
+   38.0,
+   116.0,
+   146.5,
+   166.5,
+   191.0,
+   219.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -3.1,
+  "isrc": "USUAN1100358",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100358",
+  "titulo": "incompetech: Colossus",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Colossus.mp3"
+ },
+ "km_crusade": {
+  "I": -23.0,
+  "I_fonte": -12.8,
+  "LRA": 8.0,
+  "TP": -9.5,
+  "TP_fonte": 0.0,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crusade.mp3",
+  "bytes": 2302192,
+  "climax": 111.5,
+  "corte": [
+   0,
+   198.73
+  ],
+  "duracao": 198.73,
+  "entradas": [
+   167.0
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -10.2,
+  "isrc": "USUAN1100884",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100884",
+  "titulo": "incompetech: Crusade",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crusade.mp3"
+ },
+ "km_dark_times": {
+  "I": -23.0,
+  "I_fonte": -22.6,
+  "LRA": 9.7,
+  "TP": -5.2,
+  "TP_fonte": -5.0,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Times.mp3",
+  "bytes": 1852834,
+  "climax": 17.5,
+  "corte": [
+   0,
+   183.69
+  ],
+  "duracao": 183.69,
+  "entradas": [
+   9.0,
+   39.5,
+   80.5,
+   129.0,
+   151.0
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -0.4,
+  "isrc": "USUAN1100747",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100747",
+  "titulo": "incompetech: Dark Times",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Times.mp3"
+ },
+ "km_dark_wizards": {
+  "I": -23.0,
+  "I_fonte": -9.9,
+  "LRA": 10.2,
+  "TP": -12.0,
+  "TP_fonte": 2.6,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Final%20Battle%20of%20the%20Dark%20Wizards.mp3",
+  "bytes": 3062066,
+  "climax": 249.5,
+  "corte": [
+   0,
+   271.62
+  ],
+  "duracao": 271.62,
+  "entradas": [
+   36.5,
+   64.0,
+   119.0,
+   214.0
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -13.1,
+  "isrc": "USUAN1500085",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500085",
+  "titulo": "incompetech: Final Battle of the Dark Wizards",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Final%20Battle%20of%20the%20Dark%20Wizards.mp3"
+ },
+ "km_darkest_child": {
+  "I": -23.0,
+  "I_fonte": -12.6,
+  "LRA": 4.1,
+  "TP": -10.3,
+  "TP_fonte": -0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkest%20Child.mp3",
+  "bytes": 2599627,
+  "climax": 73.5,
+  "corte": [
+   0,
+   238.68
+  ],
+  "duracao": 238.68,
+  "entradas": [
+   116.0
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -10.4,
+  "isrc": "USUAN1100783",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100783",
+  "titulo": "incompetech: Darkest Child",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkest%20Child.mp3"
+ },
+ "km_death_kings": {
+  "I": -23.1,
+  "I_fonte": -17.7,
+  "LRA": 11.8,
+  "TP": -6.7,
+  "TP_fonte": -1.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Death%20of%20Kings.mp3",
+  "bytes": 1435012,
+  "climax": 99.5,
+  "corte": [
+   0,
+   144.22
+  ],
+  "duracao": 144.22,
+  "entradas": [
+   17.0,
+   49.0,
+   80.5,
+   113.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -5.3,
+  "isrc": "USUAN1100876",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100876",
+  "titulo": "incompetech: Death of Kings",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Death%20of%20Kings.mp3"
+ },
+ "km_desert_city": {
+  "I": -23.0,
+  "I_fonte": -12.4,
+  "LRA": 2.0,
+  "TP": -10.1,
+  "TP_fonte": 0.3,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Desert%20City.mp3",
+  "bytes": 1014211,
+  "climax": 18.0,
+  "corte": [
+   0,
+   89.36
+  ],
+  "duracao": 89.36,
+  "entradas": [
+   46.0
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -10.6,
+  "isrc": "USUAN1100564",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100564",
+  "titulo": "incompetech: Desert City",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Desert%20City.mp3"
+ },
+ "km_dhaka": {
+  "I": -23.0,
+  "I_fonte": -19.0,
+  "LRA": 11.1,
+  "TP": -8.5,
+  "TP_fonte": -4.2,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dhaka.mp3",
+  "bytes": 2729752,
+  "climax": 181.0,
+  "corte": [
+   0,
+   248.24
+  ],
+  "duracao": 248.24,
+  "entradas": [
+   8.0,
+   39.0,
+   59.0,
+   79.5,
+   110.5,
+   151.5,
+   196.0
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -4.0,
+  "isrc": "USUAN1400003",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400003",
+  "titulo": "incompetech: Dhaka",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dhaka.mp3"
+ },
+ "km_dragon_toast": {
+  "I": -23.1,
+  "I_fonte": -21.3,
+  "LRA": 6.2,
+  "TP": -4.8,
+  "TP_fonte": -2.7,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dragon%20and%20Toast.mp3",
+  "bytes": 3380721,
+  "climax": 32.0,
+  "corte": [
+   0,
+   352.84
+  ],
+  "duracao": 352.84,
+  "entradas": [
+   8.5,
+   37.0,
+   66.0,
+   104.5,
+   152.5,
+   200.5,
+   239.0,
+   276.0,
+   296.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -1.7,
+  "isrc": "USUAN1100251",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100251",
+  "titulo": "incompetech: Dragon and Toast",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dragon%20and%20Toast.mp3"
+ },
+ "km_east_tunesia": {
+  "I": -23.0,
+  "I_fonte": -22.6,
+  "LRA": 3.0,
+  "TP": -2.2,
+  "TP_fonte": -1.6,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/East%20of%20Tunesia.mp3",
+  "bytes": 1205843,
+  "climax": 45.5,
+  "corte": [
+   0,
+   102.34
+  ],
+  "duracao": 102.34,
+  "entradas": [],
+  "ganho": 0.0,
+  "ganho_aplicado": -0.4,
+  "isrc": "USUAN1100246",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100246",
+  "titulo": "incompetech: East of Tunesia",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/East%20of%20Tunesia.mp3"
+ },
+ "km_eastern_thought": {
+  "I": -23.1,
+  "I_fonte": -19.9,
+  "LRA": 9.8,
+  "TP": -3.1,
+  "TP_fonte": -0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eastern%20Thought.mp3",
+  "bytes": 2898631,
+  "climax": 148.0,
+  "corte": [
+   0,
+   261.87
+  ],
+  "duracao": 261.87,
+  "entradas": [
+   23.0,
+   53.0,
+   90.0,
+   115.5,
+   144.5,
+   184.5,
+   206.5,
+   227.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -3.1,
+  "isrc": "USUAN1100682",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100682",
+  "titulo": "incompetech: Eastern Thought",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eastern%20Thought.mp3"
+ },
+ "km_echoes_time": {
+  "I": -23.0,
+  "I_fonte": -15.4,
+  "LRA": 13.6,
+  "TP": -7.6,
+  "TP_fonte": -0.3,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Echoes%20of%20Time.mp3",
+  "bytes": 2803077,
+  "climax": 238.0,
+  "corte": [
+   0,
+   285.15
+  ],
+  "duracao": 285.15,
+  "entradas": [
+   17.5,
+   41.5,
+   104.0,
+   153.5,
+   194.0,
+   232.0
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -7.6,
+  "isrc": "USUAN1300029",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300029",
+  "titulo": "incompetech: Echoes of Time",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Echoes%20of%20Time.mp3"
+ },
+ "km_errigal": {
+  "I": -23.1,
+  "I_fonte": -16.8,
+  "LRA": 3.1,
+  "TP": -6.0,
+  "TP_fonte": 0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Errigal.mp3",
+  "bytes": 1531848,
+  "climax": 64.0,
+  "corte": [
+   0,
+   134.2
+  ],
+  "duracao": 134.2,
+  "entradas": [
+   26.0,
+   102.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -6.2,
+  "isrc": "USUAN1100239",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100239",
+  "titulo": "incompetech: Errigal",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Errigal.mp3"
+ },
+ "km_exotic_battle": {
+  "I": -23.0,
+  "I_fonte": -20.9,
+  "LRA": 9.5,
+  "TP": -2.6,
+  "TP_fonte": -0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Exotic%20Battle.mp3",
+  "bytes": 1995396,
+  "climax": 33.0,
+  "corte": [
+   0,
+   168.56
+  ],
+  "duracao": 168.56,
+  "entradas": [
+   96.5,
+   129.5
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -2.1,
+  "isrc": "USUAN1100451",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100451",
+  "titulo": "incompetech: Exotic Battle",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Exotic%20Battle.mp3"
+ },
+ "km_fiddles": {
+  "I": -23.1,
+  "I_fonte": -10.7,
+  "LRA": 2.9,
+  "TP": -11.4,
+  "TP_fonte": 0.7,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fiddles%20McGinty.mp3",
+  "bytes": 2224661,
+  "climax": 98.5,
+  "corte": [
+   0,
+   207.22
+  ],
+  "duracao": 207.22,
+  "entradas": [],
+  "ganho": 0.1,
+  "ganho_aplicado": -12.3,
+  "isrc": "USUAN1400051",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400051",
+  "titulo": "incompetech: Fiddles McGinty",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fiddles%20McGinty.mp3"
+ },
+ "km_finding_movement": {
+  "I": -23.1,
+  "I_fonte": -16.5,
+  "LRA": 7.2,
+  "TP": -6.5,
+  "TP_fonte": -0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Finding%20Movement.mp3",
+  "bytes": 1244493,
+  "climax": 61.5,
+  "corte": [
+   0,
+   116.06
+  ],
+  "duracao": 116.06,
+  "entradas": [
+   27.5,
+   56.5,
+   83.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -6.5,
+  "isrc": "USUAN1100693",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100693",
+  "titulo": "incompetech: Finding Movement",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Finding%20Movement.mp3"
+ },
+ "km_five_armies": {
+  "I": -23.1,
+  "I_fonte": -10.6,
+  "LRA": 11.1,
+  "TP": -11.0,
+  "TP_fonte": 0.8,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Five%20Armies.mp3",
+  "bytes": 1654963,
+  "climax": 135.0,
+  "corte": [
+   0,
+   155.84
+  ],
+  "duracao": 155.84,
+  "entradas": [
+   13.0,
+   41.0,
+   62.0,
+   96.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -12.4,
+  "isrc": "USUAN1100875",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100875",
+  "titulo": "incompetech: Five Armies",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Five%20Armies.mp3"
+ },
+ "km_folk_round": {
+  "I": -23.0,
+  "I_fonte": -19.0,
+  "LRA": 8.0,
+  "TP": -4.2,
+  "TP_fonte": -0.0,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Folk%20Round.mp3",
+  "bytes": 2035004,
+  "climax": 96.0,
+  "corte": [
+   0,
+   183.74
+  ],
+  "duracao": 183.74,
+  "entradas": [],
+  "ganho": 0.0,
+  "ganho_aplicado": -4.0,
+  "isrc": "USUAN1100357",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100357",
+  "titulo": "incompetech: Folk Round",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Folk%20Round.mp3"
+ },
+ "km_gloom": {
+  "I": -23.1,
+  "I_fonte": -17.3,
+  "LRA": 3.8,
+  "TP": -6.9,
+  "TP_fonte": -1.3,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Oppressive%20Gloom.mp3",
+  "bytes": 2141034,
+  "climax": 115.0,
+  "corte": [
+   0,
+   199.39
+  ],
+  "duracao": 199.39,
+  "entradas": [
+   56.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -5.7,
+  "isrc": "USUAN1100885",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100885",
+  "titulo": "incompetech: Oppressive Gloom",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Oppressive%20Gloom.mp3"
+ },
+ "km_halls_undead": {
+  "I": -23.0,
+  "I_fonte": -20.5,
+  "LRA": 13.0,
+  "TP": -2.5,
+  "TP_fonte": -0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Halls%20of%20the%20Undead.mp3",
+  "bytes": 2847829,
+  "climax": 180.5,
+  "corte": [
+   0,
+   292.75
+  ],
+  "duracao": 292.75,
+  "entradas": [
+   12.0,
+   118.0,
+   160.5,
+   208.0,
+   239.0
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -2.5,
+  "isrc": "USUAN1100355",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100355",
+  "titulo": "incompetech: Halls of the Undead",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Halls%20of%20the%20Undead.mp3"
+ },
+ "km_heavy_industry": {
+  "I": -23.1,
+  "I_fonte": -14.4,
+  "LRA": 8.7,
+  "TP": -7.5,
+  "TP_fonte": 0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crusade%20-%20Heavy%20Industry.mp3",
+  "bytes": 6216461,
+  "climax": 488.0,
+  "corte": [
+   0,
+   557.45
+  ],
+  "duracao": 557.45,
+  "entradas": [
+   250.5,
+   271.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -8.6,
+  "isrc": "USUAN1800022",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1800022",
+  "titulo": "incompetech: Crusade - Heavy Industry",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crusade%20-%20Heavy%20Industry.mp3"
+ },
+ "km_hero_down": {
+  "I": -23.1,
+  "I_fonte": -13.3,
+  "LRA": 19.9,
+  "TP": -10.5,
+  "TP_fonte": -0.9,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hero%20Down.mp3",
+  "bytes": 2110478,
+  "climax": 154.5,
+  "corte": [
+   0,
+   214.07
+  ],
+  "duracao": 214.07,
+  "entradas": [
+   98.5,
+   135.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -9.7,
+  "isrc": "USUAN1100880",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100880",
+  "titulo": "incompetech: Hero Down",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hero%20Down.mp3"
+ },
+ "km_heroic_age": {
+  "I": -23.1,
+  "I_fonte": -12.1,
+  "LRA": 9.9,
+  "TP": -9.6,
+  "TP_fonte": 1.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heroic%20Age.mp3",
+  "bytes": 1045483,
+  "climax": 57.0,
+  "corte": [
+   0,
+   97.46
+  ],
+  "duracao": 97.46,
+  "entradas": [
+   29.5,
+   51.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -10.9,
+  "isrc": "USUAN1100848",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100848",
+  "titulo": "incompetech: Heroic Age",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heroic%20Age.mp3"
+ },
+ "km_hidden_past": {
+  "I": -23.1,
+  "I_fonte": -12.6,
+  "LRA": 2.8,
+  "TP": -10.1,
+  "TP_fonte": 0.2,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hidden%20Past.mp3",
+  "bytes": 2145898,
+  "climax": 159.5,
+  "corte": [
+   0,
+   192.05
+  ],
+  "duracao": 192.05,
+  "entradas": [],
+  "ganho": 0.1,
+  "ganho_aplicado": -10.4,
+  "isrc": "USUAN1600030",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600030",
+  "titulo": "incompetech: Hidden Past",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hidden%20Past.mp3"
+ },
+ "km_hidden_wonders": {
+  "I": -23.1,
+  "I_fonte": -16.1,
+  "LRA": 5.0,
+  "TP": -5.8,
+  "TP_fonte": 0.9,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hidden%20Wonders.mp3",
+  "bytes": 2166411,
+  "climax": 19.0,
+  "corte": [
+   0,
+   179.67
+  ],
+  "duracao": 179.67,
+  "entradas": [
+   108.5,
+   140.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -6.9,
+  "isrc": "USUAN1700006",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700006",
+  "titulo": "incompetech: Hidden Wonders",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hidden%20Wonders.mp3"
+ },
+ "km_himalayan": {
+  "I": -24.6,
+  "I_fonte": -23.7,
+  "LRA": 12.0,
+  "TP": -1.0,
+  "TP_fonte": -0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Himalayan%20Atmosphere.mp3",
+  "bytes": 2516922,
+  "climax": 191.0,
+  "corte": [
+   0,
+   229.58
+  ],
+  "duracao": 229.58,
+  "entradas": [
+   19.0,
+   44.5,
+   70.0,
+   96.5,
+   131.5,
+   172.5,
+   199.0
+  ],
+  "ganho": 1.6,
+  "ganho_aplicado": -0.9,
+  "isrc": "USUAN1100204",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100204",
+  "titulo": "incompetech: Himalayan Atmosphere",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Himalayan%20Atmosphere.mp3"
+ },
+ "km_ibn_al_noor": {
+  "I": -23.0,
+  "I_fonte": -11.6,
+  "LRA": 4.5,
+  "TP": -11.4,
+  "TP_fonte": -0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ibn%20Al-Noor.mp3",
+  "bytes": 2577140,
+  "climax": 167.0,
+  "corte": [
+   0,
+   218.23
+  ],
+  "duracao": 218.23,
+  "entradas": [],
+  "ganho": 0.0,
+  "ganho_aplicado": -11.4,
+  "isrc": "USUAN1100706",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100706",
+  "titulo": "incompetech: Ibn Al-Noor",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ibn%20Al-Noor.mp3"
+ },
+ "km_interloper": {
+  "I": -23.1,
+  "I_fonte": -21.0,
+  "LRA": 7.6,
+  "TP": -2.3,
+  "TP_fonte": -0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Interloper.mp3",
+  "bytes": 2545189,
+  "climax": 92.0,
+  "corte": [
+   0,
+   262.66
+  ],
+  "duracao": 262.66,
+  "entradas": [
+   9.0,
+   43.5,
+   64.5,
+   123.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -2.0,
+  "isrc": "USUAN1100401",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100401",
+  "titulo": "incompetech: Interloper",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Interloper.mp3"
+ },
+ "km_ishikari": {
+  "I": -23.3,
+  "I_fonte": -22.5,
+  "LRA": 4.1,
+  "TP": -0.8,
+  "TP_fonte": -0.2,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ishikari%20Lore.mp3",
+  "bytes": 1852028,
+  "climax": 116.0,
+  "corte": [
+   0,
+   164.07
+  ],
+  "duracao": 164.07,
+  "entradas": [
+   93.0
+  ],
+  "ganho": 0.3,
+  "ganho_aplicado": -0.8,
+  "isrc": "USUAN1100192",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100192",
+  "titulo": "incompetech: Ishikari Lore",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ishikari%20Lore.mp3"
+ },
+ "km_jalandhar": {
+  "I": -23.1,
+  "I_fonte": -13.5,
+  "LRA": 4.6,
+  "TP": -8.2,
+  "TP_fonte": 0.2,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Jalandhar.mp3",
+  "bytes": 2910683,
+  "climax": 224.5,
+  "corte": [
+   0,
+   248.94
+  ],
+  "duracao": 248.94,
+  "entradas": [
+   80.5,
+   188.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -9.5,
+  "isrc": "USUAN1400018",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400018",
+  "titulo": "incompetech: Jalandhar",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Jalandhar.mp3"
+ },
+ "km_lamentation": {
+  "I": -22.9,
+  "I_fonte": -17.7,
+  "LRA": 9.2,
+  "TP": -5.3,
+  "TP_fonte": -0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lamentation.mp3",
+  "bytes": 1950356,
+  "climax": 137.0,
+  "corte": [
+   0,
+   197.61
+  ],
+  "duracao": 197.61,
+  "entradas": [
+   19.5,
+   43.0,
+   67.5,
+   99.0,
+   129.0,
+   164.0
+  ],
+  "ganho": -0.1,
+  "ganho_aplicado": -5.3,
+  "isrc": "USUAN1100607",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100607",
+  "titulo": "incompetech: Lamentation",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lamentation.mp3"
+ },
+ "km_liuto": {
+  "I": -23.0,
+  "I_fonte": -32.5,
+  "LRA": 5.6,
+  "TP": -2.9,
+  "TP_fonte": -12.4,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Suonatore%20di%20Liuto.mp3",
+  "bytes": 1579844,
+  "climax": 54.5,
+  "corte": [
+   0,
+   144.48
+  ],
+  "duracao": 144.48,
+  "entradas": [
+   41.0,
+   82.5
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": 9.5,
+  "isrc": "USUAN1400023",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400023",
+  "titulo": "incompetech: Suonatore di Liuto",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Suonatore%20di%20Liuto.mp3"
+ },
+ "km_long_road": {
+  "I": -23.1,
+  "I_fonte": -14.1,
+  "LRA": 14.9,
+  "TP": -7.9,
+  "TP_fonte": 0.7,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Road%20Ahead.mp3",
+  "bytes": 1485005,
+  "climax": 128.5,
+  "corte": [
+   0,
+   146.07
+  ],
+  "duracao": 146.07,
+  "entradas": [
+   44.5,
+   67.5,
+   100.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -8.9,
+  "isrc": "USUAN1100588",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100588",
+  "titulo": "incompetech: Long Road Ahead",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Road%20Ahead.mp3"
+ },
+ "km_lord_land": {
+  "I": -23.1,
+  "I_fonte": -24.0,
+  "LRA": 3.8,
+  "TP": -1.3,
+  "TP_fonte": -2.2,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lord%20of%20the%20Land.mp3",
+  "bytes": 2075532,
+  "climax": 77.5,
+  "corte": [
+   0,
+   186.48
+  ],
+  "duracao": 186.48,
+  "entradas": [],
+  "ganho": 0.1,
+  "ganho_aplicado": 1.0,
+  "isrc": "USUAN1400022",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400022",
+  "titulo": "incompetech: Lord of the Land",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lord%20of%20the%20Land.mp3"
+ },
+ "km_majestic_hills": {
+  "I": -23.1,
+  "I_fonte": -18.0,
+  "LRA": 11.7,
+  "TP": -5.0,
+  "TP_fonte": 0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Majestic%20Hills.mp3",
+  "bytes": 2001404,
+  "climax": 2.5,
+  "corte": [
+   0,
+   199.15
+  ],
+  "duracao": 199.15,
+  "entradas": [
+   11.5,
+   83.5,
+   139.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -5.0,
+  "isrc": "USUAN1100423",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100423",
+  "titulo": "incompetech: Majestic Hills",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Majestic%20Hills.mp3"
+ },
+ "km_manes": {
+  "I": -23.0,
+  "I_fonte": -18.9,
+  "LRA": 11.8,
+  "TP": -4.1,
+  "TP_fonte": 0.2,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Temple%20of%20the%20Manes.mp3",
+  "bytes": 1524320,
+  "climax": 27.0,
+  "corte": [
+   0,
+   155.61
+  ],
+  "duracao": 155.61,
+  "entradas": [
+   26.5,
+   79.5,
+   100.5,
+   125.5
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -4.1,
+  "isrc": "USUAN1100053",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100053",
+  "titulo": "incompetech: Temple of the Manes",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Temple%20of%20the%20Manes.mp3"
+ },
+ "km_master_feast": {
+  "I": -23.1,
+  "I_fonte": -15.8,
+  "LRA": 4.4,
+  "TP": -6.4,
+  "TP_fonte": 0.4,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Master%20of%20the%20Feast.mp3",
+  "bytes": 2505741,
+  "climax": 160.5,
+  "corte": [
+   0,
+   228.25
+  ],
+  "duracao": 228.25,
+  "entradas": [],
+  "ganho": 0.1,
+  "ganho_aplicado": -7.2,
+  "isrc": "USUAN1400019",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400019",
+  "titulo": "incompetech: Master of the Feast",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Master%20of%20the%20Feast.mp3"
+ },
+ "km_minstrel_guild": {
+  "I": -23.0,
+  "I_fonte": -11.2,
+  "LRA": 3.6,
+  "TP": -11.1,
+  "TP_fonte": 0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Minstrel%20Guild.mp3",
+  "bytes": 2175998,
+  "climax": 110.0,
+  "corte": [
+   0,
+   185.8
+  ],
+  "duracao": 185.8,
+  "entradas": [
+   43.5,
+   148.5
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -11.8,
+  "isrc": "USUAN1200098",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200098",
+  "titulo": "incompetech: Minstrel Guild",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Minstrel%20Guild.mp3"
+ },
+ "km_moorland": {
+  "I": -23.1,
+  "I_fonte": -20.2,
+  "LRA": 6.4,
+  "TP": -2.8,
+  "TP_fonte": -0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Moorland.mp3",
+  "bytes": 3639823,
+  "climax": 315.5,
+  "corte": [
+   0,
+   339.06
+  ],
+  "duracao": 339.06,
+  "entradas": [
+   11.0,
+   38.0,
+   109.5,
+   176.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -2.8,
+  "isrc": "USUAN1200106",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200106",
+  "titulo": "incompetech: Moorland",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Moorland.mp3"
+ },
+ "km_mountain_emperor": {
+  "I": -23.0,
+  "I_fonte": -17.1,
+  "LRA": 5.0,
+  "TP": -5.6,
+  "TP_fonte": 0.0,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mountain%20Emperor.mp3",
+  "bytes": 2238073,
+  "climax": 7.0,
+  "corte": [
+   0,
+   200.07
+  ],
+  "duracao": 200.07,
+  "entradas": [
+   127.0
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -5.9,
+  "isrc": "USUAN1700012",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700012",
+  "titulo": "incompetech: Mountain Emperor",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mountain%20Emperor.mp3"
+ },
+ "km_mummy": {
+  "I": -23.1,
+  "I_fonte": -13.7,
+  "LRA": 4.4,
+  "TP": -9.3,
+  "TP_fonte": 0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Return%20of%20the%20Mummy.mp3",
+  "bytes": 2035062,
+  "climax": 143.5,
+  "corte": [
+   0,
+   169.76
+  ],
+  "duracao": 169.76,
+  "entradas": [
+   12.0,
+   73.5,
+   94.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -9.3,
+  "isrc": "USUAN1700046",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700046",
+  "titulo": "incompetech: Return of the Mummy",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Return%20of%20the%20Mummy.mp3"
+ },
+ "km_myst_moor": {
+  "I": -23.0,
+  "I_fonte": -20.4,
+  "LRA": 6.8,
+  "TP": -2.7,
+  "TP_fonte": -0.3,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Myst%20on%20the%20Moor.mp3",
+  "bytes": 2354401,
+  "climax": 110.5,
+  "corte": [
+   0,
+   229.04
+  ],
+  "duracao": 229.04,
+  "entradas": [
+   10.0,
+   32.0,
+   59.5,
+   81.5,
+   109.5,
+   138.0,
+   159.0,
+   192.0
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -2.6,
+  "isrc": "USUAN1600007",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600007",
+  "titulo": "incompetech: Myst on the Moor",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Myst%20on%20the%20Moor.mp3"
+ },
+ "km_mystery_bazaar": {
+  "I": -23.1,
+  "I_fonte": -20.6,
+  "LRA": 6.6,
+  "TP": -5.0,
+  "TP_fonte": -2.6,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mystery%20Bazaar.mp3",
+  "bytes": 1849250,
+  "climax": 11.5,
+  "corte": [
+   0,
+   158.45
+  ],
+  "duracao": 158.45,
+  "entradas": [
+   31.0,
+   69.0,
+   120.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -2.4,
+  "isrc": "USUAN1700005",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700005",
+  "titulo": "incompetech: Mystery Bazaar",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mystery%20Bazaar.mp3"
+ },
+ "km_noble_race": {
+  "I": -23.1,
+  "I_fonte": -20.6,
+  "LRA": 17.2,
+  "TP": -2.9,
+  "TP_fonte": 0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Noble%20Race.mp3",
+  "bytes": 3020740,
+  "climax": 134.0,
+  "corte": [
+   0,
+   315.61
+  ],
+  "duracao": 315.61,
+  "entradas": [
+   34.5,
+   77.0,
+   100.5,
+   127.5,
+   222.0,
+   256.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -2.4,
+  "isrc": "USUAN1100888",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100888",
+  "titulo": "incompetech: Noble Race",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Noble%20Race.mp3"
+ },
+ "km_old_road": {
+  "I": -23.1,
+  "I_fonte": -16.4,
+  "LRA": 2.6,
+  "TP": -9.0,
+  "TP_fonte": -2.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Old%20Road.mp3",
+  "bytes": 1339230,
+  "climax": 7.5,
+  "corte": [
+   0,
+   113.95
+  ],
+  "duracao": 113.95,
+  "entradas": [],
+  "ganho": 0.1,
+  "ganho_aplicado": -6.6,
+  "isrc": "USUAN1100725",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100725",
+  "titulo": "incompetech: Old Road",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Old%20Road.mp3"
+ },
+ "km_opium": {
+  "I": -23.0,
+  "I_fonte": -15.0,
+  "LRA": 4.0,
+  "TP": -8.2,
+  "TP_fonte": -0.4,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Opium.mp3",
+  "bytes": 3946049,
+  "climax": 90.5,
+  "corte": [
+   0,
+   369.14
+  ],
+  "duracao": 369.14,
+  "entradas": [
+   16.0,
+   46.0,
+   75.5,
+   124.5,
+   259.5,
+   338.0
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -8.0,
+  "isrc": "USUAN1100371",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100371",
+  "titulo": "incompetech: Opium",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Opium.mp3"
+ },
+ "km_ossuary": {
+  "I": -23.1,
+  "I_fonte": -19.8,
+  "LRA": 8.7,
+  "TP": -7.1,
+  "TP_fonte": -3.9,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ossuary%201%20-%20A%20Beginning.mp3",
+  "bytes": 1907186,
+  "climax": 142.5,
+  "corte": [
+   0,
+   188.05
+  ],
+  "duracao": 188.05,
+  "entradas": [
+   64.0,
+   100.0,
+   141.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -3.2,
+  "isrc": "USUAN1500043",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500043",
+  "titulo": "incompetech: Ossuary 1 - A Beginning",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ossuary%201%20-%20A%20Beginning.mp3"
+ },
+ "km_pippin": {
+  "I": -23.0,
+  "I_fonte": -16.6,
+  "LRA": 4.8,
+  "TP": -8.9,
+  "TP_fonte": -2.5,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pippin%20the%20Hunchback.mp3",
+  "bytes": 2121669,
+  "climax": 101.0,
+  "corte": [
+   0,
+   193.25
+  ],
+  "duracao": 193.25,
+  "entradas": [
+   11.0,
+   116.0,
+   159.0
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -6.4,
+  "isrc": "USUAN1400005",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400005",
+  "titulo": "incompetech: Pippin the Hunchback",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pippin%20the%20Hunchback.mp3"
+ },
+ "km_pyre": {
+  "I": -23.1,
+  "I_fonte": -16.1,
+  "LRA": 8.3,
+  "TP": -6.7,
+  "TP_fonte": -0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Pyre.mp3",
+  "bytes": 2368585,
+  "climax": 140.0,
+  "corte": [
+   0,
+   233.4
+  ],
+  "duracao": 233.4,
+  "entradas": [
+   11.5,
+   41.5,
+   83.5,
+   110.0,
+   155.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -6.9,
+  "isrc": "USUAN1100846",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100846",
+  "titulo": "incompetech: The Pyre",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Pyre.mp3"
+ },
+ "km_ripples": {
+  "I": -23.0,
+  "I_fonte": -17.8,
+  "LRA": 8.0,
+  "TP": -5.3,
+  "TP_fonte": -0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ripples.mp3",
+  "bytes": 2048557,
+  "climax": 139.5,
+  "corte": [
+   0,
+   205.45
+  ],
+  "duracao": 205.45,
+  "entradas": [
+   8.5,
+   33.0,
+   56.5,
+   81.5,
+   132.5,
+   170.5
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -5.2,
+  "isrc": "USUAN1100691",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100691",
+  "titulo": "incompetech: Ripples",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ripples.mp3"
+ },
+ "km_rynos": {
+  "I": -23.1,
+  "I_fonte": -12.5,
+  "LRA": 14.4,
+  "TP": -9.5,
+  "TP_fonte": -0.0,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Rynos%20Theme.mp3",
+  "bytes": 1950776,
+  "climax": 46.5,
+  "corte": [
+   0,
+   185.67
+  ],
+  "duracao": 185.67,
+  "entradas": [
+   29.0,
+   119.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -10.5,
+  "isrc": "USUAN1600016",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600016",
+  "titulo": "incompetech: Rynos Theme",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Rynos%20Theme.mp3"
+ },
+ "km_scarab": {
+  "I": -23.0,
+  "I_fonte": -16.9,
+  "LRA": 7.4,
+  "TP": -5.6,
+  "TP_fonte": 0.4,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Curse%20of%20the%20Scarab.mp3",
+  "bytes": 3811018,
+  "climax": 216.0,
+  "corte": [
+   0,
+   327.23
+  ],
+  "duracao": 327.23,
+  "entradas": [
+   18.5,
+   59.0,
+   244.0,
+   284.5
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -6.1,
+  "isrc": "USUAN1600014",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600014",
+  "titulo": "incompetech: Curse of the Scarab",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Curse%20of%20the%20Scarab.mp3"
+ },
+ "km_senbazuru": {
+  "I": -23.1,
+  "I_fonte": -15.3,
+  "LRA": 9.0,
+  "TP": -8.0,
+  "TP_fonte": -0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Senbazuru.mp3",
+  "bytes": 913440,
+  "climax": 41.0,
+  "corte": [
+   0,
+   94.06
+  ],
+  "duracao": 94.06,
+  "entradas": [
+   12.0,
+   35.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -7.7,
+  "isrc": "USUAN1100821",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100821",
+  "titulo": "incompetech: Senbazuru",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Senbazuru.mp3"
+ },
+ "km_snake_lady": {
+  "I": -23.0,
+  "I_fonte": -15.5,
+  "LRA": 11.5,
+  "TP": -7.2,
+  "TP_fonte": -0.0,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Tenebrous%20Brothers%20Carnival%20-%20Snake%20Lady.mp3",
+  "bytes": 1973056,
+  "climax": 61.0,
+  "corte": [
+   0,
+   201.6
+  ],
+  "duracao": 201.6,
+  "entradas": [
+   10.5,
+   54.0,
+   76.0,
+   96.5,
+   121.0,
+   143.5
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -7.5,
+  "isrc": "USUAN1100670",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100670",
+  "titulo": "incompetech: Tenebrous Brothers Carnival - Snake Lady",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Tenebrous%20Brothers%20Carnival%20-%20Snake%20Lady.mp3"
+ },
+ "km_tabuk": {
+  "I": -23.1,
+  "I_fonte": -15.2,
+  "LRA": 4.3,
+  "TP": -8.2,
+  "TP_fonte": -0.2,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Tabuk.mp3",
+  "bytes": 1880695,
+  "climax": 139.0,
+  "corte": [
+   0,
+   158.56
+  ],
+  "duracao": 158.56,
+  "entradas": [
+   10.5,
+   119.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -7.8,
+  "isrc": "USUAN1100818",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100818",
+  "titulo": "incompetech: Tabuk",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Tabuk.mp3"
+ },
+ "km_teller_tales": {
+  "I": -23.1,
+  "I_fonte": -22.3,
+  "LRA": 6.6,
+  "TP": -3.1,
+  "TP_fonte": -2.3,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Teller%20of%20the%20Tales.mp3",
+  "bytes": 2076033,
+  "climax": 187.0,
+  "corte": [
+   0,
+   212.37
+  ],
+  "duracao": 212.37,
+  "entradas": [
+   12.0,
+   53.0,
+   92.0,
+   121.5,
+   149.5,
+   181.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -0.7,
+  "isrc": "USUAN1400020",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400020",
+  "titulo": "incompetech: Teller of the Tales",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Teller%20of%20the%20Tales.mp3"
+ },
+ "km_tempting": {
+  "I": -23.1,
+  "I_fonte": -17.9,
+  "LRA": 12.8,
+  "TP": -5.1,
+  "TP_fonte": -0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Tempting%20Secrets.mp3",
+  "bytes": 1881330,
+  "climax": 0.0,
+  "corte": [
+   0,
+   182.17
+  ],
+  "duracao": 182.17,
+  "entradas": [],
+  "ganho": 0.1,
+  "ganho_aplicado": -5.1,
+  "isrc": "USUAN1300038",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300038",
+  "titulo": "incompetech: Tempting Secrets",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Tempting%20Secrets.mp3"
+ },
+ "km_thatched": {
+  "I": -23.0,
+  "I_fonte": -12.4,
+  "LRA": 5.6,
+  "TP": -10.3,
+  "TP_fonte": -0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Thatched%20Villagers.mp3",
+  "bytes": 2805759,
+  "climax": 89.0,
+  "corte": [
+   0,
+   245.16
+  ],
+  "duracao": 245.16,
+  "entradas": [],
+  "ganho": 0.0,
+  "ganho_aplicado": -10.6,
+  "isrc": "USUAN1100720",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100720",
+  "titulo": "incompetech: Thatched Villagers",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Thatched%20Villagers.mp3"
+ },
+ "km_unlight": {
+  "I": -23.1,
+  "I_fonte": -17.0,
+  "LRA": 10.2,
+  "TP": -5.9,
+  "TP_fonte": -0.5,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unlight.mp3",
+  "bytes": 2194130,
+  "climax": 46.5,
+  "corte": [
+   0,
+   189.3
+  ],
+  "duracao": 189.3,
+  "entradas": [
+   72.0,
+   98.5,
+   121.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -6.0,
+  "isrc": "USUAN1100878",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100878",
+  "titulo": "incompetech: Unlight",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unlight.mp3"
+ },
+ "km_village_consort": {
+  "I": -23.0,
+  "I_fonte": -9.3,
+  "LRA": 6.1,
+  "TP": -13.5,
+  "TP_fonte": -0.1,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Village%20Consort.mp3",
+  "bytes": 2190211,
+  "climax": 192.5,
+  "corte": [
+   0,
+   214.8
+  ],
+  "duracao": 214.8,
+  "entradas": [
+   88.5,
+   169.5
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -13.7,
+  "isrc": "USUAN1700007",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700007",
+  "titulo": "incompetech: Village Consort",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Village%20Consort.mp3"
+ },
+ "km_volatile": {
+  "I": -23.1,
+  "I_fonte": -7.9,
+  "LRA": 7.9,
+  "TP": -12.1,
+  "TP_fonte": 1.2,
+  "baixado": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3",
+  "bytes": 1851171,
+  "climax": 132.0,
+  "corte": [
+   0,
+   165.35
+  ],
+  "duracao": 165.35,
+  "entradas": [
+   95.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -15.1,
+  "isrc": "USUAN1400039",
+  "lic_commons": "CC BY 4.0 (incompetech)",
+  "pagina": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400039",
+  "titulo": "incompetech: Volatile Reaction",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3"
+ },
+ "kol_nidrei": {
+  "I": -23.1,
+  "I_fonte": -21.1,
+  "LRA": 14.1,
+  "TP": -5.8,
+  "TP_fonte": -4.0,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/9/93/Kol_Nidrei_-_Chamber_Orchestra_-_United_States_Marine_Band.opus",
+  "bytes": 4396302,
+  "climax": 370.0,
+  "corte": [
+   0,
+   420
+  ],
+  "duracao": 420.0,
+  "entradas": [
+   23.0,
+   72.0,
+   101.0,
+   129.5,
+   152.0,
+   177.5,
+   200.5,
+   223.0,
+   243.0,
+   289.5,
+   322.5,
+   347.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -1.9,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Kol_Nidrei_-_Chamber_Orchestra_-_United_States_Marine_Band.opus",
+  "titulo": "File:Kol Nidrei - Chamber Orchestra - United States Marine Band.opus",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Kol_Nidrei_-_Chamber_Orchestra_-_United_States_Marine_Band.opus"
+ },
+ "lamentacao": {
+  "I": -23.0,
+  "I_fonte": -22.2,
+  "LRA": 12.1,
+  "TP": -2.0,
+  "TP_fonte": -0.9,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b7/Lamentation.III.Karsamstag.ogg/Lamentation.III.Karsamstag.ogg.mp3",
+  "bytes": 4096033,
+  "climax": 111.5,
+  "corte": [
+   0,
+   369.43
+  ],
+  "duracao": 369.43,
+  "entradas": [
+   15.5,
+   43.5,
+   75.5,
+   99.0,
+   131.5,
+   155.5,
+   186.0,
+   212.5,
+   244.5,
+   270.5,
+   306.0,
+   331.0
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -0.8,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lamentation.III.Karsamstag.ogg",
+  "titulo": "File:Lamentation.III.Karsamstag.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Lamentation.III.Karsamstag.ogg"
+ },
+ "mahler2_final": {
+  "I": -21.4,
+  "I_fonte": -13.2,
+  "LRA": 19.5,
+  "TP": -8.6,
+  "TP_fonte": 1.2,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c9/Mahler_Symphony_no._2%2C_V._Im_Tempo_des_Scherzos.ogg/Mahler_Symphony_no._2%2C_V._Im_Tempo_des_Scherzos.ogg.mp3",
+  "bytes": 5092398,
+  "climax": 333.0,
+  "corte": [
+   1620,
+   2126.92
+  ],
+  "duracao": 506.92,
+  "entradas": [
+   33.0,
+   62.5,
+   84.5,
+   132.5,
+   215.0,
+   262.0,
+   332.0,
+   377.0,
+   471.5
+  ],
+  "ganho": -1.6,
+  "ganho_aplicado": -9.8,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mahler_Symphony_no._2,_V._Im_Tempo_des_Scherzos.ogg",
+  "titulo": "File:Mahler Symphony no. 2, V. Im Tempo des Scherzos.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Mahler_Symphony_no._2%2C_V._Im_Tempo_des_Scherzos.ogg"
+ },
+ "mar_aurora": {
+  "I": -23.1,
+  "I_fonte": -26.9,
+  "LRA": 16.5,
+  "TP": -2.4,
+  "TP_fonte": -6.0,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/51/La_mer_-_I._De_l%27aube_%C3%A0_midi_sur_la_mer_-_Concert_Band_-_United_States_Air_Force_Band.mp3/La_mer_-_I._De_l%27aube_%C3%A0_midi_sur_la_mer_-_Concert_Band_-_United_States_Air_Force_Band.mp3.ogg",
+  "bytes": 4648858,
+  "climax": 370.5,
+  "corte": [
+   0,
+   480
+  ],
+  "duracao": 480.0,
+  "entradas": [
+   60.0,
+   92.5,
+   212.5,
+   246.5,
+   273.5,
+   310.5,
+   337.0,
+   363.0,
+   436.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": 3.9,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:La_mer_-_I._De_l%27aube_%C3%A0_midi_sur_la_mer_-_Concert_Band_-_United_States_Air_Force_Band.mp3",
+  "titulo": "File:La mer - I. De l'aube à midi sur la mer - Concert Band - United States Air Force Band.mp3",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/La_mer_-_I._De_l%27aube_%C3%A0_midi_sur_la_mer_-_Concert_Band_-_United_States_Air_Force_Band.mp3"
+ },
+ "mar_ondas": {
+  "I": -23.7,
+  "I_fonte": -23.3,
+  "LRA": 16.6,
+  "TP": -1.3,
+  "TP_fonte": -0.8,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a0/La_mer_-_II._Jeux_de_vagues_-_Concert_Band_-_United_States_Air_Force_Band.mp3/La_mer_-_II._Jeux_de_vagues_-_Concert_Band_-_United_States_Air_Force_Band.mp3.ogg",
+  "bytes": 3748609,
+  "climax": 316.0,
+  "corte": [
+   0,
+   405.02
+  ],
+  "duracao": 405.02,
+  "entradas": [
+   11.5,
+   73.0,
+   96.0,
+   129.5,
+   160.0,
+   202.5,
+   249.5,
+   281.0,
+   310.5,
+   345.0
+  ],
+  "ganho": 0.7,
+  "ganho_aplicado": -0.2,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:La_mer_-_II._Jeux_de_vagues_-_Concert_Band_-_United_States_Air_Force_Band.mp3",
+  "titulo": "File:La mer - II. Jeux de vagues - Concert Band - United States Air Force Band.mp3",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/La_mer_-_II._Jeux_de_vagues_-_Concert_Band_-_United_States_Air_Force_Band.mp3"
+ },
+ "mar_vento": {
+  "I": -23.2,
+  "I_fonte": -19.4,
+  "LRA": 19.3,
+  "TP": -2.7,
+  "TP_fonte": 0.4,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/50/La_mer_-_III._Dialogue_du_vent_et_de_la_mer_-_Concert_Band_-_United_States_Air_Force_Band.mp3/La_mer_-_III._Dialogue_du_vent_et_de_la_mer_-_Concert_Band_-_United_States_Air_Force_Band.mp3.ogg",
+  "bytes": 4772849,
+  "climax": 464.0,
+  "corte": [
+   0,
+   490.71
+  ],
+  "duracao": 490.71,
+  "entradas": [
+   10.0,
+   89.5,
+   115.0,
+   144.5,
+   177.0,
+   236.0,
+   260.5,
+   296.0,
+   326.5,
+   366.0,
+   397.0,
+   449.5
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -3.6,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:La_mer_-_III._Dialogue_du_vent_et_de_la_mer_-_Concert_Band_-_United_States_Air_Force_Band.mp3",
+  "titulo": "File:La mer - III. Dialogue du vent et de la mer - Concert Band - United States Air Force Band.mp3",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/La_mer_-_III._Dialogue_du_vent_et_de_la_mer_-_Concert_Band_-_United_States_Air_Force_Band.mp3"
+ },
+ "marcha_hungara": {
+  "I": -23.2,
+  "I_fonte": -16.5,
+  "LRA": 19.2,
+  "TP": -6.2,
+  "TP_fonte": 0.3,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e0/Marche_Hongroise_-_U.S._Marine_Band.ogg/Marche_Hongroise_-_U.S._Marine_Band.ogg.mp3",
+  "bytes": 3094240,
+  "climax": 273.5,
+  "corte": [
+   0,
+   296.77
+  ],
+  "duracao": 296.77,
+  "entradas": [
+   9.5,
+   30.5,
+   73.5,
+   94.0,
+   116.0,
+   143.0,
+   170.0,
+   199.0,
+   219.0,
+   250.0
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -6.5,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Marche_Hongroise_-_U.S._Marine_Band.ogg",
+  "titulo": "File:Marche Hongroise - U.S. Marine Band.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Marche_Hongroise_-_U.S._Marine_Band.ogg"
+ },
+ "marcha_indiana": {
+  "I": -23.2,
+  "I_fonte": -21.8,
+  "LRA": 14.6,
+  "TP": -3.1,
+  "TP_fonte": -1.6,
+  "baixado": "transcodificação do Commons (.mp3)",
+  "bytes": 2673067,
+  "climax": 131.5,
+  "corte": [
+   0,
+   251.69
+  ],
+  "duracao": 251.69,
+  "entradas": [
+   11.0,
+   63.0,
+   174.0
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -1.2,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Marche_Indienne_-_U.S._Marine_Band.ogg",
+  "titulo": "File:Marche Indienne - U.S. Marine Band.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Marche_Indienne_-_U.S._Marine_Band.ogg"
+ },
+ "marte": {
+  "I": -23.2,
+  "I_fonte": -14.6,
+  "LRA": 18.8,
+  "TP": -7.5,
+  "TP_fonte": 0.6,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/54/Gustav_Holst_-_the_planets%2C_op._32_-_i._mars%2C_the_bringer_of_war.ogg/Gustav_Holst_-_the_planets%2C_op._32_-_i._mars%2C_the_bringer_of_war.ogg.mp3",
+  "bytes": 5439348,
+  "climax": 83.0,
+  "corte": [
+   0,
+   498.26
+  ],
+  "duracao": 498.26,
+  "entradas": [
+   28.5,
+   68.0,
+   217.5,
+   272.0,
+   319.0,
+   452.5
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -8.4,
+  "lic_commons": "Attribution",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Gustav_Holst_-_the_planets,_op._32_-_i._mars,_the_bringer_of_war.ogg",
+  "titulo": "File:Gustav Holst - the planets, op. 32 - i. mars, the bringer of war.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Gustav_Holst_-_the_planets%2C_op._32_-_i._mars%2C_the_bringer_of_war.ogg"
+ },
+ "monte_calvo": {
+  "I": -23.1,
+  "I_fonte": -20.0,
+  "LRA": 22.9,
+  "TP": -3.2,
+  "TP_fonte": -0.1,
+  "bytes": 6644516,
+  "climax": 361.0,
+  "corte": [
+   0,
+   733.2
+  ],
+  "duracao": 733.2,
+  "entradas": [
+   9.0,
+   33.5,
+   56.5,
+   80.5,
+   175.0,
+   224.5,
+   295.0,
+   320.5,
+   359.5,
+   434.5,
+   489.0,
+   614.0,
+   645.0,
+   685.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -3.0,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Modest_Mussorgsky_-_night_on_bald_mountain.ogg",
+  "titulo": "File:Modest Mussorgsky - night on bald mountain.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Modest_Mussorgsky_-_night_on_bald_mountain.ogg"
+ },
+ "morte_ase": {
+  "I": -23.0,
+  "I_fonte": -20.0,
+  "LRA": 21.3,
+  "TP": -6.1,
+  "TP_fonte": -3.0,
+  "bytes": 2793699,
+  "climax": 118.0,
+  "corte": [
+   0,
+   273.73
+  ],
+  "duracao": 273.73,
+  "entradas": [
+   66.5,
+   87.0,
+   112.0,
+   135.0,
+   170.5,
+   196.5,
+   235.0
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -3.0,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Peer_Gynt_Suite_No._1,_Op._46_-_II._Aase%27s_Death.ogg",
+  "titulo": "File:Peer Gynt Suite No. 1, Op. 46 - II. Aase's Death.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Peer_Gynt_Suite_No._1%2C_Op._46_-_II._Aase%27s_Death.ogg"
+ },
+ "mozart40_i": {
+  "I": -23.2,
+  "I_fonte": -16.8,
+  "LRA": 14.5,
+  "TP": -6.9,
+  "TP_fonte": -0.8,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a8/Mozart_-_Symphony_No._40_in_G_minor%2C_K550_-_I._Molto_allegro_%28Musopen_Symphony%29.flac/Mozart_-_Symphony_No._40_in_G_minor%2C_K550_-_I._Molto_allegro_%28Musopen_Symphony%29.flac.mp3",
+  "bytes": 3689982,
+  "climax": 247.5,
+  "corte": [
+   0,
+   358.81
+  ],
+  "duracao": 358.81,
+  "entradas": [
+   26.0,
+   50.0,
+   83.0,
+   103.0,
+   124.0,
+   163.5,
+   197.0,
+   220.0,
+   267.5,
+   307.5,
+   327.5
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -6.2,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mozart_-_Symphony_No._40_in_G_minor,_K550_-_I._Molto_allegro_(Musopen_Symphony).flac",
+  "titulo": "File:Mozart - Symphony No. 40 in G minor, K550 - I. Molto allegro (Musopen Symphony).flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Mozart_-_Symphony_No._40_in_G_minor%2C_K550_-_I._Molto_allegro_%28Musopen_Symphony%29.flac"
+ },
+ "oberon": {
+  "I": -23.2,
+  "I_fonte": -19.6,
+  "LRA": 19.7,
+  "TP": -6.0,
+  "TP_fonte": -2.6,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9f/Oberon_Overture.ogg/Oberon_Overture.ogg.mp3",
+  "bytes": 4336700,
+  "climax": 380.5,
+  "corte": [
+   0,
+   480
+  ],
+  "duracao": 480.0,
+  "entradas": [
+   12.5,
+   38.5,
+   66.0,
+   103.0,
+   179.0,
+   227.0,
+   258.5,
+   282.0,
+   318.0,
+   396.5,
+   434.5
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -3.4,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Oberon_Overture.ogg",
+  "titulo": "File:Oberon Overture.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Oberon_Overture.ogg"
+ },
+ "orient_occident": {
+  "I": -23.1,
+  "I_fonte": -21.7,
+  "LRA": 20.7,
+  "TP": -2.1,
+  "TP_fonte": -1.0,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/9/98/Orient_et_Occident_-_U.S._Marine_Band.ogg",
+  "bytes": 5008487,
+  "climax": 469.0,
+  "corte": [
+   0,
+   501.0
+  ],
+  "duracao": 501.0,
+  "entradas": [
+   19.0,
+   56.5,
+   90.0,
+   130.0,
+   208.5,
+   240.5,
+   260.5,
+   290.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -1.3,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Orient_et_Occident_-_U.S._Marine_Band.ogg",
+  "titulo": "File:Orient et Occident - U.S. Marine Band.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Orient_et_Occident_-_U.S._Marine_Band.ogg"
+ },
+ "outono_i": {
+  "I": -23.1,
+  "I_fonte": -20.4,
+  "LRA": 19.5,
+  "TP": -4.8,
+  "TP_fonte": -2.1,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c4/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Autumn%2C_RV_293_-_I._Allegro.ogg/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Autumn%2C_RV_293_-_I._Allegro.ogg.mp3",
+  "bytes": 3634978,
+  "climax": 138.0,
+  "corte": [
+   0,
+   329.34
+  ],
+  "duracao": 329.34,
+  "entradas": [
+   12.5,
+   36.0,
+   101.0,
+   133.0,
+   154.0,
+   176.0,
+   222.0,
+   242.5,
+   272.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -2.6,
+  "lic_commons": "PDM-owner",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Autumn,_RV_293_-_I._Allegro.ogg",
+  "titulo": "File:The Modena Chamber Orchestra - Vivaldi's Autumn, RV 293 - I. Allegro.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Autumn%2C_RV_293_-_I._Allegro.ogg"
+ },
+ "outono_iii": {
+  "I": -23.1,
+  "I_fonte": -20.6,
+  "LRA": 10.6,
+  "TP": -3.3,
+  "TP_fonte": -1.3,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/79/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Autumn%2C_RV_293_-_III._Allegro.ogg/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Autumn%2C_RV_293_-_III._Allegro.ogg.mp3",
+  "bytes": 2244770,
+  "climax": 177.5,
+  "corte": [
+   0,
+   202.38
+  ],
+  "duracao": 202.38,
+  "entradas": [
+   32.0,
+   94.0,
+   128.0,
+   152.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -2.4,
+  "lic_commons": "PDM-owner",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Autumn,_RV_293_-_III._Allegro.ogg",
+  "titulo": "File:The Modena Chamber Orchestra - Vivaldi's Autumn, RV 293 - III. Allegro.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Autumn%2C_RV_293_-_III._Allegro.ogg"
+ },
+ "palestrina_kyrie": {
+  "I": -23.1,
+  "I_fonte": -14.8,
+  "LRA": 7.4,
+  "TP": -8.0,
+  "TP_fonte": -0.3,
+  "bytes": 1663295,
+  "climax": 187.0,
+  "corte": [
+   0,
+   213.71
+  ],
+  "duracao": 213.71,
+  "entradas": [
+   12.5,
+   65.5,
+   94.5,
+   138.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -8.2,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Missa_Papae_Marcelli_-_I._Kyrie.flac",
+  "titulo": "File:Missa Papae Marcelli - I. Kyrie.flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Missa_Papae_Marcelli_-_I._Kyrie.flac"
+ },
+ "partita_adagio": {
+  "I": -23.1,
+  "I_fonte": -24.4,
+  "LRA": 7.5,
+  "TP": -5.5,
+  "TP_fonte": -6.6,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/60/Mozart%27s_Serenade_No._10_%22Grand_Partita%22_-_III._Adagio._Andante_-_United_States_Marine_Band.mp3/Mozart%27s_Serenade_No._10_%22Grand_Partita%22_-_III._Adagio._Andante_-_United_States_Marine_Band.mp3.ogg",
+  "bytes": 2532278,
+  "climax": 274.0,
+  "corte": [
+   0,
+   332.52
+  ],
+  "duracao": 332.52,
+  "entradas": [
+   64.0,
+   122.5,
+   178.5,
+   235.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": 1.4,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mozart%27s_Serenade_No._10_%22Grand_Partita%22_-_III._Adagio._Andante_-_United_States_Marine_Band.mp3",
+  "titulo": "File:Mozart's Serenade No. 10 \"Grand Partita\" - III. Adagio. Andante - United States Marine Band.mp3",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mozart%27s_Serenade_No._10_%22Grand_Partita%22_-_III._Adagio._Andante_-_United_States_Marine_Band.mp3"
+ },
+ "passo_mezzo": {
+  "I": -23.2,
+  "I_fonte": -23.5,
+  "LRA": 13.6,
+  "TP": -5.6,
+  "TP_fonte": -6.0,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0a/Passo_mezzo_e_mascherada.ogg/Passo_mezzo_e_mascherada.ogg.mp3",
+  "bytes": 2551712,
+  "climax": 201.5,
+  "corte": [
+   0,
+   241.22
+  ],
+  "duracao": 241.22,
+  "entradas": [
+   18.5,
+   41.5,
+   87.0,
+   119.5,
+   143.5,
+   180.0,
+   201.5
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": 0.5,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Passo_mezzo_e_mascherada.ogg",
+  "titulo": "File:Passo mezzo e mascherada.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Passo_mezzo_e_mascherada.ogg"
+ },
+ "polovtsiana": {
+  "I": -23.3,
+  "I_fonte": -27.5,
+  "LRA": 14.8,
+  "TP": -3.1,
+  "TP_fonte": -8.9,
+  "baixado": "transcodificação do Commons (.mp3)",
+  "bytes": 1899749,
+  "climax": 202.5,
+  "corte": [
+   0,
+   240.02
+  ],
+  "duracao": 240.02,
+  "entradas": [
+   127.5,
+   160.5,
+   199.0
+  ],
+  "ganho": 0.3,
+  "ganho_aplicado": 4.5,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:PDP-CH_-_Staatskapelle_Berlin_-_Leo_Blech_-_Prince_Igor_-_Alexander_Borodin_-_Dance_No._8_-_Electrola-ej609-62-788.flac",
+  "titulo": "File:PDP-CH - Staatskapelle Berlin - Leo Blech - Prince Igor - Alexander Borodin - Dance No. 8 - Electrola-ej609-62-788.flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/PDP-CH_-_Staatskapelle_Berlin_-_Leo_Blech_-_Prince_Igor_-_Alexander_Borodin_-_Dance_No._8_-_Electrola-ej609-62-788.flac"
+ },
+ "pompa": {
+  "I": -23.2,
+  "I_fonte": -23.9,
+  "LRA": 12.2,
+  "TP": -6.2,
+  "TP_fonte": -7.6,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/28/ELGAR_Pomp_and_Circumstance_in_D%2C_Opus_39%2C_No._1_-_United_States_Marine_Band.mp3/ELGAR_Pomp_and_Circumstance_in_D%2C_Opus_39%2C_No._1_-_United_States_Marine_Band.mp3.ogg",
+  "bytes": 3420055,
+  "climax": 308.5,
+  "corte": [
+   0,
+   345.96
+  ],
+  "duracao": 345.96,
+  "entradas": [
+   38.5,
+   82.5,
+   117.0,
+   137.5,
+   199.5,
+   225.5,
+   255.0
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": 0.9,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:ELGAR_Pomp_and_Circumstance_in_D,_Opus_39,_No._1_-_United_States_Marine_Band.mp3",
+  "titulo": "File:ELGAR Pomp and Circumstance in D, Opus 39, No. 1 - United States Marine Band.mp3",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/ELGAR_Pomp_and_Circumstance_in_D%2C_Opus_39%2C_No._1_-_United_States_Marine_Band.mp3"
+ },
+ "porta_kiev": {
+  "I": -23.1,
+  "I_fonte": -19.4,
+  "LRA": 17.4,
+  "TP": -3.5,
+  "TP_fonte": -0.1,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c1/Skidmore_College_Orchestra_-_15_-_X_La_grande_porte_de_Kiev_Allegro_alla_breve_Maestoso_Con_gran.ogg/Skidmore_College_Orchestra_-_15_-_X_La_grande_porte_de_Kiev_Allegro_alla_breve_Maestoso_Con_gran.ogg.mp3",
+  "bytes": 3359053,
+  "climax": 306.0,
+  "corte": [
+   0,
+   329.37
+  ],
+  "duracao": 329.37,
+  "entradas": [
+   12.0,
+   32.5,
+   89.0,
+   154.5,
+   188.5,
+   231.5,
+   272.5,
+   294.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -3.6,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Skidmore_College_Orchestra_-_15_-_X_La_grande_porte_de_Kiev_Allegro_alla_breve_Maestoso_Con_gran.ogg",
+  "titulo": "File:Skidmore College Orchestra - 15 - X La grande porte de Kiev Allegro alla breve Maestoso Con gran.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Skidmore_College_Orchestra_-_15_-_X_La_grande_porte_de_Kiev_Allegro_alla_breve_Maestoso_Con_gran.ogg"
+ },
+ "primavera_i": {
+  "I": -23.1,
+  "I_fonte": -20.3,
+  "LRA": 14.6,
+  "TP": -5.5,
+  "TP_fonte": -2.8,
+  "baixado": "transcodificação do Commons (.mp3)",
+  "bytes": 2377618,
+  "climax": 162.5,
+  "corte": [
+   0,
+   214.03
+  ],
+  "duracao": 214.03,
+  "entradas": [
+   41.0,
+   67.0,
+   99.5,
+   138.0,
+   180.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -2.7,
+  "lic_commons": "PDM-owner",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Spring,_RV_269_-_I._Allegro.ogg",
+  "titulo": "File:The Modena Chamber Orchestra - Vivaldi's Spring, RV 269 - I. Allegro.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Spring%2C_RV_269_-_I._Allegro.ogg"
+ },
+ "primavera_iii": {
+  "I": -23.1,
+  "I_fonte": -19.0,
+  "LRA": 15.7,
+  "TP": -7.4,
+  "TP_fonte": -3.4,
+  "baixado": "transcodificação do Commons (.mp3)",
+  "bytes": 2875490,
+  "climax": 178.0,
+  "corte": [
+   0,
+   258.16
+  ],
+  "duracao": 258.16,
+  "entradas": [
+   10.0,
+   40.0,
+   74.5,
+   112.5,
+   133.0,
+   167.0,
+   218.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -4.0,
+  "lic_commons": "PDM-owner",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Spring,_RV_269_-_III._Allegro.ogg",
+  "titulo": "File:The Modena Chamber Orchestra - Vivaldi's Spring, RV 269 - III. Allegro.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Spring%2C_RV_269_-_III._Allegro.ogg"
+ },
+ "quarteto_adagio": {
+  "I": -23.0,
+  "I_fonte": -24.1,
+  "LRA": 12.7,
+  "TP": -3.7,
+  "TP_fonte": -4.8,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7d/Beethoven_StringQuartetNo.6inBFlatMajorOp.18_LudwigVanBeethoven-StringQuartetNo.6InBFlatMajorOp.18No.6-02-AdagioMaNonTroppo.ogg/Beethoven_StringQuartetNo.6inBFlatMajorOp.18_LudwigVanBeethoven-StringQuartetNo.6InBFlatMajorOp.18No.6-02-AdagioMaNonTroppo.ogg.mp3",
+  "bytes": 3984904,
+  "climax": 129.0,
+  "corte": [
+   0,
+   421.82
+  ],
+  "duracao": 421.82,
+  "entradas": [
+   14.5,
+   40.5,
+   85.5,
+   105.5,
+   127.0,
+   147.5,
+   175.5,
+   204.5,
+   240.5,
+   273.0,
+   295.5,
+   318.5,
+   354.0,
+   384.5
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": 1.1,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Beethoven_StringQuartetNo.6inBFlatMajorOp.18_LudwigVanBeethoven-StringQuartetNo.6InBFlatMajorOp.18No.6-02-AdagioMaNonTroppo.ogg",
+  "titulo": "File:Beethoven StringQuartetNo.6inBFlatMajorOp.18 LudwigVanBeethoven-StringQuartetNo.6InBFlatMajorOp.18No.6-02-AdagioMaNonTroppo.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Beethoven_StringQuartetNo.6inBFlatMajorOp.18_LudwigVanBeethoven-StringQuartetNo.6InBFlatMajorOp.18No.6-02-AdagioMaNonTroppo.ogg"
+ },
+ "rainha_saba": {
+  "I": -23.1,
+  "I_fonte": -20.8,
+  "LRA": 9.8,
+  "TP": -7.1,
+  "TP_fonte": -4.5,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Charles_Gounod_-_U.S._Marine_Band_-_Grand_March_from_La_reine_de_Saba.ogg",
+  "bytes": 2688202,
+  "climax": 8.5,
+  "corte": [
+   0,
+   305.94
+  ],
+  "duracao": 305.94,
+  "entradas": [
+   8.5,
+   84.5,
+   114.0,
+   147.5,
+   203.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -2.2,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Charles_Gounod_-_U.S._Marine_Band_-_Grand_March_from_La_reine_de_Saba.ogg",
+  "titulo": "File:Charles Gounod - U.S. Marine Band - Grand March from La reine de Saba.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Charles_Gounod_-_U.S._Marine_Band_-_Grand_March_from_La_reine_de_Saba.ogg"
+ },
+ "rei_montanha": {
+  "I": -23.1,
+  "I_fonte": -12.6,
+  "LRA": 24.6,
+  "TP": -9.7,
+  "TP_fonte": -0.1,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg",
+  "bytes": 1541365,
+  "climax": 101.0,
+  "corte": [
+   0,
+   154.09
+  ],
+  "duracao": 154.09,
+  "entradas": [
+   30.0,
+   99.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -10.4,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg",
+  "titulo": "File:Musopen - In the Hall Of The Mountain King.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg"
+ },
+ "requiem_introito": {
+  "I": -23.1,
+  "I_fonte": -15.1,
+  "LRA": 17.9,
+  "TP": -9.9,
+  "TP_fonte": -2.4,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/05/Mozart_-_Requiem_%28Krips%29_-_I._Introitus.flac/Mozart_-_Requiem_%28Krips%29_-_I._Introitus.flac.mp3",
+  "bytes": 2611897,
+  "climax": 238.5,
+  "corte": [
+   0,
+   303.9
+  ],
+  "duracao": 303.9,
+  "entradas": [
+   15.5,
+   42.0,
+   110.5,
+   135.5,
+   161.0,
+   198.5,
+   252.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -7.9,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mozart_-_Requiem_(Krips)_-_I._Introitus.flac",
+  "titulo": "File:Mozart - Requiem (Krips) - I. Introitus.flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Mozart_-_Requiem_%28Krips%29_-_I._Introitus.flac"
+ },
+ "requiem_lacrimosa": {
+  "I": -23.1,
+  "I_fonte": -16.8,
+  "LRA": 17.2,
+  "TP": -8.1,
+  "TP_fonte": -1.7,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a9/Mozart_-_Requiem_%28Krips%29_-_VIII._Lacrimosa.flac/Mozart_-_Requiem_%28Krips%29_-_VIII._Lacrimosa.flac.mp3",
+  "bytes": 1989515,
+  "climax": 47.5,
+  "corte": [
+   0,
+   233.0
+  ],
+  "duracao": 233.0,
+  "entradas": [
+   23.5,
+   62.5,
+   84.0,
+   107.5,
+   156.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -6.2,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mozart_-_Requiem_(Krips)_-_VIII._Lacrimosa.flac",
+  "titulo": "File:Mozart - Requiem (Krips) - VIII. Lacrimosa.flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Mozart_-_Requiem_%28Krips%29_-_VIII._Lacrimosa.flac"
+ },
+ "rex_tremendae": {
+  "I": -23.2,
+  "I_fonte": -15.7,
+  "LRA": 20.1,
+  "TP": -7.8,
+  "TP_fonte": -3.1,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4e/Mozart_-_Requiem_%28Krips%29_-_V._Rex_tremend%C3%A6.flac/Mozart_-_Requiem_%28Krips%29_-_V._Rex_tremend%C3%A6.flac.mp3",
+  "bytes": 1333725,
+  "climax": 111.5,
+  "corte": [
+   0,
+   179.0
+  ],
+  "duracao": 179.0,
+  "entradas": [
+   16.0,
+   39.5,
+   79.0,
+   143.5
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -7.3,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mozart_-_Requiem_(Krips)_-_V._Rex_tremend%C3%A6.flac",
+  "titulo": "File:Mozart - Requiem (Krips) - V. Rex tremendæ.flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Mozart_-_Requiem_%28Krips%29_-_V._Rex_tremend%C3%A6.flac"
+ },
+ "romeu_julieta": {
+  "I": -23.7,
+  "I_fonte": -26.9,
+  "LRA": 21.8,
+  "TP": -1.1,
+  "TP_fonte": -4.6,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a9/Pyotr_Ilyich_Tchaikovsky_-_romeo_and_juliet-_overture-fantasy.ogg/Pyotr_Ilyich_Tchaikovsky_-_romeo_and_juliet-_overture-fantasy.ogg.mp3",
+  "bytes": 6376655,
+  "climax": 703.5,
+  "corte": [
+   0,
+   720
+  ],
+  "duracao": 720.0,
+  "entradas": [
+   18.0,
+   120.5,
+   151.0,
+   173.0,
+   194.0,
+   289.5,
+   323.5,
+   345.0,
+   661.5,
+   682.0
+  ],
+  "ganho": 0.7,
+  "ganho_aplicado": 3.6,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pyotr_Ilyich_Tchaikovsky_-_romeo_and_juliet-_overture-fantasy.ogg",
+  "titulo": "File:Pyotr Ilyich Tchaikovsky - romeo and juliet- overture-fantasy.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Pyotr_Ilyich_Tchaikovsky_-_romeo_and_juliet-_overture-fantasy.ogg"
+ },
+ "sabbat": {
+  "I": -23.1,
+  "I_fonte": -18.7,
+  "LRA": 20.1,
+  "TP": -5.9,
+  "TP_fonte": -1.0,
+  "bytes": 6013595,
+  "climax": 525.0,
+  "corte": [
+   0,
+   543.97
+  ],
+  "duracao": 543.97,
+  "entradas": [
+   16.0,
+   37.0,
+   74.5,
+   142.5,
+   184.0,
+   237.0,
+   269.0,
+   292.0,
+   321.0,
+   347.0,
+   367.5,
+   391.0,
+   494.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -4.3,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:A_Dream_of_a_Witches%27_Sabbath_-_transcribed_by_Lt._Col._Jack_T._Cline_-_U.S._Marine_Band.ogg",
+  "titulo": "File:A Dream of a Witches' Sabbath - transcribed by Lt. Col. Jack T. Cline - U.S. Marine Band.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/A_Dream_of_a_Witches%27_Sabbath_-_transcribed_by_Lt._Col._Jack_T._Cline_-_U.S._Marine_Band.ogg"
+ },
+ "sarka": {
+  "I": -23.1,
+  "I_fonte": -23.2,
+  "LRA": 18.5,
+  "TP": -5.3,
+  "TP_fonte": -5.2,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6b/Bedrich_Smetana_-_ma_vlast_-_iii._sarka.ogg/Bedrich_Smetana_-_ma_vlast_-_iii._sarka.ogg.mp3",
+  "bytes": 5759159,
+  "climax": 584.5,
+  "corte": [
+   0,
+   667.63
+  ],
+  "duracao": 667.63,
+  "entradas": [
+   38.0,
+   94.5,
+   128.5,
+   151.5,
+   182.5,
+   245.5,
+   275.0,
+   306.5,
+   341.0,
+   469.0,
+   511.5,
+   583.0,
+   627.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": 0.2,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bedrich_Smetana_-_ma_vlast_-_iii._sarka.ogg",
+  "titulo": "File:Bedrich Smetana - ma vlast - iii. sarka.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Bedrich_Smetana_-_ma_vlast_-_iii._sarka.ogg"
+ },
+ "sch_bagda": {
+  "I": -23.1,
+  "I_fonte": -22.1,
+  "LRA": 14.5,
+  "TP": -3.1,
+  "TP_fonte": -5.3,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Rimsky-Korsakov._Scheherazade%2C_Symphonic_Suite%2C_Op._35_-_04_Festival_At_Baghdad_The_Sea.ogg",
+  "bytes": 4857141,
+  "climax": 499.0,
+  "corte": [
+   0,
+   700.74
+  ],
+  "duracao": 700.74,
+  "entradas": [
+   16.5,
+   47.0,
+   74.5,
+   125.5,
+   151.0,
+   179.5,
+   211.5,
+   263.5,
+   328.5,
+   354.0,
+   401.0,
+   549.5,
+   587.0,
+   653.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -0.9,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rimsky-Korsakov._Scheherazade,_Symphonic_Suite,_Op._35_-_04_Festival_At_Baghdad_The_Sea.ogg",
+  "titulo": "File:Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 04 Festival At Baghdad The Sea.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Rimsky-Korsakov._Scheherazade%2C_Symphonic_Suite%2C_Op._35_-_04_Festival_At_Baghdad_The_Sea.ogg"
+ },
+ "sch_kalandar": {
+  "I": -23.1,
+  "I_fonte": -22.0,
+  "LRA": 15.7,
+  "TP": -4.1,
+  "TP_fonte": -6.1,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Rimsky-Korsakov._Scheherazade%2C_Symphonic_Suite%2C_Op._35_-_02_The_Story_Of_The_Kalandar_Prince.ogg",
+  "bytes": 3110063,
+  "climax": 231.5,
+  "corte": [
+   0,
+   480
+  ],
+  "duracao": 480.0,
+  "entradas": [
+   16.0,
+   41.0,
+   62.5,
+   190.0,
+   214.5,
+   274.5,
+   337.0,
+   388.5,
+   415.5,
+   438.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -1.0,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rimsky-Korsakov._Scheherazade,_Symphonic_Suite,_Op._35_-_02_The_Story_Of_The_Kalandar_Prince.ogg",
+  "titulo": "File:Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 02 The Story Of The Kalandar Prince.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Rimsky-Korsakov._Scheherazade%2C_Symphonic_Suite%2C_Op._35_-_02_The_Story_Of_The_Kalandar_Prince.ogg"
+ },
+ "sch_mar": {
+  "I": -23.1,
+  "I_fonte": -21.2,
+  "LRA": 18.7,
+  "TP": -5.5,
+  "TP_fonte": -7.0,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Rimsky-Korsakov._Scheherazade%2C_Symphonic_Suite%2C_Op._35_-_01_The_Sea_And_Sinbads_Ship.ogg",
+  "bytes": 3126712,
+  "climax": 106.5,
+  "corte": [
+   0,
+   498.8
+  ],
+  "duracao": 498.8,
+  "entradas": [
+   34.5,
+   71.5,
+   139.5,
+   177.5,
+   201.0,
+   225.0,
+   265.0,
+   288.0,
+   315.5,
+   347.5,
+   373.0,
+   421.0,
+   452.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -1.8,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rimsky-Korsakov._Scheherazade,_Symphonic_Suite,_Op._35_-_01_The_Sea_And_Sinbads_Ship.ogg",
+  "titulo": "File:Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 01 The Sea And Sinbads Ship.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Rimsky-Korsakov._Scheherazade%2C_Symphonic_Suite%2C_Op._35_-_01_The_Sea_And_Sinbads_Ship.ogg"
+ },
+ "sch_principe": {
+  "I": -23.1,
+  "I_fonte": -24.5,
+  "LRA": 14.9,
+  "TP": -3.1,
+  "TP_fonte": -7.8,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/2/21/Rimsky-Korsakov._Scheherazade%2C_Symphonic_Suite%2C_Op._35_-_03_The_Young_Prince_And_Princess.ogg",
+  "bytes": 3430006,
+  "climax": 417.5,
+  "corte": [
+   0,
+   495.9
+  ],
+  "duracao": 495.9,
+  "entradas": [
+   19.5,
+   46.5,
+   106.5,
+   128.0,
+   159.5,
+   195.5,
+   217.0,
+   263.0,
+   303.0,
+   326.5,
+   360.5,
+   385.5,
+   408.0,
+   462.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": 1.5,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rimsky-Korsakov._Scheherazade,_Symphonic_Suite,_Op._35_-_03_The_Young_Prince_And_Princess.ogg",
+  "titulo": "File:Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 03 The Young Prince And Princess.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Rimsky-Korsakov._Scheherazade%2C_Symphonic_Suite%2C_Op._35_-_03_The_Young_Prince_And_Princess.ogg"
+ },
+ "shofar_toque": {
+  "I": -22.9,
+  "I_fonte": -11.8,
+  "LRA": 7.1,
+  "TP": -11.1,
+  "TP_fonte": -0.2,
+  "baixado": "https://cdn.freesound.org/previews/479/479310_9802687-hq.mp3",
+  "bytes": 56007,
+  "climax": 0.0,
+  "corte": [
+   0,
+   6.33
+  ],
+  "duracao": 6.33,
+  "entradas": [],
+  "ganho": -0.1,
+  "ganho_aplicado": -11.2,
+  "lic_commons": "CC0 (Freesound)",
+  "pagina": "https://freesound.org/people/Sonicsheep/sounds/479310/",
+  "titulo": "freesound: Sonicsheep/479310",
+  "url": "https://cdn.freesound.org/previews/479/479310_9802687-hq.mp3"
+ },
+ "shofar_toques": {
+  "I": -23.0,
+  "I_fonte": -19.8,
+  "LRA": 9.6,
+  "TP": -17.9,
+  "TP_fonte": -14.8,
+  "baixado": "https://cdn.freesound.org/previews/223/223368_152878-hq.mp3",
+  "bytes": 363455,
+  "climax": 37.0,
+  "corte": [
+   0,
+   50.99
+  ],
+  "duracao": 50.99,
+  "entradas": [],
+  "ganho": 0.0,
+  "ganho_aplicado": -3.2,
+  "lic_commons": "CC0 (Freesound)",
+  "pagina": "https://freesound.org/people/Sauron974/sounds/223368/",
+  "titulo": "freesound: Sauron974/223368",
+  "url": "https://cdn.freesound.org/previews/223/223368_152878-hq.mp3"
+ },
+ "siegfried_funebre": {
+  "I": -23.1,
+  "I_fonte": -16.6,
+  "LRA": 22.9,
+  "TP": -6.1,
+  "TP_fonte": -0.4,
+  "bytes": 6076427,
+  "climax": 346.0,
+  "corte": [
+   0,
+   629.6
+  ],
+  "duracao": 629.6,
+  "entradas": [
+   122.5,
+   192.0,
+   213.5,
+   283.5,
+   306.0,
+   417.5,
+   441.5,
+   506.5,
+   592.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -6.4,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Siegfrieds_funeral_march_and_finale.ogg",
+  "titulo": "File:Siegfrieds funeral march and finale.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Siegfrieds_funeral_march_and_finale.ogg"
+ },
+ "sinfonia3_maestoso": {
+  "I": -23.2,
+  "I_fonte": -18.8,
+  "LRA": 15.8,
+  "TP": -3.4,
+  "TP_fonte": 0.4,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/da/Symphony_No._3_in_C_Minor_-_II._Maestoso_-_Stellar_Brass_-_United_States_Air_Force_Academy_Band.mp3/Symphony_No._3_in_C_Minor_-_II._Maestoso_-_Stellar_Brass_-_United_States_Air_Force_Academy_Band.mp3.ogg",
+  "bytes": 4242113,
+  "climax": 453.0,
+  "corte": [
+   0,
+   470.75
+  ],
+  "duracao": 470.75,
+  "entradas": [
+   17.5,
+   51.0,
+   108.0,
+   145.5,
+   182.0,
+   250.0,
+   270.0,
+   326.5,
+   364.0,
+   397.0,
+   433.5
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -4.2,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Symphony_No._3_in_C_Minor_-_II._Maestoso_-_Stellar_Brass_-_United_States_Air_Force_Academy_Band.mp3",
+  "titulo": "File:Symphony No. 3 in C Minor - II. Maestoso - Stellar Brass - United States Air Force Academy Band.mp3",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Symphony_No._3_in_C_Minor_-_II._Maestoso_-_Stellar_Brass_-_United_States_Air_Force_Academy_Band.mp3"
+ },
+ "tannhauser": {
+  "I": -23.1,
+  "I_fonte": -17.8,
+  "LRA": 22.2,
+  "TP": -5.4,
+  "TP_fonte": -0.1,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d5/Overture_to_Tannhauser_-_U.S._Marine_Band.ogg/Overture_to_Tannhauser_-_U.S._Marine_Band.ogg.mp3",
+  "bytes": 4944008,
+  "climax": 427.5,
+  "corte": [
+   0,
+   480
+  ],
+  "duracao": 480.0,
+  "entradas": [
+   31.0,
+   81.0,
+   127.0,
+   271.5,
+   294.5,
+   342.5,
+   364.0,
+   388.5,
+   413.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -5.2,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Overture_to_Tannhauser_-_U.S._Marine_Band.ogg",
+  "titulo": "File:Overture to Tannhauser - U.S. Marine Band.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Overture_to_Tannhauser_-_U.S._Marine_Band.ogg"
+ },
+ "tchaik4_final": {
+  "I": -23.1,
+  "I_fonte": -17.2,
+  "LRA": 20.1,
+  "TP": -5.9,
+  "TP_fonte": -0.2,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/51/Finale_Tchaikovsky_Symphony_No_4.ogg/Finale_Tchaikovsky_Symphony_No_4.ogg.mp3",
+  "bytes": 5935658,
+  "climax": 362.5,
+  "corte": [
+   0,
+   572.73
+  ],
+  "duracao": 572.73,
+  "entradas": [
+   55.0,
+   84.5,
+   111.0,
+   179.0,
+   217.0,
+   262.5,
+   307.5,
+   344.0,
+   385.0,
+   411.5,
+   501.5,
+   534.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -5.8,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Finale_Tchaikovsky_Symphony_No_4.ogg",
+  "titulo": "File:Finale Tchaikovsky Symphony No 4.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Finale_Tchaikovsky_Symphony_No_4.ogg"
+ },
+ "tchaik6_finale": {
+  "I": -23.1,
+  "I_fonte": -24.1,
+  "LRA": 21.6,
+  "TP": -3.8,
+  "TP_fonte": -4.7,
+  "bytes": 5471124,
+  "climax": 262.0,
+  "corte": [
+   0,
+   618.91
+  ],
+  "duracao": 618.91,
+  "entradas": [
+   27.0,
+   96.0,
+   122.0,
+   201.5,
+   267.0,
+   303.5,
+   344.5,
+   385.5,
+   464.5,
+   498.5,
+   554.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": 1.1,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Tchaikovsky,_Symphony_No._6_in_B_minor,_Op._74,_%27Pathetique%27_-_IV._Finale_Adagio_lamentoso.ogg",
+  "titulo": "File:Tchaikovsky, Symphony No. 6 in B minor, Op. 74, 'Pathetique' - IV. Finale Adagio lamentoso.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Tchaikovsky%2C_Symphony_No._6_in_B_minor%2C_Op._74%2C_%27Pathetique%27_-_IV._Finale_Adagio_lamentoso.ogg"
+ },
+ "tchaik6_i": {
+  "I": -23.1,
+  "I_fonte": -21.2,
+  "LRA": 23.5,
+  "TP": -2.9,
+  "TP_fonte": -0.9,
+  "bytes": 9282088,
+  "climax": 591.0,
+  "corte": [
+   0,
+   1051.17
+  ],
+  "duracao": 1051.17,
+  "entradas": [
+   82.0,
+   102.0,
+   234.5,
+   297.5,
+   318.0,
+   339.0,
+   387.5,
+   434.5,
+   665.0,
+   824.5,
+   870.5,
+   944.5,
+   985.5,
+   1007.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -1.8,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Tchaikovsky,_Symphony_No._6_In_B_Minor,_Op._74,_%27Pathetique%27_-_I._Adagio,_Allegro_Non_Troppo.ogg",
+  "titulo": "File:Tchaikovsky, Symphony No. 6 In B Minor, Op. 74, 'Pathetique' - I. Adagio, Allegro Non Troppo.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Tchaikovsky%2C_Symphony_No._6_In_B_Minor%2C_Op._74%2C_%27Pathetique%27_-_I._Adagio%2C_Allegro_Non_Troppo.ogg"
+ },
+ "trombeta_soara": {
+  "I": -23.1,
+  "I_fonte": -15.7,
+  "LRA": 15.8,
+  "TP": -6.1,
+  "TP_fonte": -2.3,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b8/Handel_-_Messiah%2C_Part_3_%28Scherchen%29_-_49._The_trumpet_shall_sound.ogg/Handel_-_Messiah%2C_Part_3_%28Scherchen%29_-_49._The_trumpet_shall_sound.ogg.mp3",
+  "bytes": 4068563,
+  "climax": 478.0,
+  "corte": [
+   0,
+   535.0
+  ],
+  "duracao": 535.0,
+  "entradas": [
+   11.5,
+   38.0,
+   79.5,
+   111.5,
+   197.5,
+   222.0,
+   245.0,
+   275.5,
+   295.5,
+   367.0,
+   387.0,
+   419.0,
+   470.0,
+   504.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -7.3,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Handel_-_Messiah,_Part_3_(Scherchen)_-_49._The_trumpet_shall_sound.ogg",
+  "titulo": "File:Handel - Messiah, Part 3 (Scherchen) - 49. The trumpet shall sound.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Handel_-_Messiah%2C_Part_3_%28Scherchen%29_-_49._The_trumpet_shall_sound.ogg"
+ },
+ "tuba_mirum": {
+  "I": -23.1,
+  "I_fonte": -23.4,
+  "LRA": 11.3,
+  "TP": -4.9,
+  "TP_fonte": -8.1,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f6/Mozart_-_Requiem_%28Krips%29_-_IV._Tuba_mirum.flac/Mozart_-_Requiem_%28Krips%29_-_IV._Tuba_mirum.flac.mp3",
+  "bytes": 1756583,
+  "climax": 203.5,
+  "corte": [
+   0,
+   227.0
+  ],
+  "duracao": 227.0,
+  "entradas": [
+   27.5,
+   53.0,
+   108.5,
+   135.0,
+   161.0,
+   183.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": 0.4,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mozart_-_Requiem_(Krips)_-_IV._Tuba_mirum.flac",
+  "titulo": "File:Mozart - Requiem (Krips) - IV. Tuba mirum.flac",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Mozart_-_Requiem_%28Krips%29_-_IV._Tuba_mirum.flac"
+ },
+ "valquirias": {
+  "I": -23.0,
+  "I_fonte": -17.7,
+  "LRA": 9.7,
+  "TP": -4.8,
+  "TP_fonte": -2.4,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/29/Richard_Wagner_-_Ride_of_the_Valkyries.ogg/Richard_Wagner_-_Ride_of_the_Valkyries.ogg.mp3",
+  "bytes": 1949514,
+  "climax": 132.5,
+  "corte": [
+   0,
+   257.68
+  ],
+  "duracao": 257.68,
+  "entradas": [
+   8.0,
+   46.5,
+   92.0,
+   140.0,
+   166.0,
+   191.0,
+   223.0
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": -5.3,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Richard_Wagner_-_Ride_of_the_Valkyries.ogg",
+  "titulo": "File:Richard Wagner - Ride of the Valkyries.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Richard_Wagner_-_Ride_of_the_Valkyries.ogg"
+ },
+ "velho_castelo": {
+  "I": -23.0,
+  "I_fonte": -30.4,
+  "LRA": 12.2,
+  "TP": -5.7,
+  "TP_fonte": -13.0,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5f/Modest_Mussorgsky_-_pictures_at_an_exhibition_-_ii._il_vecchio_castello_-_andante.ogg/Modest_Mussorgsky_-_pictures_at_an_exhibition_-_ii._il_vecchio_castello_-_andante.ogg.mp3",
+  "bytes": 3031165,
+  "climax": 144.5,
+  "corte": [
+   0,
+   284.71
+  ],
+  "duracao": 284.71,
+  "entradas": [
+   31.5,
+   57.0,
+   91.5,
+   143.5,
+   192.5,
+   249.0
+  ],
+  "ganho": 0.0,
+  "ganho_aplicado": 7.4,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Modest_Mussorgsky_-_pictures_at_an_exhibition_-_ii._il_vecchio_castello_-_andante.ogg",
+  "titulo": "File:Modest Mussorgsky - pictures at an exhibition - ii. il vecchio castello - andante.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Modest_Mussorgsky_-_pictures_at_an_exhibition_-_ii._il_vecchio_castello_-_andante.ogg"
+ },
+ "verao_i": {
+  "I": -23.1,
+  "I_fonte": -22.7,
+  "LRA": 17.3,
+  "TP": -4.0,
+  "TP_fonte": -3.8,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3d/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Summer%2C_RV_315_-_I._Allegro_non_molto.ogg/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Summer%2C_RV_315_-_I._Allegro_non_molto.ogg.mp3",
+  "bytes": 3573039,
+  "climax": 310.0,
+  "corte": [
+   0,
+   328.06
+  ],
+  "duracao": 328.06,
+  "entradas": [
+   18.0,
+   42.5,
+   67.5,
+   111.5,
+   150.5,
+   175.0,
+   208.0,
+   248.5,
+   273.5
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -0.3,
+  "lic_commons": "PDM-owner",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Summer,_RV_315_-_I._Allegro_non_molto.ogg",
+  "titulo": "File:The Modena Chamber Orchestra - Vivaldi's Summer, RV 315 - I. Allegro non molto.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Summer%2C_RV_315_-_I._Allegro_non_molto.ogg"
+ },
+ "verao_presto": {
+  "I": -23.1,
+  "I_fonte": -18.6,
+  "LRA": 7.1,
+  "TP": -7.4,
+  "TP_fonte": -2.5,
+  "bytes": 1909220,
+  "climax": 26.0,
+  "corte": [
+   0,
+   176.62
+  ],
+  "duracao": 176.62,
+  "entradas": [
+   42.5,
+   66.0,
+   90.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -4.4,
+  "lic_commons": "PDM-owner",
+  "pagina": "https://commons.wikimedia.org/wiki/File:The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Summer,_RV_315_-_III._Presto.ogg",
+  "titulo": "File:The Modena Chamber Orchestra - Vivaldi's Summer, RV 315 - III. Presto.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Summer%2C_RV_315_-_III._Presto.ogg"
+ },
+ "via_apia": {
+  "I": -23.2,
+  "I_fonte": -15.6,
+  "LRA": 23.0,
+  "TP": -7.4,
+  "TP_fonte": -0.1,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/28/Respighi_Pines_of_the_Appian_way.oga/Respighi_Pines_of_the_Appian_way.oga.mp3",
+  "bytes": 2900584,
+  "climax": 283.5,
+  "corte": [
+   0,
+   319.54
+  ],
+  "duracao": 319.54,
+  "entradas": [
+   149.5
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -7.4,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Respighi_Pines_of_the_Appian_way.oga",
+  "titulo": "File:Respighi Pines of the Appian way.oga",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Respighi_Pines_of_the_Appian_way.oga"
+ },
+ "vltava": {
+  "I": -23.2,
+  "I_fonte": -15.9,
+  "LRA": 19.6,
+  "TP": -6.6,
+  "TP_fonte": -0.6,
+  "baixado": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/39/Smetana%2C_M%C3%A1_vlast_-_Vltava_-_The_Moldau.ogg/Smetana%2C_M%C3%A1_vlast_-_Vltava_-_The_Moldau.ogg.mp3",
+  "bytes": 5439237,
+  "climax": 477.5,
+  "corte": [
+   0,
+   540
+  ],
+  "duracao": 540.0,
+  "entradas": [
+   74.0,
+   104.0,
+   141.0,
+   166.0,
+   187.0,
+   228.5,
+   253.5,
+   279.0,
+   365.0,
+   385.5,
+   421.0,
+   454.0,
+   491.0
+  ],
+  "ganho": 0.2,
+  "ganho_aplicado": -7.1,
+  "lic_commons": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Smetana,_M%C3%A1_vlast_-_Vltava_-_The_Moldau.ogg",
+  "titulo": "File:Smetana, Má vlast - Vltava - The Moldau.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Smetana%2C_M%C3%A1_vlast_-_Vltava_-_The_Moldau.ogg"
+ },
+ "volte_praetorius": {
+  "I": -23.1,
+  "I_fonte": -16.2,
+  "LRA": 10.7,
+  "TP": -7.2,
+  "TP_fonte": -0.2,
+  "bytes": 1553978,
+  "climax": 114.5,
+  "corte": [
+   0,
+   148.19
+  ],
+  "duracao": 148.19,
+  "entradas": [
+   93.0
+  ],
+  "ganho": 0.1,
+  "ganho_aplicado": -6.8,
+  "lic_commons": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Volte_-_Stellar_Brass_-_United_States_Air_Force_Band_of_the_Rockies.mp3",
+  "titulo": "File:Volte - Stellar Brass - United States Air Force Band of the Rockies.mp3",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Volte_-_Stellar_Brass_-_United_States_Air_Force_Band_of_the_Rockies.mp3"
+ }
+}

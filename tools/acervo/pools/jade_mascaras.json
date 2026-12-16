@@ -1,0 +1,56 @@
+[
+{
+"ref": "met:60220",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "gente3",
+"idx": 0,
+"modo": "objeto"
+},
+{
+"ref": "met:45140",
+"g": "m",
+"idade": "velho",
+"tags": [],
+"lote": "gente3",
+"idx": 2,
+"modo": "objeto"
+},
+{
+"ref": "met:45501",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "gente3",
+"idx": 14,
+"modo": "objeto"
+},
+{
+"ref": "met:45493",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "gente3",
+"idx": 16,
+"modo": "objeto"
+},
+{
+"ref": "met:59617",
+"g": "m",
+"idade": "crianca",
+"tags": [],
+"lote": "gente3",
+"idx": 17,
+"modo": "objeto"
+},
+{
+"ref": "met:59704",
+"g": "f",
+"idade": "adulto",
+"tags": [],
+"lote": "gente3",
+"idx": 19,
+"modo": "objeto"
+}
+]

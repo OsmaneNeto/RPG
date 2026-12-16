@@ -1,0 +1,261 @@
+[
+{
+"ref": "met:554650",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"nob"
+],
+"lote": "met_mais",
+"idx": 129,
+"modo": "objeto"
+},
+{
+"ref": "met:545902",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"nob"
+],
+"lote": "met_mais",
+"idx": 130,
+"modo": "objeto"
+},
+{
+"ref": "met:329789",
+"g": "f",
+"idade": "adulto",
+"tags": [],
+"lote": "met_mais",
+"idx": 137,
+"modo": "objeto"
+},
+{
+"ref": "met:693754",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_mais",
+"idx": 141,
+"modo": "objeto"
+},
+{
+"ref": "met:547766",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_mais",
+"idx": 153,
+"modo": "objeto"
+},
+{
+"ref": "met:553926",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"nob"
+],
+"lote": "met_mais",
+"idx": 173,
+"modo": "objeto"
+},
+{
+"ref": "met:549248",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_mais",
+"idx": 182,
+"modo": "objeto"
+},
+{
+"ref": "met:773251",
+"g": "f",
+"idade": "adulto",
+"tags": [],
+"lote": "gente3",
+"idx": 112,
+"modo": "objeto"
+},
+{
+"ref": "met:544055",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "gente3",
+"idx": 113,
+"modo": "objeto"
+},
+{
+"ref": "met:551290",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "gente3",
+"idx": 116,
+"modo": "objeto"
+},
+{
+"ref": "met:544523",
+"g": "f",
+"idade": "adulto",
+"tags": [],
+"lote": "gente3",
+"idx": 118,
+"modo": "objeto"
+},
+{
+"ref": "met:693749",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "gente3",
+"idx": 119,
+"modo": "objeto"
+},
+{
+"ref": "met:547257",
+"g": "f",
+"idade": "adulto",
+"tags": [],
+"lote": "gente3",
+"idx": 126,
+"modo": "objeto"
+},
+{
+"ref": "met:547834",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "gente3",
+"idx": 130,
+"modo": "objeto"
+},
+{
+"ref": "met:329932",
+"g": "m",
+"idade": "velho",
+"tags": [
+"rel"
+],
+"lote": "gente3",
+"idx": 131,
+"modo": "objeto"
+},
+{
+"ref": "met:544183",
+"g": "f",
+"idade": "adulto",
+"tags": [
+"nob"
+],
+"lote": "gente3",
+"idx": 133,
+"modo": "objeto"
+},
+{
+"ref": "met:551291",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "gente3",
+"idx": 135,
+"modo": "objeto"
+},
+{
+"ref": "met:329926",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "gente3",
+"idx": 139,
+"modo": "objeto"
+},
+{
+"ref": "met:550000",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"nob"
+],
+"lote": "gente3",
+"idx": 140,
+"modo": "objeto"
+},
+{
+"ref": "met:545107",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "gente3",
+"idx": 156,
+"modo": "objeto"
+},
+{
+"ref": "met:546655",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "gente3",
+"idx": 157,
+"modo": "objeto"
+},
+{
+"ref": "met:551347",
+"g": "m",
+"idade": "velho",
+"tags": [],
+"lote": "gente3",
+"idx": 160,
+"modo": "objeto"
+},
+{
+"ref": "met:543871",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "gente3",
+"idx": 161,
+"modo": "objeto"
+},
+{
+"ref": "met:329935",
+"g": "m",
+"idade": "velho",
+"tags": [
+"rel"
+],
+"lote": "gente3",
+"idx": 162,
+"modo": "objeto"
+},
+{
+"ref": "met:330126",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "gente3",
+"idx": 163,
+"modo": "objeto"
+},
+{
+"ref": "met:329917",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "gente3",
+"idx": 167,
+"modo": "objeto"
+},
+{
+"ref": "met:544690",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"nob"
+],
+"lote": "gente3",
+"idx": 171,
+"modo": "objeto"
+}
+]

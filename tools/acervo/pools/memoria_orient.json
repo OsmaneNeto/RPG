@@ -1,0 +1,113 @@
+[
+{
+"ref": "met:439337",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"nob"
+],
+"lote": "met_euro",
+"idx": 183,
+"modo": "rosto"
+},
+{
+"ref": "met:685040",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_mais",
+"idx": 190,
+"modo": "rosto"
+},
+{
+"ref": "met:440723",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"sold"
+],
+"lote": "met_mais",
+"idx": 193,
+"modo": "rosto"
+},
+{
+"ref": "met:651837",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"sold"
+],
+"lote": "met_mais",
+"idx": 195,
+"modo": "rosto"
+},
+{
+"ref": "met:441350",
+"g": "m",
+"idade": "jovem",
+"tags": [
+"sold"
+],
+"lote": "met_mais",
+"idx": 196,
+"modo": "rosto"
+},
+{
+"ref": "met:437384",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_mais",
+"idx": 204,
+"modo": "rosto"
+},
+{
+"ref": "met:438662",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"eru"
+],
+"lote": "met_mais",
+"idx": 205,
+"modo": "rosto"
+},
+{
+"ref": "met:655744",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"eru"
+],
+"lote": "met_mais",
+"idx": 211,
+"modo": "rosto"
+},
+{
+"ref": "met:856295",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_gente2",
+"idx": 174,
+"modo": "rosto"
+},
+{
+"ref": "met:441371",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_gente2",
+"idx": 183,
+"modo": "rosto"
+},
+{
+"ref": "met:740620",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "gente3",
+"idx": 187,
+"crop": "[0.25,0.1,0.75,0.65]"
+}
+]

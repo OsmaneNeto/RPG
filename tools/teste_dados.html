@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Teste — dados 3D (Crônicas de Vaelmor)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans+SC:wght@500;700&family=Alegreya+Sans:wght@400;500;700&family=Pirata+One&display=swap">
+<style>
+/* Mesmas variáveis do :root do index.html, para o módulo ler as cores e fontes do jogo. */
+:root {
+  --fundo: #121010; --painel: #1b1715; --elevado: #25201c; --linha: #3b322b;
+  --osso: #e8ddc9; --osso2: #b5a892; --osso3: #7f7464;
+  --sangue: #6e231b; --sangue-borda: #a8432a; --ferida: #c8432f; --latao: #c9a25f;
+  --bom: #7fa66a; --mau: #d0644f; --magia: #8e86d4; --trevas: #9a5bb3;
+  --f-titulo: "Pirata One", "UnifrakturCook", Georgia, serif;
+  --f-texto: "Alegreya", Georgia, "Times New Roman", serif;
+  --f-ui: "Alegreya Sans", "Segoe UI", system-ui, sans-serif;
+  --f-sc: "Alegreya Sans SC", "Alegreya Sans", "Segoe UI", sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 16px; background: var(--fundo); color: var(--osso); font-family: var(--f-ui); font-size: 15px; line-height: 1.45;
+  background-image: radial-gradient(ellipse at 50% -10%, rgba(110,35,27,0.18), transparent 60%); }
+h1 { font-family: var(--f-titulo); font-weight: 400; margin: 0 0 0.3em; font-size: 2.2rem; }
+h3 { font-family: var(--f-sc); font-weight: 700; letter-spacing: 0.06em; text-transform: lowercase; font-variant: small-caps; color: var(--latao); margin: 1em 0 0.5em; font-size: 1.02rem; }
+button { font: inherit; color: var(--osso); background: var(--sangue); border: 1px solid var(--sangue-borda); border-radius: 3px; padding: 0.45em 0.9em; cursor: pointer; }
+button:hover { background: #852b21; }
+button.sec { background: transparent; border-color: var(--linha); }
+select { font: inherit; color: var(--osso); background: #0e0c0b; border: 1px solid var(--linha); border-radius: 3px; padding: 0.4em; }
+.botoes { display: flex; flex-wrap: wrap; gap: 0.5em; }
+.grade { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.2em; max-width: 1100px; }
+@media (max-width: 720px) { .grade { grid-template-columns: 1fr; } }
+.cb-log { list-style: none; margin: 0; padding: 0.6em 0.8em; height: 320px; overflow-y: auto; background: #0e0c0b; border: 1px solid var(--linha); border-radius: 3px; font-size: 0.88rem; display: grid; gap: 0.15em; align-content: start; }
+.cb-log .crit { color: var(--latao); font-weight: 700; }
+.cb-log .crit_mau { color: var(--ferida); font-weight: 700; }
+.cb-log .sis { color: var(--osso3); }
+.estado { color: var(--osso3); font-size: 0.85rem; margin-top: 0.6em; }
+</style>
+</head>
+<body>
+<h1>Dados 3D — bancada de teste</h1>
+<div class="grade">
+  <div>
+    <h3>Lances pedidos</h3>
+    <div class="botoes" id="botoes"></div>
+    <h3>Extras</h3>
+    <div class="botoes" id="extras"></div>
+    <h3>Modo</h3>
+    <select id="modo"><option value="completo">completo</option><option value="herois">só heróis</option><option value="desligado">desligado</option></select>
+    <p class="estado" id="estado"></p>
+  </div>
+  <div>
+    <h3>Registro de combate (de mentira)</h3>
+    <ul class="cb-log" id="log"><li class="sis">O registro continua aqui embaixo; os dados são uma camada por cima.</li></ul>
+  </div>
+</div>
+<script src="../js/dados3d.js"></script>
+<script>
+(function () {
+  'use strict';
+  const r = f => Math.floor(Math.random() * f) + 1;
+  const log = document.getElementById('log');
+  function escrever(t, k) { const li = document.createElement('li'); li.textContent = t; if (k) li.className = k; log.appendChild(li); log.scrollTop = log.scrollHeight; }
+  function soma(ds) { return ds.filter(d => !d.apagado).reduce((s, d) => s + d.v, 0); }
+  function lance(dados, legenda, extra) {
+    const o = Object.assign({ dados, legenda, quem: 'heroi' }, extra || {});
+    o.depois = () => escrever(legenda, o.destaque === 'crit' ? 'crit' : o.destaque === 'falha' ? 'crit_mau' : '');
+    DADOS3D.lancar(o);
+  }
+  const n = (q, f, tom) => Array.from({ length: q }, () => ({ f, v: r(f), tom }));
+  const LANCES = {
+    '1d20': () => { const v = r(20); lance([{ f: 20, v }], `Vasco ataca: ${v} + 5 = ${v + 5}`, { destaque: v === 20 ? 'crit' : v === 1 ? 'falha' : null }); },
+    '2d20 vantagem': () => {
+      const a = r(20), b = r(20), m = Math.max(a, b), fica = a >= b ? 0 : 1; // empate: descarta o segundo
+      lance([{ f: 20, v: a, apagado: fica !== 0 }, { f: 20, v: b, apagado: fica !== 1 }], `Ilda, com vantagem: ${a}/${b} → ${m} + 4 = ${m + 4}`, { destaque: m === 20 ? 'crit' : m === 1 ? 'falha' : null });
+    },
+    '1d8': () => { const d = n(1, 8); lance(d, `Dano da maça: ${d[0].v} + 3 = ${d[0].v + 3}`); },
+    '2d6': () => { const d = n(2, 6); lance(d, `Espada grande: ${d.map(x => x.v).join(' + ')} = ${soma(d)}`); },
+    '8d6': () => { const d = n(8, 6); lance(d, `Bola de fogo: ${soma(d)} de dano`); },
+    'd4+d6+d8+d10+d12+d20': () => { const d = [4, 6, 8, 10, 12, 20].map(f => ({ f, v: r(f) })); lance(d, `Um de cada: ${d.map(x => x.v).join(', ')}`); },
+    '1d100': () => { const v = r(100); lance([{ f: 100, v }], `Percentil: ${v}`); },
+    '30d6': () => { const d = n(30, 6); lance(d, `Chuva de pedras (30d6): ${soma(d)}`); }
+  };
+  const EXTRAS = {
+    'crítico (20)': () => lance([{ f: 20, v: 20 }], 'Vasco ataca: 20 natural! Crítico', { destaque: 'crit' }),
+    'falha (1)': () => lance([{ f: 20, v: 1 }], 'Vasco ataca: 1 natural. Falha', { destaque: 'falha' }),
+    'ataque + dano crítico': () => lance([{ f: 20, v: 20 }, { f: 8, v: 7 }, { f: 8, v: 5 }], 'Crítico: 20 + 5 = 25 · dano 7 + 5 + 3 = 15', { destaque: 'crit' }),
+    'cura 2d8 (seiva)': () => { const d = n(2, 8, 'seiva'); lance(d, `Curar ferimentos: ${soma(d)} PV`); },
+    'cinco tons': () => lance(['osso', 'sangue', 'latao', 'seiva', 'cinza'].map(tom => ({ f: 12, v: r(12), tom })), 'osso · sangue · latão · seiva · cinza'),
+    'd7 e valor estranho': () => lance([{ f: 7, v: 5 }, { f: 20, v: 33 }, { f: 3 }], 'f=7 v=5 · f=20 v=33 · f=3 sem v'),
+    'inimigo (rápido)': () => { const v = r(20); lance([{ f: 20, v }], `O carniçal ataca: ${v} + 4 = ${v + 4}`, { quem: 'inimigo' }); },
+    'fila de 5': () => { for (let i = 0; i < 5; i++) LANCES[['1d20', '1d8', '2d6', '1d20', '1d8'][i]](); },
+    'fila de 9': () => { for (let i = 0; i < 9; i++) LANCES[i % 2 ? '1d8' : '1d20'](); }
+  };
+  function botoes(id, mapa) {
+    const el = document.getElementById(id);
+    for (const k of Object.keys(mapa)) { const b = document.createElement('button'); b.textContent = k; b.className = id === 'extras' ? 'sec' : ''; b.addEventListener('click', mapa[k]); el.appendChild(b); }
+  }
+  botoes('botoes', LANCES);
+  botoes('extras', EXTRAS);
+  const sel = document.getElementById('modo');
+  sel.value = DADOS3D.modo;
+  sel.addEventListener('change', () => { DADOS3D.modo = sel.value; });
+  const estado = document.getElementById('estado');
+  setInterval(() => { estado.textContent = `ocupado(): ${DADOS3D.ocupado()} · modo: ${DADOS3D.modo}`; }, 200);
+  /* gancho para o script de screenshots */
+  window.TESTE = { lancar: nome => (LANCES[nome] || EXTRAS[nome])(), LANCES, EXTRAS, escrever };
+})();
+</script>
+</body>
+</html>

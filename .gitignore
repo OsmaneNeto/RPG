@@ -1,0 +1,13 @@
+# Prévias e capturas de teste (geradas pelos tools/olhar_*.py e pela galeria): grandes e refazíveis
+tmp_olhar/
+# caches de Python e Node
+__pycache__/
+*.pyc
+node_modules/
+# lixo de sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+# saves e sessões locais, se algum dia forem gravados em arquivo
+*.sav
+.sessao/

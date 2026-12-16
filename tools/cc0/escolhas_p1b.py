@@ -1,0 +1,28 @@
+# -*- coding: utf-8 -*-
+"""Escolhas do plano 1b (buscas dirigidas)."""
+ESCOLHAS = [
+    {'g': 'p1b_ratos', 'i': 1, 'nome': 'rijks_rato_agua_forte', 'ids': ['srd_rato_gigante', 'rato_peste'],
+     'obs': 'agua-forte de um rato de perfil, escuro e isolado no centro da chapa; recorte facil'},
+    {'g': 'p1b_ratos', 'i': 11, 'nome': 'durante_rato_de_perfil', 'ids': ['srd_rato_gigante', 'rato_peste'],
+     'obs': 'desenho de um rato de perfil, isolado sobre papel claro; recorte facil'},
+    {'g': 'p1b_redon', 'i': 22, 'nome': 'redon_flor_do_pantano_cabeca', 'ids': ['srd_lodo_negro', 'srd_fogo_fatuo', 'srd_fungo_violeta'],
+     'obs': 'litografia (Homenagem a Goya): flor do pantano com cabeca humana triste brilhando no escuro; figura clara em fundo negro, recorte facil'},
+    {'g': 'p1b_redon', 'i': 0, 'nome': 'redon_assombracao', 'ids': ['sombra', 'aparicao', 'srd_fantasma'],
+     'obs': 'litografia: figura palida de pe com cabecas flutuando no escuro; recortar a figura de pe do fundo negro'},
+    {'g': 'p1b_redon', 'i': 6, 'nome': 'redon_armadura_carvao', 'ids': ['srd_armadura_animada', 's_calcedon', 'sentinela_vidro'],
+     'obs': 'carvao: cabeca de elmo fechado, escura; serve de retrato (busto), sem corpo inteiro'},
+    {'g': 'p1b_vesalius', 'i': 0, 'nome': 'vesalius_esqueleto_na_pa_1543', 'ids': ['esqueleto', 'inquieto', 's_cavador'],
+     'obs': 'xilogravura (Fabrica, 1543): esqueleto de corpo inteiro apoiado numa pa, sobre paisagem leve; recorte facil'},
+    {'g': 'p1b_rethel', 'i': 9, 'nome': 'rethel_totentanz2_morte_a_cavalo', 'ids': ['asp_guerra', 'srd_esqueleto_cavalo'],
+     'obs': 'xilogravura (Auch ein Totentanz, 1849): a Morte a cavalo com a foice, cidade ao fundo; cavaleiro recortavel do fundo claro'},
+    {'g': 'p1b_rethel', 'i': 12, 'nome': 'rethel_totentanz5_morte_na_barricada', 'ids': ['a_alferes', 'sepulcral', 'asp_guerra'],
+     'obs': 'xilogravura (1849): a Morte de pe na barricada entre os mortos; recortar a figura de pe'},
+    {'g': 'p1b_morcegos', 'i': 0, 'nome': 'haeckel_chiroptera_morcegos', 'ids': ['srd_enxame_morcegos'],
+     'obs': 'litografia em preto e branco (1904): prancha de morcegos e cabecas de morcego, isolados em fundo branco; recortar o morcego de asas abertas do topo'},
+    {'g': 'p1b_gosmas', 'i': 1, 'nome': 'haeckel_discomedusae_8', 'ids': ['srd_geleia_ocre', 'srd_cubo_gelatinoso', 'srd_gosma_cinzenta'],
+     'obs': 'ESTILO DUVIDOSO: litografia cientifica colorida (1904), mais clara que o resto; medusas com tentaculos sobre fundo branco, recorte facil; so se nao houver nada melhor para as gosmas'},
+    {'g': 'p1b_fogo_insetos', 'i': 8, 'nome': 'holsteyn_besouro_azul', 'ids': ['escaravelho'],
+     'obs': 'aquarela antiga: besouro azul vitreo isolado em papel claro (mais dois insetos pequenos); recorte facil'},
+    {'g': 'p1b_fogo_insetos', 'i': 0, 'nome': 'roesel_gafanhoto_verde', 'ids': ['srd_ankheg', 'larva_fome'],
+     'obs': 'gravura colorida a mao (Rosel, sec. XVIII): gafanhotos isolados em fundo claro; recorte facil; aproximacao (praga que come o trigo)'},
+]

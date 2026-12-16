@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Vaelmor — teste dos fundos pintados</title>
+<style>
+  :root { --fundo: #121010; --osso: #e8ddc9; --osso3: #7f7464; --linha: #3b322b; --latao: #c9a25f; }
+  body { margin: 0; padding: 16px; background: var(--fundo); color: var(--osso); font: 14px/1.4 "Segoe UI", system-ui, sans-serif; }
+  h1 { font: 600 20px Georgia, serif; margin: 0 0 6px; }
+  #resumo { color: var(--latao); margin: 0 0 14px; }
+  .ctl { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .ctl label { display: flex; gap: 4px; align-items: center; color: var(--osso3); }
+  table { border-collapse: collapse; }
+  th { font-weight: 600; color: var(--osso3); text-align: left; padding: 2px 6px; font-size: 12px; white-space: nowrap; }
+  td { padding: 3px; vertical-align: top; }
+  figure { margin: 0; position: relative; }
+  figure img { display: block; width: 288px; height: 126px; background: #000; }
+  figure figcaption { position: absolute; left: 4px; bottom: 2px; font-size: 10px; color: #cfc6b4; text-shadow: 0 1px 2px #000; }
+  /* banner como vai ficar na cena: imagem no topo com degradê para o fundo escuro e texto por cima */
+  .banner { width: 760px; margin: 0 0 18px; }
+  .banner .img { height: 332px; background-size: cover; background-position: center top; position: relative; }
+  .banner .img::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(18,16,16,0) 40%, rgba(18,16,16,0.85) 82%, #121010 100%); }
+  .banner .txt { margin-top: -120px; position: relative; padding: 0 18px; font: 17px/1.5 Georgia, serif; }
+  .banner .txt b { display: block; font: 26px Georgia, serif; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<h1>Fundos pintados — teste</h1>
+<p id="resumo">gerando…</p>
+<div class="ctl">
+  <label>região <select id="reg"></select></label>
+  <label>tipo <select id="tipo"></select></label>
+  <label>hora <select id="hora"></select></label>
+  <label>estrato <select id="estrato"></select></label>
+  <label>variante <select id="variante"></select></label>
+  <label>semente <input id="sem" value="teste" size="10"></label>
+  <button id="ver">ver em banner</button>
+  <button id="anim">ver camadas em paralaxe</button>
+</div>
+<div id="paralaxe"></div>
+<div id="banner"></div>
+<table id="grade"></table>
+<script src="../js/mundo.js"></script>
+<script src="../js/fundos.js"></script>
+<script>
+'use strict';
+/* parâmetros: ?tipos=estrada,mar&horas=noite,dia&regs=brumafunda,sahrim&sem=x */
+const q = new URLSearchParams(location.search);
+const lista = (k, padrao) => (q.get(k) ? q.get(k).split(',') : padrao);
+const REGS = lista('regs', [...Object.keys(REGIOES), 'desconhecida']);
+const TIPOS = lista('tipos', ['estrada', 'mar', 'acampamento', 'cidade', 'vila', 'templo', 'masmorra', 'marco']);
+const HORAS = lista('horas', ['noite', 'dia', 'crepusculo', 'amanhecer']);
+const SEM = q.get('sem') || 'grade';
+const combos = [];
+TIPOS.forEach((t, i) => combos.push([t, HORAS[i % HORAS.length]]));
+const tempos = [];
+window.FIM = false;
+
+for (const [id, lst] of [['reg', REGS], ['tipo', FUNDOS.tipos], ['hora', FUNDOS.horas], ['estrato', FUNDOS.estratos]]) {
+  document.getElementById(id).innerHTML = lst.map(v => `<option>${v}</option>`).join('');
+}
+const variantes = () => { document.getElementById('variante').innerHTML = ['', ...FUNDOS.variantes[val('estrato')]].map(v => `<option value="${v}">${v || '(padrão)'}</option>`).join(''); };
+document.getElementById('estrato').onchange = variantes; variantes();
+const pedidoTela = () => ({ reg: val('reg'), tipo: val('tipo'), hora: val('hora'), semente: val('sem'), estrato: val('estrato'), variante: val('variante') || undefined });
+document.getElementById('ver').onclick = () => {
+  const o = pedidoTela();
+  banner(o);
+};
+/* prévia da animação: os quatro planos empilhados, cada um derivando um pouco (a margem cobre a deriva) */
+document.getElementById('anim').onclick = () => {
+  const o = pedidoTela();
+  const t0 = performance.now(), k = FUNDOS.camadas(o), ms = performance.now() - t0;
+  const esc = 760 / 1280, larg = k.largura * esc, desl = -k.margem * esc;
+  const deriva = { ceu: 0.15, longe: 0.35, meio: 0.65, frente: 1 };
+  const planos = ['ceu', 'longe', 'meio', 'frente'].map(n => `<img src="${k[n]}" style="position:absolute;left:${desl}px;top:0;width:${larg}px;height:${560 * esc}px;animation:deriva ${18 - deriva[n] * 8}s ease-in-out infinite alternate;--d:${(k.margem * esc * 0.9 * deriva[n]).toFixed(1)}px">`).join('');
+  document.getElementById('paralaxe').innerHTML = `<style>@keyframes deriva { from { transform: translateX(calc(-1 * var(--d))); } to { transform: translateX(var(--d)); } }</style>
+    <p class="mini">camadas em ${ms.toFixed(0)} ms · partículas: ${k.particulas || 'nenhuma'} · névoa ${k.nevoa}</p>
+    <div style="position:relative;width:760px;height:${560 * esc}px;overflow:hidden;margin-bottom:18px">${planos}</div>`;
+};
+function val(id) { return document.getElementById(id).value; }
+function banner(o) {
+  const url = FUNDOS.url(o);
+  const nome = (REGIOES[o.reg] || { n: o.reg }).n;
+  document.getElementById('banner').innerHTML = `<div class="banner"><div class="img" style="background-image:url('${url}')"></div><div class="txt"><b>${nome} · ${o.tipo} · ${o.hora}</b>A névoa sobe até os joelhos. Corvos acompanham o grupo a distância, e a estrada some na lama antes de chegar ao vau.</div></div>`;
+}
+
+const grade = document.getElementById('grade');
+let fila = [];
+if (q.get('estratos') || q.get('variantes')) {
+  /* ?estratos=1: linha por região (um reino por linha), coluna por estrato.
+     ?variantes=subsolo: linha por região, coluna por variante daquele estrato. */
+  const tipo = q.get('tipo') || 'cidade', h0 = q.get('hora') || '';
+  const est = q.get('variantes');
+  const cols = est ? FUNDOS.variantes[est].map(v => [est, v]) : lista('estr', FUNDOS.estratos).map(e => [e, '']);
+  grade.innerHTML = `<tr><th></th>${cols.map(([e, v]) => `<th>${v || e}</th>`).join('')}</tr>`;
+  let n = 0;
+  for (const r of REGS) {
+    const tr = document.createElement('tr'), rn = FUNDOS.reinoDe(r);
+    tr.innerHTML = `<th>${(REGIOES[r] || { n: r }).n}<br>${rn ? rn.n : 'sem reino'}</th>`;
+    for (const [e, v] of cols) { const td = document.createElement('td'); tr.appendChild(td); const h = h0 || HORAS[n++ % HORAS.length]; fila.push({ td, o: { reg: r, tipo, hora: h, semente: SEM, estrato: e, variante: v || undefined }, rot: `${e}${v ? ':' + v : ''} · ${h}` }); }
+    grade.appendChild(tr);
+  }
+} else if (q.get('biomas')) {
+  /* grade região × bioma: uma linha por região e tipo, uma coluna por bioma */
+  const max = Math.max(...Object.values(FUNDOS.biomas).map(l => l.length));
+  grade.innerHTML = `<tr><th></th>${Array.from({ length: max }, (_, i) => `<th>bioma ${i + 1}</th>`).join('')}</tr>`;
+  let linha = 0;
+  for (const r of REGS) for (const t of TIPOS) {
+    const tr = document.createElement('tr'), h = HORAS[linha++ % HORAS.length];
+    tr.innerHTML = `<th>${(REGIOES[r] || { n: r }).n}<br>${t} · ${h}</th>`;
+    for (const b of FUNDOS.biomas[r] || [{ id: '', n: 'neutro' }]) { const td = document.createElement('td'); tr.appendChild(td); fila.push({ td, o: { reg: r, tipo: t, hora: h, semente: SEM, bioma: b.id }, rot: b.n }); }
+    grade.appendChild(tr);
+  }
+} else {
+  grade.innerHTML = `<tr><th></th>${combos.map(([t, h]) => `<th>${t} · ${h}</th>`).join('')}</tr>`;
+  for (const r of REGS) {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<th>${(REGIOES[r] || { n: r }).n}</th>`;
+    for (const [t, h] of combos) { const td = document.createElement('td'); tr.appendChild(td); fila.push({ td, o: { reg: r, tipo: t, hora: h, semente: SEM } }); }
+    grade.appendChild(tr);
+  }
+}
+function passo() {
+  const item = fila.shift();
+  if (!item) {
+    const media = tempos.reduce((s, t) => s + t, 0) / Math.max(1, tempos.length);
+    const max = Math.max(...tempos);
+    document.getElementById('resumo').textContent = `${tempos.length} imagens · média ${media.toFixed(1)} ms · máximo ${max.toFixed(1)} ms (inclui toDataURL)`;
+    window.TEMPOS = tempos; window.FIM = true;
+    return;
+  }
+  const t0 = performance.now();
+  const url = FUNDOS.url(item.o);
+  tempos.push(performance.now() - t0);
+  item.td.innerHTML = `<figure><img src="${url}" alt=""><figcaption>${item.rot ? item.rot + ' · ' : item.o.reg + ' · '}${item.o.tipo} · ${item.o.hora} · ${tempos[tempos.length - 1].toFixed(0)} ms</figcaption></figure>`;
+  setTimeout(passo, 0);
+}
+setTimeout(passo, 30);
+</script>
+</body>
+</html>

@@ -1,0 +1,2982 @@
+{
+ "regioes": [
+  "brumafunda",
+  "vale_putrido",
+  "terra_magra",
+  "cinzal",
+  "sahrim",
+  "durnhal",
+  "aelvarin",
+  "planicie_rubra",
+  "ermo_branco",
+  "mares_cinzentas",
+  "limiar"
+ ],
+ "alvos": [
+  {
+   "id": "inquieto",
+   "n": "Inquieto",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "1/4",
+   "regs": [
+    "brumafunda"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "esqueleto",
+   "n": "Esqueleto",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "1/4",
+   "regs": [
+    "brumafunda",
+    "planicie_rubra"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "esqueleto"
+  },
+  {
+   "id": "carnical",
+   "n": "Carniçal",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "1",
+   "regs": [
+    "brumafunda",
+    "vale_putrido",
+    "terra_magra",
+    "planicie_rubra"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "sombra",
+   "n": "Sombra",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [
+    "brumafunda"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "espectro"
+  },
+  {
+   "id": "espectro",
+   "n": "Espectro",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "1",
+   "regs": [
+    "cinzal",
+    "ermo_branco",
+    "mares_cinzentas"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "espectro"
+  },
+  {
+   "id": "sepulcral",
+   "n": "Sepulcral",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "3",
+   "regs": [
+    "planicie_rubra",
+    "ermo_branco",
+    "limiar"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "aparicao",
+   "n": "Aparição",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "5",
+   "regs": [
+    "sahrim",
+    "limiar"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "espectro"
+  },
+  {
+   "id": "zumbi_peste",
+   "n": "Pestilento",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [
+    "vale_putrido"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "mumia",
+   "n": "Múmia de Areia",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "3",
+   "regs": [
+    "sahrim"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "inquieto_chamas",
+   "n": "Morto em Chamas",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "cinzal"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "afogado",
+   "n": "Afogado",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "mares_cinzentas"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "afogado_real",
+   "n": "Cavaleiro Afogado",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "5",
+   "regs": [
+    "mares_cinzentas"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "cultista",
+   "n": "Cultista do Sino",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/8",
+   "regs": [
+    "brumafunda",
+    "vale_putrido",
+    "cinzal",
+    "limiar"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "cultista"
+  },
+  {
+   "id": "sineiro",
+   "n": "Sineiro Fanático",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "vale_putrido",
+    "cinzal",
+    "limiar"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "cultista"
+  },
+  {
+   "id": "bandido",
+   "n": "Salteador",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/8",
+   "regs": [
+    "brumafunda",
+    "terra_magra",
+    "sahrim",
+    "durnhal",
+    "planicie_rubra"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "bandido"
+  },
+  {
+   "id": "capitao_bandido",
+   "n": "Capitão Salteador",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "terra_magra",
+    "durnhal",
+    "planicie_rubra"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "bandido"
+  },
+  {
+   "id": "juramentado",
+   "n": "Juramentado de Ferro",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "3",
+   "regs": [
+    "terra_magra",
+    "durnhal",
+    "planicie_rubra"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "inquisidor",
+   "n": "Inquisidor de Ferro",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "4",
+   "regs": [
+    "durnhal"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "mago_inimigo",
+   "n": "Mago Renegado",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "6",
+   "regs": [
+    "planicie_rubra",
+    "limiar"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "sacerdote_seiva",
+   "n": "Sacerdote da Seiva",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "aelvarin"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "sahuagin",
+   "n": "Sahuagin",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [
+    "mares_cinzentas"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "reflexo",
+   "n": "Reflexo",
+   "tipo": "constructo",
+   "chefe": false,
+   "nd": "3",
+   "regs": [
+    "sahrim",
+    "limiar"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "sentinela_vidro",
+   "n": "Sentinela de Vidro",
+   "tipo": "constructo",
+   "chefe": false,
+   "nd": "5",
+   "regs": [
+    "sahrim",
+    "limiar"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "lobo",
+   "n": "Lobo",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "1/4",
+   "regs": [
+    "brumafunda",
+    "aelvarin",
+    "ermo_branco"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "lobo_atroz",
+   "n": "Lobo Atroz",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "1",
+   "regs": [
+    "terra_magra",
+    "durnhal",
+    "aelvarin",
+    "ermo_branco"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "lobo_inverno",
+   "n": "Lobo do Inverno",
+   "tipo": "monstruosidade",
+   "chefe": false,
+   "nd": "3",
+   "regs": [
+    "ermo_branco"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "urso_pardo",
+   "n": "Urso Pardo",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "1",
+   "regs": [
+    "aelvarin",
+    "ermo_branco"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "aranha_gigante",
+   "n": "Aranha Gigante",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "1",
+   "regs": [
+    "vale_putrido",
+    "aelvarin"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "rato_peste",
+   "n": "Enxame de Ratos",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "1/4",
+   "regs": [
+    "brumafunda",
+    "vale_putrido"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "arvore_desperta",
+   "n": "Árvore Desperta",
+   "tipo": "planta",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "aelvarin"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "guardiao_seiva",
+   "n": "Guardião da Seiva",
+   "tipo": "planta",
+   "chefe": false,
+   "nd": "3",
+   "regs": [
+    "aelvarin"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "driade",
+   "n": "Dríade do Dízimo",
+   "tipo": "planta",
+   "chefe": false,
+   "nd": "1",
+   "regs": [
+    "aelvarin"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "larva_fome",
+   "n": "Cria da Fome",
+   "tipo": "monstruosidade",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [
+    "terra_magra"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "escaravelho",
+   "n": "Escaravelho de Vidro",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [
+    "sahrim"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "brasa_viva",
+   "n": "Brasa Viva",
+   "tipo": "elemental",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [
+    "cinzal"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "harpia",
+   "n": "Harpia das Marés",
+   "tipo": "monstruosidade",
+   "chefe": false,
+   "nd": "1",
+   "regs": [
+    "mares_cinzentas"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "ogro",
+   "n": "Ogro",
+   "tipo": "gigante",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "terra_magra",
+    "durnhal"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "gigante"
+  },
+  {
+   "id": "troll",
+   "n": "Troll do Degelo",
+   "tipo": "gigante",
+   "chefe": false,
+   "nd": "5",
+   "regs": [
+    "brumafunda",
+    "vale_putrido",
+    "ermo_branco"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "gigante"
+  },
+  {
+   "id": "gargula",
+   "n": "Gárgula",
+   "tipo": "elemental",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "cinzal",
+    "durnhal"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "teodric",
+   "n": "Teodric Hale",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "5",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "corvin",
+   "n": "Corvin Malachar",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "8",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "cultista"
+  },
+  {
+   "id": "ilvane",
+   "n": "Irmã Ilvane",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "3",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "mara",
+   "n": "Capitã Mara Cordasal",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "3",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "asp_guerra",
+   "n": "Garrath, a Lâmina Rubra",
+   "tipo": "aspecto",
+   "chefe": true,
+   "nd": "7",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "asp_inverno",
+   "n": "Hrimvald, o Frio Paciente",
+   "tipo": "aspecto",
+   "chefe": true,
+   "nd": "7",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "asp_traicao",
+   "n": "Caelum, o Sorriso Amigo",
+   "tipo": "aspecto",
+   "chefe": true,
+   "nd": "7",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "asp_fome",
+   "n": "Vorragh, a Boca que Anda",
+   "tipo": "aspecto",
+   "chefe": true,
+   "nd": "7",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "asp_peste",
+   "n": "Mãe Sepulcra",
+   "tipo": "aspecto",
+   "chefe": true,
+   "nd": "7",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "asp_velhice",
+   "n": "A Fiandeira dos Anos",
+   "tipo": "aspecto",
+   "chefe": true,
+   "nd": "7",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "asp_cinza",
+   "n": "Ignar, o Rei-Cinza",
+   "tipo": "aspecto",
+   "chefe": true,
+   "nd": "7",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "asp_desalento",
+   "n": "O Menino Cinzento",
+   "tipo": "aspecto",
+   "chefe": true,
+   "nd": "7",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "asp_mare",
+   "n": "Ondessa, a que Não Devolve",
+   "tipo": "aspecto",
+   "chefe": true,
+   "nd": "7",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "asp_esquecimento",
+   "n": "O Sem-Nome",
+   "tipo": "aspecto",
+   "chefe": true,
+   "nd": "15",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "imp_ferro",
+   "n": "Aurelian Vaskor, o Imperador de Ferro",
+   "tipo": "imperador",
+   "chefe": true,
+   "nd": "9",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "nobre"
+  },
+  {
+   "id": "imp_vida",
+   "n": "Sylwen Maraluz, a Imperatriz Verdejante",
+   "tipo": "imperador",
+   "chefe": true,
+   "nd": "9",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "nobre"
+  },
+  {
+   "id": "imp_memoria",
+   "n": "Oth-Ammon, o Imperador Sem Rosto",
+   "tipo": "imperador",
+   "chefe": true,
+   "nd": "9",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "imp_veu",
+   "n": "Morwenna, a Imperatriz Afogada",
+   "tipo": "imperador",
+   "chefe": true,
+   "nd": "10",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "corvin_inimigo",
+   "n": "Corvin Malachar, o Sineiro-Mor",
+   "tipo": "humanoide",
+   "chefe": true,
+   "nd": "9",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "cultista"
+  },
+  {
+   "id": "teodric_inimigo",
+   "n": "Inquisidor Teodric Hale",
+   "tipo": "humanoide",
+   "chefe": true,
+   "nd": "5",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "srd_guarda",
+   "n": "Guarda",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/8",
+   "regs": [
+    "durnhal"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "srd_nobre",
+   "n": "Nobre",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/8",
+   "regs": [
+    "durnhal"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "nobre"
+  },
+  {
+   "id": "srd_rato_gigante",
+   "n": "Rato Gigante",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "1/8",
+   "regs": [
+    "brumafunda",
+    "vale_putrido"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_estirge",
+   "n": "Estirge",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "1/8",
+   "regs": [
+    "brumafunda"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_mastim",
+   "n": "Mastim",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "1/8",
+   "regs": [
+    "durnhal"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_acolito",
+   "n": "Acólito",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/4",
+   "regs": [
+    "aelvarin"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "cultista"
+  },
+  {
+   "id": "srd_enxame_morcegos",
+   "n": "Enxame de Morcegos",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "1/4",
+   "regs": [
+    "brumafunda"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_serpente_venenosa",
+   "n": "Serpente Venenosa Gigante",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "1/4",
+   "regs": [
+    "aelvarin"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "dragao"
+  },
+  {
+   "id": "srd_espada_voadora",
+   "n": "Espada Voadora",
+   "tipo": "constructo",
+   "chefe": false,
+   "nd": "1/4",
+   "regs": [
+    "planicie_rubra"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_dretch",
+   "n": "Dretch",
+   "tipo": "corruptor",
+   "chefe": false,
+   "nd": "1/4",
+   "regs": [
+    "vale_putrido",
+    "limiar"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_fungo_violeta",
+   "n": "Fungo Violeta",
+   "tipo": "planta",
+   "chefe": false,
+   "nd": "1/4",
+   "regs": [
+    "vale_putrido"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_bruto",
+   "n": "Bruto",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [
+    "terra_magra",
+    "planicie_rubra"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "bandido"
+  },
+  {
+   "id": "srd_batedor",
+   "n": "Batedor",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [
+    "terra_magra",
+    "sahrim",
+    "planicie_rubra"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "bandido"
+  },
+  {
+   "id": "srd_gnoll",
+   "n": "Gnoll",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [
+    "terra_magra"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "srd_esqueleto_cavalo",
+   "n": "Esqueleto de Cavalo de Guerra",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [
+    "planicie_rubra"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "esqueleto"
+  },
+  {
+   "id": "srd_enxame_insetos",
+   "n": "Enxame de Insetos",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [
+    "vale_putrido"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_crocodilo",
+   "n": "Crocodilo",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [
+    "brumafunda"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_gosma_cinzenta",
+   "n": "Gosma Cinzenta",
+   "tipo": "gosma",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [
+    "brumafunda",
+    "vale_putrido"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_homem_lagarto",
+   "n": "Homem-Lagarto",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [
+    "brumafunda"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "srd_mefite_gelo",
+   "n": "Mefite do Gelo",
+   "tipo": "elemental",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [
+    "ermo_branco"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_mefite_magma",
+   "n": "Mefite de Magma",
+   "tipo": "elemental",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [
+    "cinzal"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_espiao",
+   "n": "Espião",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1",
+   "regs": [
+    "sahrim"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "bandido"
+  },
+  {
+   "id": "srd_abutre_gigante",
+   "n": "Abutre Gigante",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "1",
+   "regs": [
+    "terra_magra",
+    "planicie_rubra"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_hiena_gigante",
+   "n": "Hiena Gigante",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "1",
+   "regs": [
+    "terra_magra",
+    "planicie_rubra"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_cao_morte",
+   "n": "Cão da Morte",
+   "tipo": "monstruosidade",
+   "chefe": false,
+   "nd": "1",
+   "regs": [
+    "terra_magra"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_sapo_gigante",
+   "n": "Sapo Gigante",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "1",
+   "regs": [
+    "brumafunda"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_armadura_animada",
+   "n": "Armadura Animada",
+   "tipo": "constructo",
+   "chefe": false,
+   "nd": "1",
+   "regs": [
+    "durnhal"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_livido",
+   "n": "Lívido",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "brumafunda"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "espectro"
+  },
+  {
+   "id": "srd_ogro_inquieto",
+   "n": "Ogro Inquieto",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "vale_putrido"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "gigante"
+  },
+  {
+   "id": "srd_esqueleto_minotauro",
+   "n": "Esqueleto de Minotauro",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "durnhal"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "esqueleto"
+  },
+  {
+   "id": "srd_fogo_fatuo",
+   "n": "Fogo-Fátuo",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "brumafunda"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "espectro"
+  },
+  {
+   "id": "srd_furioso",
+   "n": "Furioso",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "planicie_rubra",
+    "ermo_branco"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "srd_homem_rato",
+   "n": "Homem-Rato",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "vale_putrido"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "srd_urso_branco",
+   "n": "Urso Branco",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "ermo_branco"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_boca_gorgolejante",
+   "n": "Boca Gorgolejante",
+   "tipo": "aberracao",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "vale_putrido"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_geleia_ocre",
+   "n": "Geleia Ocre",
+   "tipo": "gosma",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "vale_putrido"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_cubo_gelatinoso",
+   "n": "Cubo Gelatinoso",
+   "tipo": "gosma",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "durnhal"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_mimico",
+   "n": "Mímico",
+   "tipo": "monstruosidade",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "terra_magra"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_ankheg",
+   "n": "Ankheg",
+   "tipo": "monstruosidade",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "terra_magra"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_bruxa_mar",
+   "n": "Bruxa do Mar",
+   "tipo": "fada",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "mares_cinzentas"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_merrow",
+   "n": "Merrow",
+   "tipo": "monstruosidade",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "mares_cinzentas"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_tubarao_cacador",
+   "n": "Tubarão-Caçador",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "2",
+   "regs": [
+    "mares_cinzentas"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_lobisomem",
+   "n": "Lobisomem",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "3",
+   "regs": [
+    "aelvarin"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "srd_cavaleiro",
+   "n": "Cavaleiro",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "3",
+   "regs": [
+    "durnhal",
+    "planicie_rubra"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "srd_bruxa_verde",
+   "n": "Bruxa Verde",
+   "tipo": "fada",
+   "chefe": false,
+   "nd": "3",
+   "regs": [
+    "aelvarin"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_basilisco",
+   "n": "Basilisco",
+   "tipo": "monstruosidade",
+   "chefe": false,
+   "nd": "3",
+   "regs": [
+    "sahrim"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_manticora",
+   "n": "Mantícora",
+   "tipo": "monstruosidade",
+   "chefe": false,
+   "nd": "3",
+   "regs": [
+    "sahrim"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_urso_coruja",
+   "n": "Urso-Coruja",
+   "tipo": "monstruosidade",
+   "chefe": false,
+   "nd": "3",
+   "regs": [
+    "aelvarin"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_minotauro",
+   "n": "Minotauro",
+   "tipo": "monstruosidade",
+   "chefe": false,
+   "nd": "3",
+   "regs": [
+    "durnhal"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_escorpiao_gigante",
+   "n": "Escorpião Gigante",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "3",
+   "regs": [
+    "sahrim"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_cao_infernal",
+   "n": "Cão Infernal",
+   "tipo": "corruptor",
+   "chefe": false,
+   "nd": "3",
+   "regs": [
+    "cinzal"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_diabo_barbado",
+   "n": "Diabo Barbado",
+   "tipo": "corruptor",
+   "chefe": false,
+   "nd": "3",
+   "regs": [
+    "durnhal"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_fantasma",
+   "n": "Fantasma",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "4",
+   "regs": [
+    "planicie_rubra",
+    "limiar"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "espectro"
+  },
+  {
+   "id": "srd_homem_javali",
+   "n": "Homem-Javali",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "4",
+   "regs": [
+    "terra_magra"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "srd_ettin",
+   "n": "Ettin",
+   "tipo": "gigante",
+   "chefe": false,
+   "nd": "4",
+   "regs": [
+    "terra_magra"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "gigante"
+  },
+  {
+   "id": "srd_chuul",
+   "n": "Chuul",
+   "tipo": "aberracao",
+   "chefe": false,
+   "nd": "4",
+   "regs": [
+    "mares_cinzentas"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_lodo_negro",
+   "n": "Lodo Negro",
+   "tipo": "gosma",
+   "chefe": false,
+   "nd": "4",
+   "regs": [
+    "vale_putrido"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_lamia",
+   "n": "Lâmia",
+   "tipo": "monstruosidade",
+   "chefe": false,
+   "nd": "4",
+   "regs": [
+    "sahrim"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_cria_vampirica",
+   "n": "Cria Vampírica",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "5",
+   "regs": [
+    "limiar"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "srd_gladiador",
+   "n": "Gladiador",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "5",
+   "regs": [
+    "planicie_rubra"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "srd_gigante_colina",
+   "n": "Gigante da Colina",
+   "tipo": "gigante",
+   "chefe": false,
+   "nd": "5",
+   "regs": [
+    "terra_magra"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "gigante"
+  },
+  {
+   "id": "srd_elemental_fogo",
+   "n": "Elemental do Fogo",
+   "tipo": "elemental",
+   "chefe": false,
+   "nd": "5",
+   "regs": [
+    "cinzal"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_elemental_terra",
+   "n": "Elemental da Terra",
+   "tipo": "elemental",
+   "chefe": false,
+   "nd": "5",
+   "regs": [
+    "sahrim"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_elemental_agua",
+   "n": "Elemental da Água",
+   "tipo": "elemental",
+   "chefe": false,
+   "nd": "5",
+   "regs": [
+    "mares_cinzentas"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_salamandra",
+   "n": "Salamandra",
+   "tipo": "elemental",
+   "chefe": false,
+   "nd": "5",
+   "regs": [
+    "cinzal"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_bruxa_noite",
+   "n": "Bruxa da Noite",
+   "tipo": "corruptor",
+   "chefe": false,
+   "nd": "5",
+   "regs": [
+    "brumafunda"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_otyugh",
+   "n": "Otyugh",
+   "tipo": "aberracao",
+   "chefe": false,
+   "nd": "5",
+   "regs": [
+    "vale_putrido"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_golem_carne",
+   "n": "Golem de Carne",
+   "tipo": "constructo",
+   "chefe": false,
+   "nd": "5",
+   "regs": [
+    "vale_putrido"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_monte_rastejante",
+   "n": "Monte Rastejante",
+   "tipo": "planta",
+   "chefe": false,
+   "nd": "5",
+   "regs": [
+    "brumafunda"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_gorgona",
+   "n": "Górgona",
+   "tipo": "monstruosidade",
+   "chefe": false,
+   "nd": "5",
+   "regs": [
+    "durnhal"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_mamute",
+   "n": "Mamute",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "6",
+   "regs": [
+    "ermo_branco"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_quimera",
+   "n": "Quimera",
+   "tipo": "monstruosidade",
+   "chefe": false,
+   "nd": "6",
+   "regs": [
+    "cinzal"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_medusa",
+   "n": "Medusa",
+   "tipo": "monstruosidade",
+   "chefe": false,
+   "nd": "6",
+   "regs": [
+    "sahrim"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_serpe",
+   "n": "Serpe",
+   "tipo": "dragao",
+   "chefe": false,
+   "nd": "6",
+   "regs": [
+    "durnhal"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "dragao"
+  },
+  {
+   "id": "srd_vrock",
+   "n": "Vrock",
+   "tipo": "corruptor",
+   "chefe": false,
+   "nd": "6",
+   "regs": [
+    "planicie_rubra"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_dragao_branco_jovem",
+   "n": "Dragão Branco Jovem",
+   "tipo": "dragao",
+   "chefe": false,
+   "nd": "6",
+   "regs": [
+    "ermo_branco"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "dragao"
+  },
+  {
+   "id": "srd_gigante_pedra",
+   "n": "Gigante de Pedra",
+   "tipo": "gigante",
+   "chefe": false,
+   "nd": "7",
+   "regs": [
+    "durnhal"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "gigante"
+  },
+  {
+   "id": "srd_oni",
+   "n": "Oni",
+   "tipo": "gigante",
+   "chefe": false,
+   "nd": "7",
+   "regs": [
+    "terra_magra"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "gigante"
+  },
+  {
+   "id": "srd_guardiao_escudo",
+   "n": "Guardião-Escudo",
+   "tipo": "constructo",
+   "chefe": false,
+   "nd": "7",
+   "regs": [
+    "sahrim"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_dragao_negro_jovem",
+   "n": "Dragão Negro Jovem",
+   "tipo": "dragao",
+   "chefe": false,
+   "nd": "7",
+   "regs": [
+    "brumafunda",
+    "vale_putrido"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "dragao"
+  },
+  {
+   "id": "srd_gigante_gelo",
+   "n": "Gigante do Gelo",
+   "tipo": "gigante",
+   "chefe": false,
+   "nd": "8",
+   "regs": [
+    "ermo_branco"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "gigante"
+  },
+  {
+   "id": "srd_assassino",
+   "n": "Assassino",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "8",
+   "regs": [
+    "limiar"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "bandido"
+  },
+  {
+   "id": "srd_hidra",
+   "n": "Hidra",
+   "tipo": "monstruosidade",
+   "chefe": false,
+   "nd": "8",
+   "regs": [
+    "mares_cinzentas"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "dragao"
+  },
+  {
+   "id": "srd_diabo_correntes",
+   "n": "Diabo das Correntes",
+   "tipo": "corruptor",
+   "chefe": false,
+   "nd": "8",
+   "regs": [
+    "durnhal",
+    "limiar"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_dragao_verde_jovem",
+   "n": "Dragão Verde Jovem",
+   "tipo": "dragao",
+   "chefe": false,
+   "nd": "8",
+   "regs": [
+    "aelvarin"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "dragao"
+  },
+  {
+   "id": "srd_gigante_fogo",
+   "n": "Gigante do Fogo",
+   "tipo": "gigante",
+   "chefe": false,
+   "nd": "9",
+   "regs": [
+    "cinzal"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "gigante"
+  },
+  {
+   "id": "srd_glabrezu",
+   "n": "Glabrezu",
+   "tipo": "corruptor",
+   "chefe": false,
+   "nd": "9",
+   "regs": [
+    "limiar"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_dragao_azul_jovem",
+   "n": "Dragão Azul Jovem",
+   "tipo": "dragao",
+   "chefe": false,
+   "nd": "9",
+   "regs": [
+    "sahrim"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "dragao"
+  },
+  {
+   "id": "srd_arvore_ancia",
+   "n": "Árvore Anciã",
+   "tipo": "planta",
+   "chefe": false,
+   "nd": "9",
+   "regs": [
+    "aelvarin"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_aboleth",
+   "n": "Aboleth",
+   "tipo": "aberracao",
+   "chefe": false,
+   "nd": "10",
+   "regs": [
+    "mares_cinzentas"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_dragao_vermelho_jovem",
+   "n": "Dragão Vermelho Jovem",
+   "tipo": "dragao",
+   "chefe": false,
+   "nd": "10",
+   "regs": [
+    "cinzal"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": "dragao"
+  },
+  {
+   "id": "srd_remorhaz",
+   "n": "Remorhaz",
+   "tipo": "monstruosidade",
+   "chefe": false,
+   "nd": "11",
+   "regs": [
+    "ermo_branco"
+   ],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "srd_arquimago",
+   "n": "Arquimago",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "12",
+   "regs": [
+    "limiar"
+   ],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "srd_vampiro",
+   "n": "Vampiro",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "13",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "srd_senhor_mumias",
+   "n": "Senhor das Múmias",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "15",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "serafim",
+   "n": "Serafim",
+   "tipo": "celestial",
+   "chefe": true,
+   "nd": "16",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "celestial"
+  },
+  {
+   "id": "ser_canta",
+   "n": "A Que Canta",
+   "tipo": "celestial",
+   "chefe": true,
+   "nd": "9",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "celestial"
+  },
+  {
+   "id": "ser_ve",
+   "n": "A Que Vê",
+   "tipo": "celestial",
+   "chefe": true,
+   "nd": "9",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "celestial"
+  },
+  {
+   "id": "ser_devora",
+   "n": "A Que Devora",
+   "tipo": "celestial",
+   "chefe": true,
+   "nd": "9",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "celestial"
+  },
+  {
+   "id": "ser_roda",
+   "n": "Roda de Olhos",
+   "tipo": "celestial",
+   "chefe": false,
+   "nd": "5",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "celestial"
+  },
+  {
+   "id": "ser_martir",
+   "n": "Mártir que Volta",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "3",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "celestial"
+  },
+  {
+   "id": "h_teodric_prologo",
+   "n": "Teodric Hale, Inquisidor de Ferro",
+   "tipo": "humanoide",
+   "chefe": true,
+   "nd": "2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "h_juramentado_escolta",
+   "n": "Escolta Juramentada",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "i_morwenna_sem_adaga",
+   "n": "Morwenna, a Afogada, de mãos nuas",
+   "tipo": "imperador",
+   "chefe": true,
+   "nd": "9",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "a_cansado",
+   "n": "Cansado do Brejo",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "1",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "a_afilhado",
+   "n": "Afilhado da Madrinha",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "1",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "a_conviva",
+   "n": "Conviva da Mesa Longa",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "a_alferes",
+   "n": "Alferes Eterno",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "3",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "a_rosto",
+   "n": "Rosto do Lago",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "a_tecelao",
+   "n": "Tecelão de Anos",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "a_delator",
+   "n": "Delator Enforcado",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "a_guardado",
+   "n": "Coisa Guardada",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "s_recruta",
+   "n": "Recruta de Ferro",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "s_sargento",
+   "n": "Sargento de Ferro",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "s_cavador",
+   "n": "Cavador de Covas",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/8",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "campones"
+  },
+  {
+   "id": "s_aldeao",
+   "n": "Aldeão de Três Poços",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/8",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "campones"
+  },
+  {
+   "id": "s_pastor_nevoa",
+   "n": "Pastor da Névoa",
+   "tipo": "morto-vivo",
+   "chefe": true,
+   "nd": "2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "espectro"
+  },
+  {
+   "id": "s_corvos",
+   "n": "Revoada de Corvos",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "1/4",
+   "regs": [],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "s_contador",
+   "n": "O Contador",
+   "tipo": "monstruosidade",
+   "chefe": true,
+   "nd": "1",
+   "regs": [],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "s_beato",
+   "n": "Beato da Capela",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/8",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "cultista"
+  },
+  {
+   "id": "s_capanga",
+   "n": "Capanga da Botica",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "bandido"
+  },
+  {
+   "id": "s_comedor_cal",
+   "n": "O Comedor de Cal",
+   "tipo": "morto-vivo",
+   "chefe": true,
+   "nd": "4",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "gigante"
+  },
+  {
+   "id": "s_coletor",
+   "n": "Coletor de Ferro",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "s_espantalho",
+   "n": "O Primeiro Espantalho",
+   "tipo": "morto-vivo",
+   "chefe": true,
+   "nd": "5",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "s_catador",
+   "n": "Catador do Posto",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "bandido"
+  },
+  {
+   "id": "s_brasa_fala",
+   "n": "Ismar, a Brasa que Fala",
+   "tipo": "morto-vivo",
+   "chefe": true,
+   "nd": "4",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "s_estatua_sal",
+   "n": "Guardião de Sal",
+   "tipo": "constructo",
+   "chefe": false,
+   "nd": "2",
+   "regs": [],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "s_calcedon",
+   "n": "Sor Calcedon, o Campeão Queimado",
+   "tipo": "morto-vivo",
+   "chefe": true,
+   "nd": "6",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "s_vigia_coral",
+   "n": "Vigia do Véu",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "s_pescador",
+   "n": "Pescador da Ilha",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/8",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "s_mergulhador",
+   "n": "Mergulhador de Pérola",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "s_velho_recife",
+   "n": "O Velho do Recife",
+   "tipo": "monstruosidade",
+   "chefe": true,
+   "nd": "8",
+   "regs": [],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "n_sabujo_sangue",
+   "n": "Sabujo de Sangue",
+   "tipo": "constructo",
+   "chefe": false,
+   "nd": "2",
+   "regs": [],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "n_capataz_morto",
+   "n": "O Primeiro Capataz",
+   "tipo": "morto-vivo",
+   "chefe": true,
+   "nd": "4",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "campones"
+  },
+  {
+   "id": "n_cacador_dizimo",
+   "n": "Caçador do Dízimo",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "bandido"
+  },
+  {
+   "id": "n_varo",
+   "n": "Varo Quintal",
+   "tipo": "humanoide",
+   "chefe": true,
+   "nd": "3",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "campones"
+  },
+  {
+   "id": "n_enforcada",
+   "n": "A Enforcada em Flor",
+   "tipo": "planta",
+   "chefe": true,
+   "nd": "6",
+   "regs": [],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "n_hask",
+   "n": "Hask Lona",
+   "tipo": "humanoide",
+   "chefe": true,
+   "nd": "2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "campones"
+  },
+  {
+   "id": "n_wil",
+   "n": "Wil Lona",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "campones"
+  },
+  {
+   "id": "n_pelotao",
+   "n": "O Pelotão Costurado",
+   "tipo": "morto-vivo",
+   "chefe": true,
+   "nd": "6",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "n_corvos",
+   "n": "Revoada de Olheiros",
+   "tipo": "fera",
+   "chefe": false,
+   "nd": "1",
+   "regs": [],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "n_comensal",
+   "n": "O Comensal da Neve",
+   "tipo": "morto-vivo",
+   "chefe": true,
+   "nd": "5",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "n_aldra",
+   "n": "Aldra, a Que Aquece",
+   "tipo": "elemental",
+   "chefe": true,
+   "nd": "7",
+   "regs": [],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "n_iskar",
+   "n": "Mestre Iskar Velado",
+   "tipo": "humanoide",
+   "chefe": true,
+   "nd": "3",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "n_zaida",
+   "n": "Zaida Ferrete",
+   "tipo": "humanoide",
+   "chefe": true,
+   "nd": "4",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "campones"
+  },
+  {
+   "id": "n_rei_sal",
+   "n": "Ankaret, Rainha de Sal",
+   "tipo": "morto-vivo",
+   "chefe": true,
+   "nd": "8",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "n_vigia_estante",
+   "n": "Vigia das Estantes",
+   "tipo": "constructo",
+   "chefe": false,
+   "nd": "4",
+   "regs": [],
+   "retrato": false,
+   "figura": false,
+   "familia": ""
+  },
+  {
+   "id": "p_sopro_cinza",
+   "n": "Sopro de Cinza",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "p_mestre_inquieto",
+   "n": "O Mestre que Espera",
+   "tipo": "morto-vivo",
+   "chefe": true,
+   "nd": "6",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "p_acougueiro",
+   "n": "O Açougueiro do Poço",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "3",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "bandido"
+  },
+  {
+   "id": "p_barao",
+   "n": "Barão Lothar do Vale Fundo",
+   "tipo": "humanoide",
+   "chefe": true,
+   "nd": "4",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "nobre"
+  },
+  {
+   "id": "p_severo",
+   "n": "Severo do Lampião",
+   "tipo": "humanoide",
+   "chefe": true,
+   "nd": "5",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "nobre"
+  },
+  {
+   "id": "e_cacador",
+   "n": "Caçador de Recompensa",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "bandido"
+  },
+  {
+   "id": "e_guarda_comboio",
+   "n": "Guarda de Comboio",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "e_desertor",
+   "n": "Desertor",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "bandido"
+  },
+  {
+   "id": "l_coletor_grao",
+   "n": "Coletor de Ferro",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "l_guarda_tributo",
+   "n": "Guarda do Tributo",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "l_mineiro_esquecido",
+   "n": "Mineiro Esquecido",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "campones"
+  },
+  {
+   "id": "l_intendente",
+   "n": "Intendente Aldrava",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "l_mudo_morto",
+   "n": "Irmão que Fala",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "1",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "espectro"
+  },
+  {
+   "id": "l_membros",
+   "n": "Membros da Vala",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "l_cacador_dizimo",
+   "n": "Caçador do Dízimo",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "3",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "bandido"
+  },
+  {
+   "id": "l_degredado",
+   "n": "Degredado Congelado",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "1",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "morto"
+  },
+  {
+   "id": "l_vigia_quatro",
+   "n": "Vigia dos Quatro",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "l_coletor_mares",
+   "n": "Coletor das Marés",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "4",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "l_carcereiro_coral",
+   "n": "Carcereiro do Coral",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "3",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "l_cordao_soldado",
+   "n": "Soldado do Cordão",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "l_caieiras_capataz",
+   "n": "Capataz da Cal",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "campones"
+  },
+  {
+   "id": "l_sangrias_enfermeiro",
+   "n": "Enfermeiro do Porão",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "campones"
+  },
+  {
+   "id": "l_sangrias_sangrador",
+   "n": "Mestre-Sangrador Tibúrcio",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "campones"
+  },
+  {
+   "id": "l_restolho_meirinho",
+   "n": "Meirinho do Celeiro",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "campones"
+  },
+  {
+   "id": "l_celeiro_queimado_coletor",
+   "n": "Coletor Queimado",
+   "tipo": "morto-vivo",
+   "chefe": true,
+   "nd": "3",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "l_farol_brasa_marujo",
+   "n": "Marujo do Coral",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "l_medidores_guarda",
+   "n": "Guarda Polida",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "3",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "l_ilim_sar_raspador",
+   "n": "Raspador do Arquivo",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "campones"
+  },
+  {
+   "id": "l_cais_coral_vigia",
+   "n": "Vigia do Véu",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "4",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "l_naufragio_rei_rei",
+   "n": "O Rei do Naufrágio",
+   "tipo": "morto-vivo",
+   "chefe": true,
+   "nd": "8",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "l_bodega_cacador",
+   "n": "Caçador do Pouso",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "bandido"
+  },
+  {
+   "id": "l_baia_tripulante",
+   "n": "Tripulante Congelado",
+   "tipo": "morto-vivo",
+   "chefe": false,
+   "nd": "1",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": ""
+  },
+  {
+   "id": "dlg_guarda",
+   "n": "Guarda",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/8",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  },
+  {
+   "id": "dlg_capanga",
+   "n": "Capanga",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "1/2",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "bandido"
+  },
+  {
+   "id": "dlg_sargento",
+   "n": "Sargento",
+   "tipo": "humanoide",
+   "chefe": false,
+   "nd": "3",
+   "regs": [],
+   "retrato": false,
+   "figura": true,
+   "familia": "soldado"
+  }
+ ]
+}

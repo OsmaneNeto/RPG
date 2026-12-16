@@ -1,0 +1,32 @@
+# -*- coding: utf-8 -*-
+"""Obras-chave: o quadro-moldura, os mártires, as quedas dos reinos, a tela de título e o prólogo."""
+D = 'c:File:'
+ITENS = [
+    dict(tipo='obra', arq='obras/triunfo.jpg', ref=D + 'The Triumph Of Christianity Over Paganism.Gustave Doré.jpg', o=['triunfo'],
+         t='O Triunfo do Cristianismo sobre o Paganismo', nota='a moldura da história'),
+    dict(tipo='obra', arq='obras/titulo.jpg', ref=D + 'The Triumph Of Christianity Over Paganism.Gustave Doré.jpg', o=['titulo'],
+         crop=(0.0, 0.42, 1.0, 1.0), t='O Triunfo do Cristianismo sobre o Paganismo (detalhe: a queda dos deuses antigos)'),
+    dict(tipo='obra', arq='obras/martires.jpg', ref=D + 'Triumph of faith by Eugene Thirion.jpg', o=['martires'], crop=(0.0, 0.0, 0.58, 1.0),
+         t='Triunfo da Fé (detalhe: os condenados na arena, sem a cruz, que só aparece no epílogo)', autor='Eugène Thirion'),
+    dict(tipo='obra', arq='obras/queda_ferro.jpg', ref=D + 'Paradise Lost 29.jpg', o=['queda_ferro'],
+         t='Paraíso Perdido, livro VI: os anjos rebeldes lançados do céu'),
+    dict(tipo='obra', arq='obras/queda_vida.jpg', ref=D + 'Paradise Lost 1.jpg', o=['queda_vida'],
+         t='Paraíso Perdido, livro I: a queda dos anjos rebeldes'),
+    dict(tipo='obra', arq='obras/queda_veu.jpg', ref=D + 'Flood destroying the world.jpg', o=['queda_veu'],
+         t='O Dilúvio (Bíblia ilustrada por Doré)'),
+    dict(tipo='obra', arq='obras/queda_memoria.jpg', ref=D + "Angel decimates Sennacherib's army (89398167).jpg", o=['queda_memoria'],
+         t='A destruição do exército de Senaqueribe (Bíblia ilustrada por Doré)'),
+    dict(tipo='obra', arq='obras/queda_jade.jpg', ref=D + 'Dore Lucifer.jpg', o=['queda_jade'],
+         t='Inferno, canto XXXIV: Lúcifer preso no gelo'),
+    dict(tipo='obra', arq='obras/prologo_1.jpg', ref=D + '127.Ezekiel’s Vision of the Valley of Dry Bones.jpg', o=['prologo_1'],
+         t='A visão de Ezequiel no vale dos ossos secos'),
+    dict(tipo='obra', arq='obras/prologo_2.jpg', ref=D + 'Cole Thomas The Consummation The Course of the Empire 1836.jpg', o=['prologo_2'],
+         t='O Curso do Império: a Consumação'),
+    dict(tipo='obra', arq='obras/prologo_3.jpg', ref=D + 'Vasily Vereshchagin - Апофеоз войны - Google Art Project.jpg', o=['prologo_3'],
+         t='A Apoteose da Guerra', autor='Vasily Vereshchagin',
+         nota='troca do Triunfo da Morte de Bruegel: nenhum recorte dele ficava sem cruz, sem criança e sem nu na resolução disponível'),
+    dict(tipo='obra', arq='obras/prologo_4.jpg', ref=D + 'Albrecht Dürer, Knight, Death and Devil, 1513, NGA 6637.jpg', o=['prologo_4'],
+         t='O Cavaleiro, a Morte e o Diabo'),
+    dict(tipo='obra', arq='obras/serafim_queda.jpg', ref=D + 'Saint Michael Fighting the Dragon, from The Apocalypse MET DP816923.jpg', o=['serafim_queda'],
+         t='São Miguel combatendo o dragão (Apocalipse)'),
+]

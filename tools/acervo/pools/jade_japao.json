@@ -1,0 +1,240 @@
+[
+{
+"ref": "met:37371",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_mais",
+"idx": 30,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:37368",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_mais",
+"idx": 31,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:36673",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"sold"
+],
+"lote": "met_mais",
+"idx": 33,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:37358",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_mais",
+"idx": 34,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:37353",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_mais",
+"idx": 35,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:37181",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_mais",
+"idx": 39,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:37182",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"rur"
+],
+"lote": "met_mais",
+"idx": 40,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:37330",
+"g": "m",
+"idade": "velho",
+"tags": [],
+"lote": "met_mais",
+"idx": 44,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:37331",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"sold"
+],
+"lote": "met_mais",
+"idx": 45,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:53656",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_mais",
+"idx": 1,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:36623",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_mais",
+"idx": 2,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:55043",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_mais",
+"idx": 9,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:37366",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_mais",
+"idx": 32,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:36674",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_mais",
+"idx": 37,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:37332",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_mais",
+"idx": 46,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:37347",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_mais",
+"idx": 47,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:77884",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_mais",
+"idx": 53,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:48939",
+"g": "m",
+"idade": "adulto",
+"tags": [
+"nob"
+],
+"lote": "met_mais",
+"idx": 67,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:633299",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_gente2",
+"idx": 307,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:55528",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_gente2",
+"idx": 311,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:55529",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_gente2",
+"idx": 312,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:63333",
+"g": "m",
+"idade": "adulto",
+"tags": [],
+"lote": "met_gente2",
+"idx": 314,
+"modo": "painel",
+"vy": "0.08"
+},
+{
+"ref": "met:45225",
+"g": "f",
+"idade": "jovem",
+"tags": [],
+"lote": "met_gente2",
+"idx": 335,
+"modo": "painel",
+"vy": "0.08"
+}
+]

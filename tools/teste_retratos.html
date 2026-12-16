@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Teste dos retratos — Crônicas de Vaelmor</title>
+<style>
+:root { --fundo: #121010; --painel: #1b1715; --linha: #3b322b; --osso: #e8ddc9; --osso2: #b5a892; --osso3: #7f7464; --latao: #c9a25f; --sangue: #6e231b; }
+body { margin: 0; padding: 16px; background: var(--fundo); color: var(--osso); font-family: "Alegreya Sans", "Segoe UI", sans-serif; font-size: 13px; }
+h1 { font-family: Georgia, serif; font-weight: 400; color: var(--latao); margin: 0 0 8px; }
+h2 { font-family: Georgia, serif; font-weight: 400; color: var(--latao); margin: 24px 0 8px; border-bottom: 1px solid var(--linha); }
+.grade { display: flex; flex-wrap: wrap; gap: 10px; }
+.cel { width: 160px; }
+.cel.g { width: 320px; }
+.cel.p { width: 64px; }
+.cel small { display: block; color: var(--osso2); line-height: 1.2; margin-top: 3px; height: 2.4em; overflow: hidden; }
+.cel.p small { display: none; }
+.blocos { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; }
+table { border-collapse: collapse; } td, th { border: 1px solid var(--linha); padding: 3px 8px; text-align: right; } th { color: var(--latao); }
+</style>
+</head>
+<body>
+<h1>Retratos procedurais</h1>
+<div id="estado">Gerando…</div>
+<h2>Tempos (geração sem cache)</h2>
+<div id="tempos"></div>
+<h2>Chefes em tamanho g</h2>
+<div class="grade" id="sec-chefes"></div>
+<h2>Bestiário inteiro (m)</h2>
+<div class="grade" id="sec-monstros"></div>
+<h2>Bestiário inteiro (p)</h2>
+<div class="grade" id="sec-monstros-p"></div>
+<h2>PNJs do conteúdo (m)</h2>
+<div class="grade" id="sec-pnjs"></div>
+<h2>60 pessoas geradas (m)</h2>
+<div class="grade" id="sec-pessoas"></div>
+<h2>Pessoas em g</h2>
+<div class="grade" id="sec-pessoas-g"></div>
+<h2>Blocos de estatísticas</h2>
+<div class="blocos" id="sec-blocos"></div>
+<script>
+/* carrega os scripts do jogo que existirem, em ordem; arquivos ausentes são ignorados */
+const BASE = ['srd', 'bestiario', 'bestiario_2', 'bestiario_3', 'mundo', 'culturas', 'conteudo'];
+const CONT = [];
+for (const n of ['historia', 'imperios', 'aspectos', 'secundarias_sul', 'secundarias_norte', 'pessoais', 'eventos']) { CONT.push(n); for (let i = 2; i <= 8; i++) CONT.push(n + '_' + i); }
+const LISTA = [...BASE, ...CONT, 'retratos'].map(n => '../js/' + n + '.js');
+function carregar(i) {
+  if (i >= LISTA.length) return iniciar();
+  const s = document.createElement('script'); s.src = LISTA[i];
+  s.onload = s.onerror = () => carregar(i + 1);
+  document.body.appendChild(s);
+}
+carregar(0);
+
+const TEMPOS = window.TEMPOS = {};
+function medir(tipo, f) { const t0 = performance.now(); const v = f(); const dt = performance.now() - t0; (TEMPOS[tipo] = TEMPOS[tipo] || []).push(dt); return v; }
+function cel(src, rotulo, tam, chefe, dica) {
+  const d = document.createElement('div'); d.className = 'cel ' + tam;
+  d.innerHTML = `<img class="retrato ${tam}${chefe ? ' chefe' : ''}" src="${src}" alt=""><small title="${(dica || '').replace(/"/g, '&quot;')}">${rotulo}</small>`;
+  return d;
+}
+const fatia = () => new Promise(r => setTimeout(r, 0));
+const PAPEIS = ['taverneiro', 'coveiro', 'mendigo', 'peregrino', 'guarda', 'sacerdote', 'freira', 'ferreiro', 'pescador', 'lavradora', 'criança de rua', 'mercador', 'escriba', 'caçador', 'soldado de Ferro', 'sineira da Ordem do Último Sino', 'curandeira', 'mineiro', 'contrabandista', 'catador de Qal-Vitra', 'nobre', 'lavadeira', 'mercenário', 'parteira', 'viúva', 'moleiro', 'marujo', 'aprendiz', 'velho do conselho', 'filha do ferreiro'];
+const REGS = ['brumafunda', 'vale_putrido', 'terra_magra', 'cinzal', 'sahrim', 'durnhal', 'aelvarin', 'planicie_rubra', 'ermo_branco', 'mares_cinzentas', 'limiar'];
+const RACAS = ['humano', 'humano', 'humano', 'humano', 'anao', 'elfo', 'halfling', 'gnomo', 'meioorc', 'tiefling', 'draconato', 'meioelfo'];
+const IDADES = ['crianca', 'jovem', 'adulto', 'adulto', 'velho'];
+const HUMORES = ['cansado', 'medo', 'desconfiado', 'fome', 'cruel', 'fé', 'triste', 'gentil', 'raiva', ''];
+const APAR = ['', '', 'cicatriz no rosto', 'cabelo ruivo e sardas', 'careca', 'barba longa', 'olho de vidro', 'cabelo grisalho', 'banguela', 'cega', ''];
+async function iniciar() {
+  window.CARREGADO = 1;
+  if (location.search.includes('so=1')) return;
+  RETRATOS.css();
+  const est = document.getElementById('estado');
+  if (!RETRATOS.temCanvas()) { est.textContent = 'Sem canvas.'; window.PRONTO = 1; return; }
+  const ids = Object.keys(BEST);
+  const chefes = ids.filter(id => BEST[id].chefe || BEST[id].aliado || /^(asp|imp)_/.test(id));
+  /* chefes em g */
+  const sc = document.getElementById('sec-chefes');
+  for (const id of chefes) { sc.appendChild(cel(medir('monstro g', () => RETRATOS.monstro(id, { tam: 'g' })), BEST[id].n, 'g', BEST[id].chefe, BEST[id].desc)); await fatia(); }
+  /* Triságio: base, quadro de piscar, fase 2 (cabeça caída) e uma cabeça avulsa tri_* (usa um registro de teste se o bestiário ainda não o tiver) */
+  const triTeste = !BEST.trisagio;
+  if (triTeste) BEST.trisagio = { n: 'Triságio, o Dragão dos Mil Olhos', tipo: 'dragão', chefe: 1 };
+  for (const [rot, o, id] of [['base', { tam: 'g' }, 'trisagio'], ['piscar', { tam: 'g', quadro: 'piscar' }, 'trisagio'], ['fase 2', { tam: 'g', fase: 2 }, 'trisagio'], ['cabeça avulsa', { tam: 'g' }, 'tri_cabeca_caida']]) { sc.appendChild(cel(medir('trisagio g', () => RETRATOS.monstro(id, o)), `Triságio — ${rot}${triTeste ? ' (registro de teste)' : ''}`, 'g', 1)); await fatia(); }
+  if (triTeste) delete BEST.trisagio;
+  /* bestiário m e p */
+  const sm = document.getElementById('sec-monstros'), sp = document.getElementById('sec-monstros-p');
+  for (const id of ids) { sm.appendChild(cel(medir('monstro m', () => RETRATOS.monstro(id, { tam: 'm' })), `${BEST[id].n} <i>(${id}, ${BEST[id].tipo})</i>`, 'm', BEST[id].chefe, BEST[id].desc)); if (ids.indexOf(id) % 6 === 0) await fatia(); }
+  for (const id of ids) sp.appendChild(cel(medir('monstro p', () => RETRATOS.monstro(id, { tam: 'p' })), BEST[id].n, 'p', BEST[id].chefe));
+  await fatia();
+  /* PNJs */
+  const sn = document.getElementById('sec-pnjs');
+  const pnjs = (typeof C !== 'undefined' && C.pnjs) ? Object.keys(C.pnjs) : [];
+  for (const id of pnjs) { sn.appendChild(cel(medir('pnj m', () => RETRATOS.pnj(id, { tam: 'm' })), C.pnjs[id].n, 'm', false, C.pnjs[id].desc)); if (pnjs.indexOf(id) % 6 === 0) await fatia(); }
+  /* pessoas geradas */
+  const ss = document.getElementById('sec-pessoas'), sg = document.getElementById('sec-pessoas-g');
+  const gente = [];
+  for (let i = 0; i < 60; i++) {
+    const d = { nome: 'Figurante ' + i, papel: PAPEIS[i % PAPEIS.length], reg: REGS[(i * 7) % REGS.length], raca: RACAS[(i * 5) % RACAS.length], genero: i % 3 === 0 ? 'f' : i % 3 === 1 ? 'm' : '', idade: IDADES[(i * 3) % IDADES.length], aparencia: APAR[(i * 7) % APAR.length], humor: HUMORES[(i * 3) % HUMORES.length], semente: 1000 + i };
+    if (/criança|filha|aprendiz/.test(d.papel)) d.idade = d.papel === 'aprendiz' ? 'jovem' : 'crianca';
+    else if (d.idade === 'crianca') d.idade = i % 2 ? 'jovem' : 'velho';
+    gente.push(d);
+    ss.appendChild(cel(medir('pessoa m', () => RETRATOS.pessoa(d, { tam: 'm' })), `${d.papel} · ${d.reg} · ${d.raca} · ${d.idade} · ${d.genero || '?'}${d.humor ? ' · ' + d.humor : ''}`, 'm', false, JSON.stringify(d)));
+    if (i % 6 === 0) await fatia();
+  }
+  for (const d of gente.slice(0, 8)) sg.appendChild(cel(medir('pessoa g', () => RETRATOS.pessoa(d, { tam: 'g' })), d.papel, 'g'));
+  for (const d of gente.slice(0, 20)) medir('pessoa p', () => RETRATOS.pessoa(d, { tam: 'p' }));
+  /* blocos */
+  const sb = document.getElementById('sec-blocos');
+  for (const id of ['carnical', 'mago_inimigo', 'asp_guerra', 'imp_veu', 'troll', 'n_rei_sal', 'sacerdote_seiva', 'lobo']) if (BEST[id]) {
+    const d = document.createElement('div'); d.style.display = 'flex'; d.style.gap = '10px'; d.style.alignItems = 'flex-start';
+    d.innerHTML = `<img class="retrato m${BEST[id].chefe ? ' chefe' : ''}" src="${RETRATOS.monstro(id, { tam: 'm' })}">` + RETRATOS.bloco(id);
+    sb.appendChild(d);
+  }
+  /* combate simulado: 8 inimigos diferentes, sem cache, em p e depois em m */
+  RETRATOS.limpar();
+  const oito = ids.filter(i => !BEST[i].chefe).slice(0, 8);
+  let t0 = performance.now(); for (const id of oito) RETRATOS.monstro(id, { tam: 'p' }); const tp = performance.now() - t0;
+  t0 = performance.now(); for (const id of oito) RETRATOS.monstro(id, { tam: 'm' }); const tm = performance.now() - t0;
+  TEMPOS['combate 8 p (total)'] = [tp]; TEMPOS['combate 8 m (total)'] = [tm];
+  /* tabela */
+  const linhas = Object.entries(TEMPOS).map(([k, v]) => { const s = v.slice().sort((a, b) => a - b); const med = s.reduce((a, b) => a + b, 0) / s.length; return `<tr><th>${k}</th><td>${s.length}</td><td>${med.toFixed(1)}</td><td>${s[Math.floor(s.length / 2)].toFixed(1)}</td><td>${s[s.length - 1].toFixed(1)}</td></tr>`; });
+  document.getElementById('tempos').innerHTML = `<table><tr><th></th><th>n</th><th>média ms</th><th>mediana</th><th>máx</th></tr>${linhas.join('')}</table>`;
+  est.textContent = `Pronto: ${ids.length} monstros, ${pnjs.length} PNJs, 60 pessoas.`;
+  window.PRONTO = 1;
+}
+</script>
+</body>
+</html>
