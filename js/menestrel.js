@@ -157,8 +157,8 @@ const MENESTREL = (() => {
 .menestrel .mn-motivo { font-size: 0.72rem; opacity: 0.7; }
 @media (max-width: 560px) { .menestrel { right: 8px; bottom: 8px; } }
 /* com o player aberto, as janelas (modais) abrem espaço para ele em vez de passar por baixo */
-@media (min-width: 901px) { body.com-menestrel .fundo-modal { padding-right: 236px; } }
-@media (max-width: 900px) { body.com-menestrel .fundo-modal { padding-bottom: 262px; } }`;
+@media (min-width: 901px) { body.com-menestrel .fundo-modal { padding-right: 236px; } body.com-menestrel-esq .fundo-modal { padding-left: 236px; } }
+@media (max-width: 900px) { body.com-menestrel .fundo-modal, body.com-menestrel-esq .fundo-modal { padding-bottom: 262px; } body.com-menestrel-cima .fundo-modal { padding-bottom: 16px; padding-top: 262px; } }`;
     document.head.appendChild(s);
   }
   function montarCaixa() {
@@ -244,8 +244,17 @@ const MENESTREL = (() => {
   }
 
   /* ---------- o relógio: segue o contexto do diretor da trilha ---------- */
+  /* as janelas abrem espaço do lado em que o player está (ele pode ser arrastado: js/arrastar.js) */
   function marcarCorpo() {
-    try { document.body.classList.toggle('com-menestrel', !!st.caixa && !st.caixa.classList.contains('recolhido')); } catch (e) { /* nada */ }
+    try {
+      const aberto = !!st.caixa && !st.caixa.classList.contains('recolhido');
+      let esq = false, cima = false;
+      if (aberto) { const r = st.caixa.getBoundingClientRect(); esq = r.left + r.width / 2 < window.innerWidth / 2; cima = r.top + r.height / 2 < window.innerHeight / 2; }
+      const b = document.body.classList;
+      b.toggle('com-menestrel', aberto && !esq); b.toggle('com-menestrel-esq', aberto && esq); b.toggle('com-menestrel-cima', aberto && cima);
+      /* o controle de som sai da frente do player e as barras de baixo abrem folga (js/arrastar.js) */
+      if (typeof ARRASTAR !== 'undefined' && ARRASTAR.folgas) ARRASTAR.folgas();
+    } catch (e) { /* nada */ }
   }
   function passo() {
     if (!st.caixa) return;
@@ -313,7 +322,7 @@ const MENESTREL = (() => {
   iniciar();
   return {
     CAPITULOS, POR_CTX, SU, SR, V2, DUR,
-    escolher, abrir: () => abrir(true), recolher: () => recolher(true),
+    escolher, abrir: () => abrir(true), recolher: () => recolher(true), _marcar: () => marcarCorpo(),
     estado: () => ({ pref: st.pref, aberto: !!(st.caixa && !st.caixa.classList.contains('recolhido')), cap: st.cap, ctx: st.ctx, tocando: st.tocando, t: st.t, video: st.video, msgs: st.msgs || 0, msgsOk: st.msgsOk || 0, ouvindo: !!st.ouvindo, engasgado: !!st.engasgado, bloqueio: temDom() ? bloqueio() : null })
   };
 })();

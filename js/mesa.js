@@ -73,7 +73,7 @@ const MESA = {
   pick(a) { return a && a.length ? a[Math.floor(Math.random() * a.length)] : ''; },
   r(f) { return typeof U !== 'undefined' && U.r ? U.r(f) : Math.floor(Math.random() * f) + 1; },
   uid() { return typeof U !== 'undefined' && U.uid ? U.uid() : Math.random().toString(36).slice(2, 9); },
-  norm(s) { return String(s == null ? '' : s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); },
+  norm(s) { return String(s == null ? '' : s).normalize('NFD').replace(/[\u0300-\u036F]/g, '').toLowerCase(); },
   cap(s) { s = String(s || ''); return s ? s[0].toUpperCase() + s.slice(1) : s; },
   lista(nomes) { return typeof U !== 'undefined' && U.lista ? U.lista(nomes) : nomes.join(', '); },
   curto(h) { if (!h) return 'Alguém'; return String(h.nome || '').trim().split(/\s+/)[0] || 'Alguém'; },
@@ -127,6 +127,10 @@ const MESA = {
   msgs() { return typeof G !== 'undefined' && G && Array.isArray(G.mesa) ? G.mesa.filter(m => m && typeof m === 'object') : []; },
   acharMsg(id) { return MESA.msgs().find(m => m.id === id) || null; },
   quemAtual() {
+    /* mesa online (js/rede_mesa.js): no anfitrião, a fala de um espelho chega com quem fala; no espelho, só os
+       heróis do próprio jogador */
+    if (MESA._remoto) return MESA._remoto.quem || null;
+    if (MESA.rede && MESA.rede.quem) { const q = MESA.rede.quem(); if (q !== undefined) return q; }
     const vivos = MESA.vivos();
     if (!vivos.length) return null;
     if (G.mesaQuem && vivos.some(h => h.id === G.mesaQuem)) return G.mesaQuem;
@@ -172,7 +176,9 @@ const MESA = {
     extra = extra || {};
     if (!MESA.MODOS.some(x => x[0] === modo) && !['rolar', 'zoeira', 'insp', 'sis'].includes(modo)) modo = 'ic';
     const h = quem ? MESA.heroi(quem) : null;
-    if (modo !== 'sis' && (!h || h.morto)) return null;
+    /* na mesa online, quem não tem herói fala como jogador (fora do personagem) */
+    const semHeroi = !h && modo === 'ooc' && !!MESA._jogAtual();
+    if (modo !== 'sis' && !semHeroi && (!h || h.morto)) return null;
     const t = MESA.limpar(txt);
     if (!t && !['rolar', 'insp'].includes(modo)) return null;
     const m = { id: '', d: G.dia, t: Date.now(), quem: h ? h.id : null, modo, txt: t, onde: MESA.onde() };
@@ -185,8 +191,15 @@ const MESA = {
     if (extra.z) m.z = extra.z;
     return MESA.adicionar(m);
   },
+  /* o nome do jogador na mesa online (o que ele digitou), para a mensagem levar junto */
+  _jogAtual() {
+    try { if (MESA._remoto && MESA._remoto.jog) return String(MESA._remoto.jog).slice(0, 30); if (MESA.rede && MESA.rede.jogador) return String(MESA.rede.jogador() || '').slice(0, 30); } catch (e) { /* nada */ }
+    return '';
+  },
   adicionar(m) {
     if (!MESA.garantir()) return null;
+    const jog = m.modo === 'sis' ? '' : MESA._jogAtual();
+    if (jog) m.jog = jog;
     const lista = G.mesa;
     let id;
     do { id = MESA.uid(); } while (lista.some(x => x && x.id === id));
@@ -215,8 +228,12 @@ const MESA = {
     const s = MESA.limpar(texto);
     if (!s) return { nada: true };
     const h = MESA.heroi(quemId);
-    if (!h || h.morto) return { erro: 'Escolha quem fala.' };
     const ok = m => (m ? { ok: true, msg: m } : { erro: 'Não deu para mandar essa mensagem.' });
+    if (!h || h.morto) {
+      /* mesa online: o jogador sem herói ainda fala, fora do personagem */
+      if (MESA._jogAtual() && !s.startsWith('/')) return ok(MESA.dizer(null, 'ooc', s.replace(/^\(\(([\s\S]+)\)\)$/, '$1')));
+      return { erro: 'Escolha quem fala.' };
+    }
     const cmd = s.match(/^\/(\S+)\s*([\s\S]*)$/);
     if (cmd) {
       const c = MESA.norm(cmd[1]);
@@ -670,6 +687,7 @@ const MESA = {
     MESA._inspAntes = null;
     /* novo ciclo (FINAL.novoCiclo cria outro G com os mesmos heróis): a conversa da mesa continua */
     try {
+      if (MESA.rede && MESA.rede.espelho && MESA.rede.espelho()) return;
       if (antigo && G && !Array.isArray(G.mesa) && Array.isArray(antigo.mesa) && antigo.mesa.length && (G.ciclo || 0) > (antigo.ciclo || 0)) {
         const ids = new Set((antigo.herois || []).map(h => h && h.id));
         if ((G.herois || []).length && G.herois.every(h => ids.has(h.id))) {
@@ -792,6 +810,7 @@ const MESA = {
   _aoTrocar(el) {
     if (!el || !el.id) return;
     if (el.id === 'mesa_quem') {
+      if (MESA.rede && MESA.rede.espelho && MESA.rede.espelho()) { MESA.rede.escolherQuem(el.value); MESA.desenharComp(); return; }
       if (MESA.heroi(el.value)) G.mesaQuem = el.value;
       if (MESA._para === el.value) MESA._para = '';
       if (MESA._alvo === el.value) MESA._alvo = '';
@@ -853,6 +872,8 @@ const MESA = {
     MESA.desenharFerr();
   },
   enviar() {
+    /* fala vinda de um espelho: o texto chega pela rede e o campo do anfitrião fica como está */
+    if (MESA._remoto) { MESA.interpretar(MESA._remoto.texto, MESA.quemAtual(), MESA._modo, MESA._para); return; }
     const el = MESA._el('#mesa_txt');
     if (!el) return;
     const r = MESA.interpretar(el.value, MESA.quemAtual(), MESA._modo, MESA._para);
@@ -864,6 +885,7 @@ const MESA = {
   },
   /* o texto do campo, se não for comando, vira legenda ou motivo */
   tirarTexto() {
+    if (MESA._remoto) { const s = MESA.limpar(MESA._remoto.texto); return s && !s.startsWith('/') ? s : ''; }
     const el = MESA._el('#mesa_txt');
     if (!el) return '';
     const s = MESA.limpar(el.value);
@@ -928,8 +950,9 @@ const MESA = {
     const q = MESA.quemAtual();
     const h = MESA.heroi(q);
     linha.innerHTML = MESA.htmlLinha(q);
-    t.disabled = !h; if (env) env.disabled = !h;
-    if (!h) { t.placeholder = 'Ninguém vivo à mesa.'; return; }
+    const jog = h ? '' : MESA._jogAtual();
+    t.disabled = !h && !jog; if (env) env.disabled = !h && !jog;
+    if (!h) { t.placeholder = jog ? `Fale como ${jog}, fora do jogo` : 'Ninguém vivo à mesa.'; return; }
     const p = MESA.heroi(MESA._para);
     t.placeholder = {
       ic: `O que ${MESA.curto(h)} diz? (/r 1d20 rola)`,
@@ -970,6 +993,7 @@ const MESA = {
   /* o motor gasta h.inspMesa sozinho no teste; a mesa só registra que foi gasta */
   _vigiarInsp() {
     if (!G || !Array.isArray(G.herois)) { MESA._inspAntes = null; return; }
+    if (MESA.rede && MESA.rede.espelho && MESA.rede.espelho()) { MESA._inspAntes = null; return; }   // no espelho, quem registra é o anfitrião
     const agora = new Set(G.herois.filter(h => h && h.inspMesa && !h.morto).map(h => h.id));
     const antes = MESA._inspAntes;
     MESA._inspAntes = agora;
@@ -987,7 +1011,10 @@ const MESA = {
     const vivos = MESA.vivos();
     if (!vivos.length) return '<p class="mesa-dica">Ninguém vivo à mesa. Os mortos não conversam. Ainda.</p>';
     const op = (h, sel) => `<option value="${e(h.id)}"${h.id === sel ? ' selected' : ''}>${e(MESA.rotuloHeroi(h))}</option>`;
-    let html = `<label class="mesa-lbl"><span>Quem fala</span><select id="mesa_quem">${vivos.map(h => op(h, q)).join('')}</select></label>
+    /* no espelho da mesa online, só os heróis do próprio jogador falam por ele */
+    const falam = MESA.rede && MESA.rede.espelho && MESA.rede.espelho() && MESA.rede.meus ? vivos.filter(h => MESA.rede.meus(h.id)) : vivos;
+    if (!falam.length) return `<p class="mesa-dica">Você ainda não tem herói: fala como ${e(MESA._jogAtual() || 'jogador')}, fora do jogo.</p>`;
+    let html = `<label class="mesa-lbl"><span>Quem fala</span><select id="mesa_quem">${falam.map(h => op(h, q)).join('')}</select></label>
       <div class="mesa-modos" role="group" aria-label="Tipo de mensagem">${MESA.MODOS.map(([id, n, d]) => `<button type="button" data-a="mesa_modo" data-v="${id}" aria-pressed="${MESA._modo === id}" title="${e(d)}">${n}</button>`).join('')}</div>`;
     if (MESA._modo === 'cochicho') {
       const outros = vivos.filter(h => h.id !== q);
@@ -1027,11 +1054,13 @@ const MESA = {
     const txt = e(m.txt || '');
     let corpo = '';
     switch (modo) {
-      case 'ic':
-        corpo = `<div class="mesa-nome">${MESA.nomeHtml(h, true)}${h && h.jogador ? `<small class="mesa-jog">${e(h.jogador)}</small>` : ''}</div><p class="mesa-txt mesa-fala">${MESA.aspas(txt)}</p>`;
+      case 'ic': {
+        const jog = m.jog || (h && h.jogador);
+        corpo = `<div class="mesa-nome">${MESA.nomeHtml(h, true)}${jog ? `<small class="mesa-jog">${e(jog)}</small>` : ''}</div><p class="mesa-txt mesa-fala">${MESA.aspas(txt)}</p>`;
         break;
+      }
       case 'ooc':
-        corpo = `<p class="mesa-txt"><b class="mesa-quem">${e(MESA.jogadorDe(h))}</b> <span class="mesa-tag">fora do jogo</span> ${txt}</p>`;
+        corpo = `<p class="mesa-txt"><b class="mesa-quem">${e(m.jog || MESA.jogadorDe(h))}</b> <span class="mesa-tag">fora do jogo</span> ${txt}</p>`;
         break;
       case 'acao': {
         let t = String(m.txt || '');

@@ -125,10 +125,12 @@ def escrever_js(dados):
            '   Gerado por tools/itens/montar.py a partir de tools/itens/escolhas.py; não editar à mão.\n'
            '   Imagens em assets/itens/<id>.jpg (cartão 720×720: o objeto sobre fundo escuro com vinheta, cor real);\n'
            '   créditos completos em docs/CREDITOS_ITENS.md.\n\n'
-           '     ITENS_IMG.de(id)         -> { src, credito, fonte, licenca, de? } | null   (de: parente que emprestou a imagem)\n'
+           '     ITENS_IMG.de(id)         -> { src, credito, fonte, licenca, de?, enviada? } | null   (de: parente que emprestou a imagem)\n'
            '     ITENS_IMG.html(id, tam)  -> \'<img class="item-img item-img-<tam>" ...>\' | \'\'   (tam: \'p\' 44 px, \'m\' 120 px, \'g\' ficha)\n'
-           '   Item novo do conteúdo, sem imagem própria, herda em tempo de execução a de um parente (a base, a mesma família\n'
-           '   de nome, o mesmo tipo) até ganhar uma escolha em tools/itens/escolhas.py. */\n'
+           '     ITENS_IMG.registrar(id, { src, credito, fonte?, licenca? }) -> true | false   (outro módulo registra em tempo de execução)\n'
+           '   Ordem: SRD.itens[id].img (dataURL enviada pelo jogador para o item que forjou; crédito "imagem enviada por <autor>"),\n'
+           '   a registrada, a do acervo abaixo. Item novo do conteúdo, sem nenhuma delas, herda em tempo de execução a de um\n'
+           '   parente (a base, a mesma família de nome, o mesmo tipo) até ganhar uma escolha em tools/itens/escolhas.py. */\n'
            "'use strict';\n\n"
            'const ACERVO_ITENS = {\n' + linhas + '\n};\n\n' + api)
     with open(JS, 'w', encoding='utf-8', newline='\n') as f:

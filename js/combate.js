@@ -8,6 +8,9 @@ const FISICO = ['cort', 'perf', 'cont'];
 
 const CB = {
   st: null, // estado do combate (também em G.combate)
+  /* ganchos que os módulos envolvem (cada um chama a versão anterior) */
+  esperaComando: () => false,
+  vantSv: () => false,
 
   /* ---------- Entidades ---------- */
   eHeroi: e => !!(e && e.classe),
@@ -175,6 +178,8 @@ const CB = {
       return CB.proximo();
     }
     if (CB.tem(e, 'caido')) { CB.tira(e, 'caido'); CB.log(`${CB.nome(e)} se levanta.`); }
+    /* gancho: um aliado comandado pelo jogador (a sombra da necromante, js/necromante.js) espera a interface */
+    if (!CB.eHeroi(e) && CB.esperaComando(e)) return;
     if (!CB.eHeroi(e)) {
       CB.turnoIA(e);
       if (CB.st.fim) return;
@@ -427,6 +432,8 @@ const CB = {
       if (CB.tem(e, 'furia') && atr === 'for') vant = true;
       if (['for', 'des'].includes(atr) && CB.conds(e).some(c => ['paralisado', 'atordoado'].includes(c.id))) { if (!op.quieto) CB.log(`${e.nome} falha automaticamente (${atr.toUpperCase()}).`, 'mau'); return { ok: false, total: 0 }; }
       if (CB.tem(e, 'envelhecido')) bonus -= 2;
+      /* gancho: vantagem vinda de módulos (Contraencanto do bardo, js/aprimoramentos.js) */
+      if (CB.vantSv(e, atr, op)) vant = true;
     } else {
       bonus = e.m[SRD.ATR.indexOf(atr)] + (e.svB || 0) + (e.chefe ? 2 + Math.floor((U.ndNum(e.nd) - 1) / 4) : 0);
       if (['for', 'des'].includes(atr) && CB.conds(e).some(c => ['paralisado', 'atordoado'].includes(c.id))) return { ok: false, total: 0 };
@@ -1168,6 +1175,8 @@ const CB = {
       st.ouro = ouro;
       darXP(st.xp, herois);
       G.estat.vitorias++;
+      /* o Bestiário (js/biblioteca_2.js) anota cada inimigo que caiu nesta luta vencida */
+      if (typeof BESTIARIO !== 'undefined') { try { BESTIARIO.registrar(st); } catch (e) { console.error(e); } }
       /* o saque fica nos corpos até o grupo decidir (dividir, um revista, queimar ou deixar) */
       const nds = st.inim.filter(m => !m.invocado).map(m => U.ndNum(m.nd));
       const tier = Math.max(...nds, 0) < 2 ? 1 : Math.max(...nds) < 5 ? 2 : Math.max(...nds) < 11 ? 3 : 4;

@@ -37,6 +37,8 @@ const ERMOS = (() => {
 
   /* ---------- Texto ---------- */
   const limpa = s => String(s == null ? '' : s).replace(/[{}]/g, '').trim();
+  /* nome com palavra repetida ("Moinho de Moinho da Placa", "Nicho de Vala da Vala"): sem acento, palavras de 4+ letras */
+  const repete = n => { const w = String(n).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().split(/[\s-]+/).filter(x => x.length > 3); return new Set(w).size < w.length; };
   const cap = s => (s ? s[0].toUpperCase() + s.slice(1) : s);
   const frase = s => { s = cap(limpa(s)); return s && !/[.!?…"”]$/.test(s) ? s + '.' : s; };
   const nomeDe = x => (typeof x === 'string' ? x : x && typeof x === 'object' ? (x.n || x.nome || x.t || '') : '');
@@ -327,7 +329,10 @@ const ERMOS = (() => {
     const bases = (BASE_REG[reg] && BASE_REG[reg][tipo]) || BASE[tipo] || ['Lugar'];
     for (let i = 0; i < 40; i++) {
       const q = extra && ch(0.6) ? pk(extra) : ch(0.18) ? `de ${pk(L.a)}` : pk(L.q);
-      const n = `${pk(bases)} ${q}`;
+      let b = pk(bases);
+      /* palavra repetida: a base seguinte da lista, sem sortear de novo (o save regera tudo pela semente) */
+      if (repete(`${b} ${q}`)) { const j = bases.indexOf(b); for (let d = 1; d < bases.length; d++) { const c = bases[(j + d) % bases.length]; if (!repete(`${c} ${q}`)) { b = c; break; } } }
+      const n = `${b} ${q}`;
       if (!usados.has(n)) { usados.add(n); return n; }
     }
     for (let i = 0; i < 40; i++) { const n = `${pk(bases)} ${pk(L.q)} ${pk(['de Cima', 'de Baixo', 'do Meio', 'de Dentro', 'de Fora', 'Velho', 'Novo', 'do Norte', 'do Sul'])}`; if (!usados.has(n)) { usados.add(n); return n; } }
@@ -588,10 +593,19 @@ const ERMOS = (() => {
     if (!t) return null;
     const nomes = (Array.isArray(t.nomes) ? t.nomes : []).map(x => limpa(nomeDe(x))).filter(x => x && !usados.has(x));
     if (nomes.length && ch(0.7)) return pk(nomes);
-    const pre = (Array.isArray(t.prefixos) ? t.prefixos : []).map(limpa).filter(Boolean), suf = (Array.isArray(t.sufixos) ? t.sufixos : []).map(limpa).filter(Boolean);
+    /* o sufixo guarda a forma crua: " da Várzea" (com espaço na frente) é palavra separada; "mira" cola no prefixo.
+       O espaço era limpo antes da conferência e saía "Véuda várzea". */
+    const pre = (Array.isArray(t.prefixos) ? t.prefixos : []).map(x => String(x == null ? '' : x).replace(/[{}]/g, '')).filter(x => x.trim());
+    const suf = (Array.isArray(t.sufixos) ? t.sufixos : []).map(x => String(x == null ? '' : x).replace(/[{}]/g, '')).filter(x => x.trim());
+    const junta = (a, b) => {
+      const solto = /[- ]$/.test(a) || /^[- ]/.test(b) || / /.test(b.trim());
+      return solto ? (/[- ]$/.test(a) || /^[- ]/.test(b) ? a + b : a + ' ' + b).replace(/\s+/g, ' ').trim() : limpa(a) + limpa(b).toLowerCase();
+    };
     for (let i = 0; pre.length && suf.length && i < 12; i++) {
-      const a = pk(pre), b = pk(suf);
-      const n = /[- ]$/.test(a) || /^[- ]/.test(b) ? (a + b).replace(/\s+/g, ' ') : a + b.toLowerCase();
+      const a = pk(pre); let b = pk(suf);
+      /* "Vala da Vala": troca pelo sufixo seguinte da lista, sem sortear de novo (o save regera tudo pela semente) */
+      if (repete(junta(a, b))) { const j = suf.indexOf(b); for (let d = 1; d < suf.length; d++) { const c = suf[(j + d) % suf.length]; if (!repete(junta(a, c))) { b = c; break; } } }
+      const n = junta(a, b);
       if (!usados.has(n)) return n;
     }
     return nomes.length ? pk(nomes) : null;
@@ -629,7 +643,13 @@ const ERMOS = (() => {
       def.mod = pk(modelosDe(tipo, reg));
       const extra = tipo === 'campo_batalha' ? Q_CAMPO : tipo === 'acampamento' ? Q_ACAMP[def.mod] : null;
       const topo = ch(0.35) ? topoComarca(cu, new Set()) : null;
-      let n = topo ? `${pk((BASE_REG[reg] && BASE_REG[reg][tipo]) || BASE[tipo])} de ${topo}` : nomeLugar(tipo, reg, usados, extra);
+      let n;
+      if (topo) {
+        /* "Ponte de Ponte dos Casados": a base seguinte da lista, sem sortear de novo (o save regera tudo pela semente) */
+        const bs = (BASE_REG[reg] && BASE_REG[reg][tipo]) || BASE[tipo]; let b = pk(bs);
+        if (repete(`${b} de ${topo}`)) { const j = bs.indexOf(b); for (let d = 1; d < bs.length; d++) { const c = bs[(j + d) % bs.length]; if (!repete(`${c} de ${topo}`)) { b = c; break; } } }
+        n = `${b} de ${topo}`;
+      } else n = nomeLugar(tipo, reg, usados, extra);
       if (usados.has(n)) n = nomeLugar(tipo, reg, usados, extra); else usados.add(n);
       def.n = n;
       const partes = [(MODELOS[tipo] && MODELOS[tipo][def.mod]) || ''];

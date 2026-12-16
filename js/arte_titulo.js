@@ -128,7 +128,7 @@ const ARTE = {
     const cx = W * 0.84, cy = colinaY(cx) - Hh * 0.03;
     c.fillRect(cx - 46, cy - 56, 92, 60); ponta(cx, cy - 56, 92, 30);
     c.fillRect(cx + 30, cy - 120, 22, 120); ponta(cx + 41, cy - 120, 22, 92);
-    c.fillRect(cx + 40.3, cy - 232, 1.4, 22); c.fillRect(cx + 36, cy - 226, 10, 1.4);
+    c.fillRect(cx + 40.3, cy - 232, 1.4, 22);
     P.vitrais = [];
     for (let k = -36; k <= 20; k += 14) P.vitrais.push({ x: cx + k, y: cy, f: rnd() * 10 });
     /* campanário: a arcada mostra o céu; o sino é desenhado à parte, porque balança */
@@ -170,7 +170,8 @@ const ARTE = {
     for (let i = 0; i < 11; i++) {
       const x = W * (0.03 + rnd() * 0.3), y = chaoY(x) + 2 + rnd() * 6, s = 0.6 + rnd() * 0.6, ang = (rnd() - 0.5) * 0.5;
       f.save(); f.translate(x, y); f.rotate(ang);
-      if (rnd() < 0.6) { f.fillRect(-2 * s, -30 * s, 4 * s, 30 * s); f.fillRect(-9 * s, -24 * s, 18 * s, 4 * s); }
+      /* estaca de cova com ponta e um prego torto (nada de cruz: símbolo cristão só no epílogo) */
+      if (rnd() < 0.6) { f.fillRect(-2 * s, -27 * s, 4 * s, 27 * s); f.beginPath(); f.moveTo(-2 * s, -27 * s); f.lineTo(0, -32 * s); f.lineTo(2 * s, -27 * s); f.closePath(); f.fill(); f.fillRect(1 * s, -19 * s, 4 * s, 1.4 * s); }
       else { f.beginPath(); f.moveTo(-7 * s, 0); f.lineTo(-7 * s, -14 * s); f.quadraticCurveTo(0, -24 * s, 7 * s, -14 * s); f.lineTo(7 * s, 0); f.closePath(); f.fill(); }
       f.restore();
     }

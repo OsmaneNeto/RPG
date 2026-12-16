@@ -94,7 +94,8 @@ const AMB_ADAPT = (() => {
     /* alguém do grupo enxerga no escuro, ou conhece um truque de luz */
     temLuz() {
       const g = H.grupo();
-      return g.some(h => (SRD.racas[h.raca] && SRD.racas[h.raca].visao) || (() => { try { return H.magiasDisponiveis(h).includes('luz'); } catch (e) { return false; } })() || temItem('lanterna_almas', h));
+      return g.some(h => (SRD.racas[h.raca] && SRD.racas[h.raca].visao) || (() => { try { return H.magiasDisponiveis(h).includes('luz'); } catch (e) { return false; } })() || temItem('lanterna_almas', h)
+        || Object.keys(h.mochila || {}).concat(equipados(h)).some(id => SRD.itens[id] && SRD.itens[id].luz));  /* item que ilumina (luz: 1: a lanterna, o que se forja com vidro morno) */
     },
     /* move de vez (sem conferir nada) e sorteia o encontro do perigo */
     entrarJa(id, opc = {}) {

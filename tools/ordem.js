@@ -23,8 +23,18 @@ const DADOS = ['srd', 'bestiario', 'mundo', 'culturas', 'comarcas', 'conteudo'];
 const MOTOR = ['motor', 'combate', 'gerador', 'criacao', 'ui', 'ui2'];
 /* módulos de interface e sistemas, depois do motor */
 /* acervo_itens (js/acervo_itens.js, gerado por tools/itens/montar.py): as imagens dos itens e ITENS_IMG, logo depois do
-   acervo; biblioteca (js/biblioteca.js): a Biblioteca de itens, depois do bolso (embrulha LOJA.abrir) */
-const MODULOS = ['acervo', 'acervo_itens', 'mapa','dados3d', 'fundos', 'paisagens', 'ambiente', 'gravura', 'retratos', 'ermos', 'dialogo', 'mesa', 'bolso', 'biblioteca', 'prologo','dados_jogo', 'arte_titulo', 'missoes_ui', 'improviso', 'necromante', 'imagens', 'palco', 'musica_acervo', 'trilha', 'menestrel','guia', 'serafim', 'juizo', 'mascate'];
+   acervo; mestre (js/mestre.js): o Modo do mestre, que a Biblioteca consulta; biblioteca (js/biblioteca.js, os itens, e
+   js/biblioteca_2.js, o Bestiário): depois do bolso (embrulha LOJA.abrir e darItem) */
+const MODULOS = ['acervo', 'acervo_itens', 'mapa','dados3d', 'fundos', 'paisagens', 'ambiente', 'gravura', 'retratos', 'ermos', 'dialogo', 'mesa', 'bolso', 'mestre', 'biblioteca', 'prologo','dados_jogo', 'arte_titulo', 'missoes_ui', 'improviso', 'necromante', 'aprimoramentos', 'imagens', 'recorte', 'palco', 'musica_acervo', 'trilha', 'menestrel', 'arrastar', 'guia', 'serafim', 'juizo', 'mascate', 'materiais', 'acervo_materiais', 'forja', 'guarda', 'desfazer', 'rede', 'rede_mesa'];
+/* materiais, acervo_materiais e forja (js/materiais.js, js/acervo_materiais.js, js/forja.js e js/forja_2.js): os
+   materiais de forja, as imagens deles e a Forja; depois do mascate (embrulham SAQUE, MASCATE.gerarEstoque, a
+   Biblioteca, UI.htmlLocal, Salvar.abrir e o combate) e antes da guarda. */
+/* aprimoramentos (js/aprimoramentos.js): o que faltava do SRD até o 10º nível e os aprimoramentos dos níveis 3, 6 e 9;
+   logo depois da necromante (lê NEC) e antes da guarda (que embrulha a subida de nível). */
+/* guarda (js/guarda.js): os saves no IndexedDB, os pontos de restauração e o save automático; embrulha o fim da
+   luta, da cena, da viagem, o nível, o descanso e a compra, então vem depois deles (o mascate embrulha VIAGEM.chegar
+   antes). desfazer (js/desfazer.js): o "↶ desfazer" do clique sem querer. rede e rede_mesa (js/rede*.js e
+   js/rede_mesa*.js): a mesa online; os embrulhos dela só entram quando a mesa abre. */
 /* módulos que também registram cenas (C.cena): carregam com os módulos, depois do motor, da Guia, dos Mártires e do
    Seraphim, mas o validador os lê como conteúdo. juizo (js/juizo*.js): o fim pelo caminho do Seraphim.
    mascate (js/mascate*.js): Fardel, o mascate da estrada; fica por último porque embrulha VIAGEM.parada,

@@ -20,7 +20,7 @@ Todas as imagens de `assets/acervo/` são obras em domínio público ou marcadas
 | `obras/titulo.jpg` | [O Triunfo do Cristianismo sobre o Paganismo (detalhe: a queda dos deuses antigos)](https://commons.wikimedia.org/wiki/File:The_Triumph_Of_Christianity_Over_Paganism.Gustave_Dor%C3%A9.jpg) | Gustave Doré | 1868 | Wikimedia Commons | Domínio público |
 | `obras/triunfo.jpg` | [O Triunfo do Cristianismo sobre o Paganismo](https://commons.wikimedia.org/wiki/File:The_Triumph_Of_Christianity_Over_Paganism.Gustave_Dor%C3%A9.jpg) | Gustave Doré | 1868 | Wikimedia Commons | Domínio público |
 
-## Retratos (565)
+## Retratos (572)
 
 | Arquivo | Obra | Autor | Data | Acervo | Licença |
 |---|---|---|---|---|---|
@@ -583,6 +583,13 @@ Todas as imagens de `assets/acervo/` são obras em domínio público ou marcadas
 | `retratos/m_weiditz_espadachim.jpg` | [Weiditz Trachtenbuch 051-052](https://commons.wikimedia.org/wiki/File:Weiditz_Trachtenbuch_051-052.jpg) | Christoph Weiditz the Elder | 1530s | Wikimedia Commons | Domínio público |
 | `retratos/p_aurelian.jpg` | [Marble portrait of the emperor Caracalla](https://www.metmuseum.org/art/collection/search/253592) | Roman | 212–217 CE | The Metropolitan Museum of Art (Open Access) | CC0 (Met Open Access) |
 | `retratos/p_corvin.jpg` | [Portrait of a Man](https://www.metmuseum.org/art/collection/search/436490) | Domenico Ghirlandaio (Domenico Bigordi) |  | The Metropolitan Museum of Art (Open Access) | CC0 (Met Open Access) |
+| `retratos/p_fardel.jpg` | [O Andarilho (detalhe)](https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_-_The_Pedlar_-_Google_Art_Project.jpg) | Hieronymus Bosch | 1500 | Wikimedia Commons | Domínio público |
+| `retratos/p_fj_aulo.jpg` | [Velho à maneira de Rembrandt](https://www.metmuseum.org/art/collection/search/460302) | Waltner | 20th century | The Metropolitan Museum of Art (Open Access) | CC0 (Met Open Access) |
+| `retratos/p_fj_bertolda.jpg` | [Retrato de uma viúva](https://www.metmuseum.org/art/collection/search/435960) | Corneille de Lyon |  | The Metropolitan Museum of Art (Open Access) | CC0 (Met Open Access) |
+| `retratos/p_fj_ilvara.jpg` | [Retrato de uma jovem](https://www.metmuseum.org/art/collection/search/436153) | Edgar Degas | ca. 1885 | The Metropolitan Museum of Art (Open Access) | CC0 (Met Open Access) |
+| `retratos/p_fj_orlo.jpg` | [Um ferreiro (detalhe)](https://www.metmuseum.org/art/collection/search/364567) | Thomas Rowlandson | 18th–19th century | The Metropolitan Museum of Art (Open Access) | CC0 (Met Open Access) |
+| `retratos/p_fj_sefet.jpg` | [Cabeça de uma velha](https://www.metmuseum.org/art/collection/search/341263) | Sebastiano del Piombo (Sebastiano Luciani) | 1485–1547 | The Metropolitan Museum of Art (Open Access) | CC0 (Met Open Access) |
+| `retratos/p_fj_tamis.jpg` | [O trapeiro exausto (detalhe)](https://www.metmuseum.org/art/collection/search/942144) | Jean-François Raffaëlli | 1880 | The Metropolitan Museum of Art (Open Access) | CC0 (Met Open Access) |
 | `retratos/p_ilvane.jpg` | [Portrait of a Woman](https://www.metmuseum.org/art/collection/search/436986) | Quinten Massys | ca. 1520 | The Metropolitan Museum of Art (Open Access) | CC0 (Met Open Access) |
 | `retratos/p_mara.jpg` | [Portrait of a young woman in red](https://www.metmuseum.org/art/collection/search/547860) | Autor desconhecido | 90–120 CE | The Metropolitan Museum of Art (Open Access) | CC0 (Met Open Access) |
 | `retratos/p_morwenna.jpg` | [Ofélia (detalhe)](https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg) | John Everett Millais | circa 1851 | Wikimedia Commons | Domínio público |

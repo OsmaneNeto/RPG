@@ -16,7 +16,7 @@ function carregarJogo(opc = {}) {
   const sandbox = {
     console, setTimeout: (f) => { f(); return 0; }, clearTimeout: noop, setInterval: () => 0, clearInterval: noop, requestAnimationFrame: () => 0, cancelAnimationFrame: noop,
     Math, JSON, Date, Promise,
-    document: { getElementById: () => elemento(), querySelector: () => null, querySelectorAll: () => [], addEventListener: noop, removeEventListener: noop, createElement: elemento, body: elemento(), documentElement: elemento(), readyState: 'complete', hidden: false },
+    document: { getElementById: () => elemento(), querySelector: () => null, querySelectorAll: () => [], addEventListener: noop, removeEventListener: noop, createElement: elemento, body: elemento(), head: elemento(), documentElement: elemento(), readyState: 'complete', hidden: false },
     window: { addEventListener: noop, removeEventListener: noop, scrollTo: noop, matchMedia: () => ({ matches: false, addEventListener: noop }) },
     localStorage: { get length() { return armazenamento.size; }, key: i => [...armazenamento.keys()][i], getItem: k => armazenamento.get(k) || null, setItem: (k, v) => armazenamento.set(k, String(v)), removeItem: k => armazenamento.delete(k) },
     navigator: { clipboard: { writeText: () => Promise.resolve() } },
@@ -24,6 +24,8 @@ function carregarJogo(opc = {}) {
     Blob: function () {}, URL: { createObjectURL: () => '' }, FileReader: function () {}, Image: function () {}
   };
   sandbox.window.document = sandbox.document;
+  /* opc.extra: globais a mais (os testes da mesa online passam crypto, TextEncoder, CompressionStream e relógio de verdade) */
+  if (opc.extra) Object.assign(sandbox, opc.extra);
   const ctx = vm.createContext(sandbox);
   const ORDEM = require('./ordem');
   const avisos = [];

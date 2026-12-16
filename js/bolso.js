@@ -604,7 +604,8 @@ const SAQUE = {
     const st = G.combate; const h = H.porId(id);
     if (!st || !h || !st.saque) return;
     SAQUE._quem = id;
-    UI.modal({ t: `Só quem joga com ${h.nome} olha`, travado: 1, html: () => `<p>${U.esc(h.nome)} revista os corpos e acha <b>${U.esc(BOLSO.moedasTexto(st.saque.m))}</b>${st.saque.pocao ? ' e uma poção de cura' : ''}.</p><p class="mini">O que vai dizer aos outros?</p>
+    /* so: na mesa online, só o jogador deste herói vê o conteúdo (js/rede_mesa.js) */
+    UI.modal({ t: `Só quem joga com ${h.nome} olha`, travado: 1, so: h.id, html: () => `<p>${U.esc(h.nome)} revista os corpos e acha <b>${U.esc(BOLSO.moedasTexto(st.saque.m))}</b>${st.saque.pocao ? ' e uma poção de cura' : ''}.</p><p class="mini">O que vai dizer aos outros?</p>
       <div class="escolha-heroi">
         <button class="op" data-a="bol_saque_decl" data-v="tudo"><b>Mostrar tudo e dividir</b><span>como combinado</span></button>
         <button class="op trevas" data-a="bol_saque_decl" data-v="metade"><b>Embolsar metade das moedas</b><span>e dividir o resto como se fosse tudo</span></button>
@@ -646,7 +647,7 @@ const FURTO = {
     if (G.combate) { UI.toast('Não no meio da luta.', 'mau'); return; }
     if ((G.usados || {})[`furto:${hid}:${Math.floor(G.dia)}`]) { UI.toast(`${h.nome} já tentou hoje. Mais uma e seria burrice.`, 'mau'); return; }
     UI.furtoSel = { hid, vit: null };
-    UI.modal({ t: `Só quem joga com ${h.nome} olha`, travado: 1, html: () => FURTO.htmlEscolha() });
+    UI.modal({ t: `Só quem joga com ${h.nome} olha`, travado: 1, so: h.id, html: () => FURTO.htmlEscolha() });
   },
   htmlEscolha() {
     const f = UI.furtoSel; const h = H.porId(f.hid);

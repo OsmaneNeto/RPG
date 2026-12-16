@@ -18,7 +18,7 @@
 
 /* ---------- ND 1/8 a 1/2 ---------- */
 Object.assign(BEST, {
-  srd_guarda: { n: 'Guarda', tipo: 'humanoide', nd: '1/8', ca: 16, pv: 11, m: [1, 1, 1, 0, 0, 0],
+  srd_guarda: { n: 'Guarda de Portão', tipo: 'humanoide', nd: '1/8', ca: 16, pv: 11, m: [1, 1, 1, 0, 0, 0],
     ac: [{ n: 'Lança', a: 3, d: '1d6+1', t: 'perf' }], ouro: '1d10',
     desc: 'Paga-se pouco para ficar de pé num portão. O resto ele cobra de quem passa.' },
   srd_nobre: { n: 'Nobre', tipo: 'humanoide', nd: '1/8', ca: 15, pv: 9, m: [0, 1, 0, 1, 2, 3],
@@ -406,9 +406,9 @@ Object.assign(BEST, {
    O Vampiro (ND 13) e o Senhor das Múmias (ND 15) ficam fora das tabelas, para cenas escritas: o Senhor das Múmias passa
    do orçamento de qualquer grupo até o nível 10, e o Vampiro, mesmo cabendo no "mortal" de 4 heróis de nível 10,
    derruba o grupo em quase metade dos combates de teste, o que é demais para um encontro de estrada.
-   O jogo carrega este arquivo logo depois de js/bestiario.js (tools/ordem.js), antes de js/mundo.js criar REGIOES.
-   Por isso aplicarEncSRD() acrescenta as entradas ao fim de cada tabela na hora, se REGIOES já existir, ou, no
-   navegador, no DOMContentLoaded, quando todos os scripts já rodaram e antes de qualquer encontro. Só acrescenta,
+   Hoje o jogo carrega este arquivo logo depois de js/mundo.js e das partes dele (tools/ordem.js), com REGIOES pronto.
+   Por isso aplicarEncSRD() acrescenta as entradas ao fim de cada tabela na hora; se um dia a ordem mudar e REGIOES
+   ainda não existir, no navegador ela espera o DOMContentLoaded, quando todos os scripts já rodaram e antes de qualquer encontro. Só acrescenta,
    nunca apaga nem reordena, e não duplica se for chamada de novo. */
 const ENC_SRD = {
   brumafunda: [

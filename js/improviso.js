@@ -565,12 +565,12 @@ const IMPROVISO = {
     cls._obj = ob;
     return o.q;
   },
-  SECO: ['É %obj.', 'Continua sendo %obj.', 'Depois de muito exame, a conclusão do grupo é unânime e científica: é %obj.', '%Obj não tem segredo nenhum. %Obj sabe que vocês estão olhando.', 'É %obj. Sempre foi %obj. Vai morrer %obj.', '%Obj permanece, firme e honesto, exatamente o que parece.'],
+  SECO: ['É %obj.', 'Continua sendo %obj.', 'Depois de muito exame, a conclusão do grupo é unânime e científica: é %obj.', '%Obj não tem segredo nenhum. %Obj sabe que vocês estão olhando.', 'É %obj. Sempre foi %obj. Vai morrer %obj.', '%Obj permanece, firme e %honesto, exatamente o que parece.'],
   seco(h, cls, q, out) {
     const ob = cls._obj || { t: 'isso', n: 'isso' };
     const um = /a$|as$/.test(ob.n) ? 'uma' : 'um';
     const art = `${um} ${ob.t}`;
-    const T = IMPROVISO.um(IMPROVISO.SECO).replace(/%Obj/g, IMPROVISO.cap(/a$|as$/.test(ob.n) ? 'a ' + ob.t : 'o ' + ob.t)).replace(/%obj/g, art);
+    const T = IMPROVISO.um(IMPROVISO.SECO).replace(/%Obj/g, IMPROVISO.cap(/a$|as$/.test(ob.n) ? 'a ' + ob.t : 'o ' + ob.t)).replace(/%obj/g, art).replace(/%honesto/g, /a$|as$/.test(ob.n) ? 'honesta' : 'honesto');
     out.push({ k: 'livre', t: `${h.nome} examina ${/a$|as$/.test(ob.n) ? 'a' : 'o'} ${ob.t} mais uma vez. ${T}` });
     const s = IMPROVISO.st();
     const c = s.conta[h.id] = s.conta[h.id] || {};

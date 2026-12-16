@@ -700,7 +700,7 @@
 #trilha_flut button { min-height: 0; padding: 2px 8px; font-size: 14px; }
 #trilha_flut button.mudo { opacity: 0.5; text-decoration: line-through; }
 #trilha_flut input[type=range] { width: 92px; accent-color: var(--latao, #c9a25f); }
-#trilha_cred { position: fixed; left: 12px; bottom: 10px; z-index: 40; font-size: 11px; color: var(--osso2, #b5a892); background: rgba(18,16,16,0.7); padding: 3px 9px; border-radius: 4px; opacity: 0; transition: opacity 0.9s; pointer-events: none; max-width: 62vw; }
+#trilha_cred { position: fixed; left: 12px; bottom: 62px; z-index: 40; font-size: 11px; color: var(--osso2, #b5a892); background: rgba(18,16,16,0.7); padding: 3px 9px; border-radius: 4px; opacity: 0; transition: opacity 0.9s; pointer-events: none; max-width: 62vw; }
 #trilha_cred.on { opacity: 0.92; }
 .trilha-menu { display: grid; gap: 0.35em; padding: 0.55em 0.7em; border: 1px solid var(--linha, #3b322b); border-radius: 6px; background: rgba(255,255,255,0.02); }
 .trilha-menu .linha { display: flex; align-items: center; gap: 0.7em; }

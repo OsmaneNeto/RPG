@@ -52,9 +52,10 @@ const UI = {
         <div class="botoes">
           <button data-a="nova" data-foco>Nova crônica</button>
           <button class="sec" data-a="importar">Importar save</button>
+          ${typeof REDE_MESA_UI !== 'undefined' ? '<button class="sec" data-a="rede_painel">Mesa online</button>' : ''}
           <button class="sec" data-a="ajuda">Como jogar</button>
         </div>
-        ${saves.length ? `<h3>Continuar</h3><ul class="saves">${saves.map(s => `<li><button class="save" data-a="carregar" data-v="${U.esc(s.chave)}"><b>${U.esc(s.nome)}</b><span>Dia ${s.dia} · ${U.esc(s.herois.join(', '))}${s.final ? ' · encerrada' : ''}</span><small>${new Date(s.quando).toLocaleString('pt-BR')}</small></button><button class="icone" data-a="apagar_save" data-v="${U.esc(s.chave)}" aria-label="Apagar ${U.esc(s.nome)}">×</button></li>`).join('')}</ul>` : ''}
+        ${saves.length ? `<h3>Continuar</h3><ul class="saves">${saves.map(s => `<li><button class="save" data-a="carregar" data-v="${U.esc(s.chave)}"><b>${U.esc(s.nome)}</b><span>Dia ${s.dia} · ${U.esc(s.herois.join(', '))}${s.final ? ' · encerrada' : ''}</span><small>${new Date(s.quando).toLocaleString('pt-BR')}</small></button>${typeof GUARDA_UI !== 'undefined' ? `<button class="icone" data-a="sv_pontos" data-v="${U.esc(s.gid || String(s.chave).slice(SAVE_PREFIXO.length))}" aria-label="Pontos de restauração de ${U.esc(s.nome)}" title="Pontos de restauração">⟲</button>` : ''}<button class="icone" data-a="apagar_save" data-v="${U.esc(s.chave)}" aria-label="Apagar ${U.esc(s.nome)}">×</button></li>`).join('')}</ul>` : ''}
         <p class="creditos">Regras baseadas no System Reference Document 5.1 da Wizards of the Coast, sob licença CC BY 4.0. O mundo de Vaelmor, sua história e personagens são originais.</p>
       </div>
     </main>`;
@@ -571,12 +572,14 @@ const UI = {
     UI.modal({ t: 'Menu', html: `<div class="menu-lista">
       <button data-a="salvar">Salvar agora</button>
       <button data-a="exportar">Exportar save</button>
+      ${typeof REDE_MESA_UI !== 'undefined' ? '<button data-a="rede_painel">Mesa online</button>' : ''}
+      ${typeof GUARDA_UI !== 'undefined' ? '<button class="sec" data-a="sv_pontos">Pontos de restauração</button>' : ''}
       <button data-a="ajuda">Como jogar</button>
       <button data-a="mundo_vaelmor">O mundo de Vaelmor</button>
       ${typeof DADOS3D !== 'undefined' ? `<button class="sec" data-a="dados_modo">Dados na tela: ${{ completo: 'todas as rolagens', herois: 'só as dos heróis', desligado: 'desligados' }[DADOS3D.modo] || DADOS3D.modo}</button>` : ''}
       <button data-a="novo_heroi_jogo">Adicionar herói ao grupo</button>
       <button class="sec" data-a="sair_titulo">Voltar ao título</button></div>
-      <p class="mini">O jogo salva sozinho depois de cada cena e viagem, neste navegador. Exporte o save para guardar uma cópia ou levar para outro aparelho.</p>` });
+      <p class="mini">O jogo salva sozinho a cada 2 minutos e nos marcos (fim de luta e de cena, chegada, nível, descanso, compra), neste navegador, e guarda os 8 últimos pontos de restauração. Exporte o save para guardar uma cópia ou levar para outro aparelho.</p>` });
   },
   ajuda() {
     UI.modal({ t: 'Como jogar', k: 'largo', html: `<div class="ajuda">
@@ -1460,7 +1463,8 @@ const ACOES = {
     if (!FLUXO.chegada()) UI.render();
     Salvar.gravar();
   },
-  carregar(v) { if (Salvar.carregar(v)) { UI.tela = G.final ? 'final' : 'jogo'; UI.aba = 'local'; if (G.combate) CB.st = G.combate; UI.render(); } else UI.toast('Não consegui abrir este save.', 'mau'); },
+  /* com o IndexedDB (js/guarda.js), carregar devolve uma Promise */
+  carregar(v) { const vai = ok => { if (ok) { UI.tela = G.final ? 'final' : 'jogo'; UI.aba = 'local'; if (G.combate) CB.st = G.combate; UI.render(); } else UI.toast('Não consegui abrir este save.', 'mau'); }; const r = Salvar.carregar(v); if (r && typeof r.then === 'function') r.then(vai); else vai(r); },
   apagar_save(v) { UI.modal({ t: 'Apagar crônica?', html: `<p>Esta crônica vai sumir deste navegador. Não dá para desfazer.</p><div class="botoes"><button class="perigo" data-a="apagar_ok" data-v="${U.esc(v)}">Apagar</button><button class="sec" data-a="fechar_modal">Cancelar</button></div>` }); },
   apagar_ok(v) { Salvar.apagar(v); UI.modais = []; UI.render(); setTimeout(UI.arteTitulo, 0); },
   importar() { UI.modal({ t: 'Importar save', html: `<p>Cole o código exportado ou escolha um arquivo <code>.vaelmor</code>.</p><textarea id="imp_txt" rows="6" placeholder="VAELMOR1:..."></textarea><p><input type="file" id="imp_arq" accept=".vaelmor,.txt,.json"></p><div class="botoes"><button data-a="importar_ok">Importar</button></div>` }); },
@@ -1586,9 +1590,12 @@ function iniciarInterface() {
     if (!el || el.disabled) return;
     const a = el.dataset.a;
     if (!a) return;
+    /* mesa online (js/rede_mesa.js): decide se a ação roda aqui, vai ao anfitrião ou vira voto */
+    if (typeof REDE_MESA !== 'undefined' && REDE_MESA.interceptar(a, el.dataset.v, el, ev)) return;
     if (a.startsWith('cri_')) return CRI.acao(a, el.dataset.v, el);
     const fn = ACOES[a] || (typeof ACOES2 !== 'undefined' && ACOES2[a]);
-    if (fn) { ev.preventDefault(); fn(el.dataset.v, el, ev); }
+    /* o clique sem querer: foto antes, "↶ desfazer" depois (js/desfazer.js) */
+    if (fn) { ev.preventDefault(); if (typeof DESFAZER !== 'undefined') DESFAZER.rodar(a, () => fn(el.dataset.v, el, ev)); else fn(el.dataset.v, el, ev); }
   });
   document.addEventListener('input', ev => {
     const el = ev.target;
@@ -1604,6 +1611,7 @@ function iniciarInterface() {
   document.addEventListener('change', ev => {
     const el = ev.target;
     if (UI.tela === 'criacao') { const r = CRI.campo(el); if (r === 'render') UI.render(); else if (el.tagName === 'SELECT' && r) UI.render(); return; }
+    if (typeof REDE_MESA !== 'undefined' && REDE_MESA.interceptarTroca(el, ev)) return;
     if (el.dataset.a2 === 'grupo_toggle') GRUPO.toggle(el.dataset.v, el.checked);
     if (el.id === 'imp_arq' && el.files[0]) { const fr = new FileReader(); fr.onload = () => { document.getElementById('imp_txt').value = fr.result; }; fr.readAsText(el.files[0]); }
     if (typeof ACOES2 !== 'undefined' && el.dataset.a2 && ACOES2[el.dataset.a2]) ACOES2[el.dataset.a2](el.dataset.v, el);

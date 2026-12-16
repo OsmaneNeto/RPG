@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--CSP--><meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src https://www.youtube.com https://youtube.com https://www.youtube-nocookie.com https://youtube-nocookie.com; img-src 'self' data: https://i.ytimg.com; connect-src 'self' https://ntfy.sh"><!--/CSP-->
 <title>Crônicas de Vaelmor</title>
 <meta name="claude:search" content="RPG de fantasia sombria jogado no navegador por 1 a 6 pessoas na mesma tela, com regras do SRD 5.1. Os jogadores criam heróis com ficha completa e lore, exploram um mundo aberto num mapa pintado e enfrentam mortos-vivos, tiranos e coisas piores. Combate por turnos, masmorras, contratos e finais diferentes. Parecido com uma campanha de D&D de mesa.">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -550,7 +551,9 @@ label { display: grid; gap: 0.3em; color: var(--osso2); font-size: 0.92rem; }
 <script src="js/dialogo.js"></script>
 <script src="js/mesa.js"></script>
 <script src="js/bolso.js"></script>
+<script src="js/mestre.js"></script>
 <script src="js/biblioteca.js"></script>
+<script src="js/biblioteca_2.js"></script>
 <script src="js/prologo.js"></script>
 <script src="js/dados_jogo.js"></script>
 <script src="js/arte_titulo.js"></script>
@@ -559,7 +562,9 @@ label { display: grid; gap: 0.3em; color: var(--osso2); font-size: 0.92rem; }
 <script src="js/improviso_2.js"></script>
 <script src="js/necromante.js"></script>
 <script src="js/necromante_2.js"></script>
+<script src="js/aprimoramentos.js"></script>
 <script src="js/imagens.js"></script>
+<script src="js/recorte.js"></script>
 <script src="js/palco.js"></script>
 <script src="js/musica_acervo.js"></script>
 <script src="js/trilha.js"></script>
@@ -567,6 +572,7 @@ label { display: grid; gap: 0.3em; color: var(--osso2); font-size: 0.92rem; }
 <script src="js/trilha_3.js"></script>
 <script src="js/trilha_4.js"></script>
 <script src="js/menestrel.js"></script>
+<script src="js/arrastar.js"></script>
 <script src="js/guia.js"></script>
 <script src="js/guia_2.js"></script>
 <script src="js/guia_3.js"></script>
@@ -575,26 +581,19 @@ label { display: grid; gap: 0.3em; color: var(--osso2); font-size: 0.92rem; }
 <script src="js/juizo_2.js"></script>
 <script src="js/mascate.js"></script>
 <script src="js/mascate_2.js"></script>
+<script src="js/materiais.js"></script>
+<script src="js/acervo_materiais.js"></script>
+<script src="js/forja.js"></script>
+<script src="js/forja_2.js"></script>
+<script src="js/guarda.js"></script>
+<script src="js/desfazer.js"></script>
+<script src="js/rede.js"></script>
+<script src="js/rede_mesa.js"></script>
+<script src="js/rede_mesa_2.js"></script>
 <script src="js/mundo_fontes.js"></script>
 <script src="js/mundo_adapt.js"></script>
 <script src="js/mundo_raiz.js"></script>
 <!--/SCRIPTS-->
-<script>
-(function () {
-  function start(data) {
-    if (data && data.G && Salvar.abrir(data.G)) { UI.tela = data.tela || 'jogo'; if (G.combate) CB.st = G.combate; }
-    UI.render();
-    if (UI.tela === 'titulo') UI.arteTitulo();
-  }
-  function boot() {
-    if (typeof C !== 'undefined' && C.erros.length) console.warn('Conteúdo com problemas:', C.erros);
-    iniciarInterface();
-    var hot = window.claude && window.claude.hot;
-    if (hot && hot.snapshot) hot.snapshot(function () { return { G: G, tela: UI.tela }; });
-    if (hot && hot.ready) hot.ready(start); else start(hot && hot.data ? hot.data : {});
-  }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
-})();
-</script>
+<script src="js/inicio.js"></script>
 </body>
 </html>

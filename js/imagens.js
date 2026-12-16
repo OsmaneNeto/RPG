@@ -134,6 +134,8 @@ Object.assign(ACOES2, {
   },
   monstro_ficha(v) {
     const m = BEST[v]; if (!m) return;
+    /* jogador vê o que o Bestiário sabe (js/biblioteca_2.js); a ficha inteira é só do Modo do mestre (js/mestre.js) */
+    if (typeof BESTIARIO !== 'undefined' && BESTIARIO.fichaLuta && !(typeof MESTRE !== 'undefined' && MESTRE.ativo())) return BESTIARIO.fichaLuta(v);
     UI.modal({ t: m.n, k: 'largo', html: () => `<div class="ficha-monstro">${IMAGEM.semDesenho(v) ? IMAGEM.capaVideo('g', 'chefe ficha-capa') : IMAGEM.monstro(v, 'g', m.chefe ? 'chefe' : '')}${IMAGEM.bloco(v)}</div><div class="botoes"><button class="sec" data-a="fechar_modal">Voltar à luta</button></div>` });
   }
 });

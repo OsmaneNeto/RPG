@@ -14,8 +14,8 @@ PREPARA = """() => {
   const hs = [CRI.aleatorio(), CRI.aleatorio(), CRI.aleatorio()];
   hs.forEach((h, i) => { h.nome = ['Brenna Olho-Torto', 'Vasco Corvo-Branco', 'Fiora das Marés'][i]; });
   novoJogo(hs, { nome: 'Prévia da Biblioteca' }); UI.tela = 'jogo'; G.cena = null; UI.modais = []; UI.render();
-  /* o grupo já viu alguns objetos das histórias e dois mágicos */
-  BIBLIOTECA.ver(['badalo', 'perola_lira', 's_seixo_preto', 'n_luneta_vigia', 'machado_degelo', 'placas_afogadas', 'n_passaro_tobias', 'l_mortalhas_copo']);
+  /* o grupo já teve alguns objetos das histórias, mágicos e poções (a visão de jogador só mostra o que o grupo teve) */
+  BIBLIOTECA.obter(['badalo', 'perola_lira', 's_seixo_preto', 'n_luneta_vigia', 'machado_degelo', 'placas_afogadas', 'n_passaro_tobias', 'l_mortalhas_copo', 'espada_juramento', 'lanterna_almas', 'pocao', 'pocao_maior', 'pocao_superior', 'cota_malha', 'escudo']);
   UI.render();
 }"""
 

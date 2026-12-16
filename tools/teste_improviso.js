@@ -80,7 +80,9 @@ function corpo(RODADAS) {
     cenaLivre('_t_imp_cad');
     for (const h of [a, b, c]) LIVRE.resolver(h.id, 'examino a cadeira');
     const ms = (G.cena && G.cena.msgs || []).map(m => m.t).join(' | ');
-    ok(/cadeira/i.test(ms) && /(É uma cadeira|Continua sendo uma cadeira|é uma cadeira|cadeira\.)/.test(ms), 'a terceira olhada é seca: ' + ms.slice(-300));
+    /* a terceira olhada sai por IMPROVISO.seco: "examina a cadeira mais uma vez" e uma das frases de IMPROVISO.SECO, sorteada */
+    ok(/examina a cadeira mais uma vez\./.test(ms), 'a terceira olhada é seca: ' + ms.slice(-300));
+    ok(!/%\w/.test(ms) && !/firme e honesto/.test(ms), 'a olhada seca sem marcador sobrando e com o gênero da cadeira: ' + ms.slice(-200));
     G.cena = null;
   });
 

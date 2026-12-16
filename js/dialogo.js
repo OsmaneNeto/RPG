@@ -2408,9 +2408,9 @@ const LIVRE = {
     UI.modal({ t: 'Fazer outra coisa', k: 'livre', dlg: 1, html: () => {
       const sel = hs.some(h => h.id === LIVRE._heroiSel) ? LIVRE._heroiSel : hs[0].id;
       const quem = hs.length > 1
-        ? `<fieldset class="livre-herois"><legend>Quem tenta</legend>${hs.map(h => `<label><input type="radio" name="livre_heroi" value="${U.esc(h.id)}"${h.id === sel ? ' checked' : ''} onchange="LIVRE._heroiSel=this.value"> ${U.esc(h.nome)} <small>${U.esc(SRD.classes[h.classe].n)} ${h.nivel}</small></label>`).join('')}</fieldset>`
+        ? `<fieldset class="livre-herois"><legend>Quem tenta</legend>${hs.map(h => `<label><input type="radio" name="livre_heroi" value="${U.esc(h.id)}"${h.id === sel ? ' checked' : ''}> ${U.esc(h.nome)} <small>${U.esc(SRD.classes[h.classe].n)} ${h.nivel}</small></label>`).join('')}</fieldset>`
         : `<input type="hidden" name="livre_heroi" value="${U.esc(hs[0].id)}"><p class="mini">Quem tenta: <b>${U.esc(hs[0].nome)}</b>.</p>`;
-      return `${quem}<label>O que você tenta fazer?<textarea id="livre_txt" rows="3" maxlength="240" placeholder="Ex.: subir no telhado e olhar o pátio por cima" oninput="LIVRE._rascunho=this.value" data-foco>${U.esc(LIVRE._rascunho || '')}</textarea></label>
+      return `${quem}<label>O que você tenta fazer?<textarea id="livre_txt" rows="3" maxlength="240" placeholder="Ex.: subir no telhado e olhar o pátio por cima" data-foco>${U.esc(LIVRE._rascunho || '')}</textarea></label>
         <p class="mini">O jogo escolhe a perícia e a dificuldade. Cada herói tenta uma vez em cada momento da cena. Crueldade cobra trevas.</p>
         <div class="botoes"><button data-a="livre_ok">Confirmar</button><button class="sec" data-a="livre_cancelar">Cancelar</button></div>`;
     } });
@@ -3014,6 +3014,12 @@ if (typeof ACOES2 !== 'undefined') Object.assign(ACOES2, {
   livre_local() { LIVRE._pararIA(false); },
   livre_desistir() { LIVRE._pararIA(true); }
 });
+/* o herói escolhido e o rascunho da ação livre (escutados aqui, não por atributo onchange/oninput: a
+   Content-Security-Policy do index.html não deixa rodar script escrito dentro do HTML) */
+if (typeof document !== 'undefined' && typeof document.addEventListener === 'function') {
+  document.addEventListener('change', ev => { const el = ev.target; if (el && el.name === 'livre_heroi' && typeof LIVRE !== 'undefined') LIVRE._heroiSel = el.value; });
+  document.addEventListener('input', ev => { const el = ev.target; if (el && el.id === 'livre_txt' && typeof LIVRE !== 'undefined') LIVRE._rascunho = el.value; });
+}
 
 /* desvantagem social para quem carrega a marca de ladrão, só nos testes que nascem de uma conversa */
 if (typeof testeHeroi === 'function' && !testeHeroi._dlg) {

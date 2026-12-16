@@ -290,8 +290,8 @@ if (!SO_BALANCO) tenta('combate', () => {
   dar(g.nec, 'srd_cavaleiro'); dar(g.nec, 'srd_gladiador');
   R.CB.iniciar({ inim: [['srd_gigante_colina', 2]], titulo: 'ações', semEscala: true });
   let guarda = 0;
-  while (!R.G.combate.fim && R.G.combate.aguardando !== g.nec.id && guarda++ < 50) tenta('turno', autoTurno);
-  if (R.G.combate.aguardando === g.nec.id) {
+  while (!R.G.combate.fim && (R.G.combate.aguardando !== g.nec.id || R.G.combate.sombraVez) && guarda++ < 80) tenta('turno', autoTurno);
+  if (R.G.combate.aguardando === g.nec.id && !R.G.combate.sombraVez) {
     const ids = R.CB.acoes(g.nec).map(a => a.id);
     ok(ids.includes('nec_apontar') && ids.includes('nec_passo') && ids.includes('nec_cortejo'), 'ações da necromante no 10º: ' + ids.filter(i => i.startsWith('nec')).join(', '));
     tenta('painel combate', () => R.CBUI.painel(g.nec));
@@ -305,6 +305,157 @@ if (!SO_BALANCO) tenta('combate', () => {
     ok(g.nec.rec.cortejo === 0, 'Cortejo gasto');
   }
   ev('G.combate = null; CB.st = null;');
+});
+
+/* ---------- 4b. o turno da sombra ---------- */
+secao('Turno da sombra');
+if (!SO_BALANCO) tenta('turno da sombra', () => {
+  /* espião: quantas vezes a IA age por uma sombra */
+  const ia0 = R.CB.turnoIA;
+  let iaSombra = 0;
+  /* conta só o turno da própria sombra (no Cortejo a dona está aguardando: aquilo é a habilidade dela) */
+  let parar = false;
+  R.CB.turnoIA = function (m) {
+    if (parar && m && m.lado === 'inim') return undefined;
+    if (m && m.necSombra && !(R.G.combate && R.G.combate.aguardando)) iaSombra++;
+    return ia0.apply(this, arguments);
+  };
+  const ateSombra = (lim = 120) => {
+    let n = 0;
+    while (!R.G.combate.fim && !R.G.combate.sombraVez && R.G.combate.aguardando && n++ < lim) tenta('turno até a sombra', autoTurno);
+    return R.G.combate.sombraVez ? R.NEC.vezSombra() : null;
+  };
+  const novaLuta = (nv, inim, bases, sozinhas) => {
+    const g = grupo(nv, 3, true);
+    for (const b of bases) dar(g.nec, b);
+    for (const s of sombras(g.nec)) R.NEC.alternarEscolta(g.nec, s.id, true);
+    g.nec.necSozinhas = !!sozinhas;
+    iaSombra = 0;
+    R.CB.iniciar({ inim, titulo: 'turno da sombra', semEscala: true });
+    return g;
+  };
+  try {
+    /* 1. turno próprio, com os comandos dela, e a IA parada */
+    let g = novaLuta(5, [['srd_gigante_colina', 2]], ['srd_cavaleiro', 'lobo']);
+    const st = R.G.combate;
+    const refs = st.ordem.filter(r => r.k === 'm' && st.npc.some(m => m.necSombra && m.uid === r.uid));
+    ok(refs.length >= 1, `a sombra tem lugar próprio na ordem de iniciativa (${refs.length})`);
+    let m = ateSombra();
+    ok(!!m, 'chegou o turno de uma sombra');
+    if (m) {
+      ok(st.turno && st.turno.ref.uid === m.uid, 'o turno é da sombra (st.turno.ref)');
+      ok(st.aguardando === g.nec.id, 'quem aguarda é a dona da sombra');
+      ok(R.NEC.donoDe(m) === g.nec.id, 'NEC.donoDe devolve a dona');
+      ok(iaSombra === 0, 'no modo manual a IA não agiu pela sombra');
+      const ids = R.CB.acoes(g.nec).map(a => a.id);
+      ok(['atacar', 'esquivar', 'som_proteger', 'fim'].every(i => ids.includes(i)), 'comandos da sombra: ' + ids.join(', '));
+      ok(!ids.includes('nec_chamar') && !ids.includes('magia'), 'no turno da sombra não aparecem as ações da necromante');
+      const html = R.CBUI.html();
+      ok(html.includes(`Turno de <b>${m.n}</b> (sombra de ${g.nec.nome})`), 'a tela mostra "Turno de <sombra> (sombra de <necromante>)"');
+      ok((html.match(/data-a="cb_acao"/g) || []).length >= 3 && html.includes('data-a="nec_modo"'), 'a tela tem os botões de comando e a troca para "sozinhas"');
+      /* só a dona comanda */
+      const outro = g.hs.find(h => h.id !== g.nec.id);
+      ok(R.CB.acoes(outro).length === 0, 'outro herói não recebe os comandos da sombra');
+      R.CB.executar(outro, { id: 'atacar', alvo: R.CB.inimAtivos()[0].uid });
+      ok(st.sombraVez === m.uid, 'outro herói não consegue comandar a sombra');
+      /* atacar um alvo escolhido */
+      const alvo = R.CB.inimAtivos()[R.CB.inimAtivos().length - 1];
+      const nLog = st.log.length;
+      R.CB.executar(g.nec, { id: 'atacar', alvo: alvo.uid });
+      const linhas = st.log.slice(nLog).map(l => l.t).filter(t => t.startsWith(m.n) && / (ataca|acerta) /.test(t));
+      /* se o alvo cair no meio da rotina, os golpes que sobram vão em outro: só o primeiro precisa ser nele */
+      ok(linhas.length >= 1 && (alvo.pv <= 0 ? linhas[0].includes(alvo.n) : linhas.every(t => t.includes(alvo.n))), 'a sombra ataca o alvo escolhido: ' + (linhas[0] || '(nada)'));
+      ok(st.sombraVez !== m.uid || st.turno.ref.uid !== m.uid, 'depois do comando o turno passa');
+      ok(iaSombra === 0, 'a IA continua parada para essa sombra');
+    }
+    /* 2. Esquivar e Proteger (os inimigos ficam parados para o teste não depender dos dados deles) */
+    parar = true;
+    m = ateSombra();
+    if (m) {
+      R.CB.executar(g.nec, { id: 'esquivar' });
+      ok(R.CB.tem(m, 'esquivando'), 'Esquivar: a sombra fica esquivando');
+    }
+    m = ateSombra();
+    if (m) {
+      R.CB.executar(g.nec, { id: 'som_proteger' });
+      ok(R.CB.tem(m, 'protegendo'), 'Proteger: a sombra fica protegendo');
+      const pvN = g.nec.pv, pvS = m.pv;
+      g.nec.necMortalha = false;
+      R.CB.dano(g.nec, 1, 'cort', { fonte: R.CB.inimAtivos()[0] });
+      ok(g.nec.pv === pvN && m.pv < pvS && !R.CB.tem(m, 'protegendo'), 'Proteger: o golpe na necromante cai na sombra, uma vez');
+      R.CB.dano(g.nec, 3, 'cort', { fonte: R.CB.inimAtivos()[R.CB.inimAtivos().length - 1] });
+      ok(g.nec.pv < pvN, 'o golpe seguinte (outro inimigo) já chega nela');
+    }
+    parar = false;
+    ev('G.combate = null; CB.st = null;');
+    /* 3. Apontar o Morto continua valendo: o ataque vai no apontado, sem escolher alvo */
+    g = novaLuta(5, [['srd_gigante_colina', 3]], ['srd_cavaleiro']);
+    let n = 0;
+    while (!R.G.combate.fim && (R.G.combate.aguardando !== g.nec.id || R.G.combate.sombraVez) && n++ < 80) tenta('turno', autoTurno);
+    if (R.G.combate.aguardando === g.nec.id && !R.G.combate.sombraVez && R.CB.acoes(g.nec).some(a => a.id === 'nec_apontar')) {
+      const al = R.CB.inimAtivos()[1] || R.CB.inimAtivos()[0];
+      R.CB.executar(g.nec, { id: 'nec_apontar', alvo: al.uid });
+      R.CB.executar(g.nec, { id: 'fim' });
+      m = ateSombra();
+      if (m && al.pv > 0) {
+        const atk = R.CB.acoes(g.nec).find(a => a.id === 'atacar');
+        ok(atk && !atk.alvo && /Apontar o Morto/.test(atk.desc), 'com alvo apontado, "Atacar" vai direto nele');
+        const nLog = R.G.combate.log.length;
+        R.CB.executar(g.nec, { id: 'atacar' });
+        const l = R.G.combate.log.slice(nLog).map(x => x.t).filter(t => t.startsWith(m.n) && / (ataca|acerta) /.test(t));
+        ok(l.length && (al.pv <= 0 ? l[0].includes(al.n) : l.every(t => t.includes(al.n))), `a sombra ataca o apontado (${al.n}): ${l.join(' / ')}`);
+      }
+    }
+    ev('G.combate = null; CB.st = null;');
+    /* 4. modo automático: a IA age, nunca espera */
+    g = novaLuta(5, [['srd_gigante_colina', 2]], ['srd_cavaleiro', 'lobo'], true);
+    let esperou = 0; n = 0;
+    while (!R.G.combate.fim && n++ < 3000) { if (R.G.combate.sombraVez) esperou++; tenta('turno auto', autoTurno); }
+    ok(!esperou && iaSombra > 0, `"Sombras agem sozinhas": a IA age (${iaSombra} turnos) e nada espera`);
+    ev('G.combate = null; CB.st = null;');
+    /* 5. trocar para "sozinhas" no meio do turno: a IA faz aquele turno */
+    g = novaLuta(5, [['srd_gigante_colina', 2]], ['srd_cavaleiro']);
+    m = ateSombra();
+    if (m) {
+      const antes = iaSombra;
+      R.ACOES2.nec_modo(`${g.nec.id}:1`);
+      ok(g.nec.necSozinhas === true && iaSombra === antes + 1 && R.G.combate.sombraVez !== m.uid, 'trocar no meio do turno: a IA age naquele turno');
+      R.ACOES2.nec_modo(`${g.nec.id}:0`);
+      ok(g.nec.necSozinhas === false, 'e volta ao comando manual');
+    }
+    ev('G.combate = null; CB.st = null;');
+    /* 6. a necromante cai: a Procissão se recolhe, também com o turno de uma sombra esperando */
+    g = novaLuta(5, [['srd_gigante_colina', 2]], ['srd_cavaleiro', 'lobo']);
+    g.nec.necMortalha = false;
+    m = ateSombra();
+    if (m) {
+      /* (meio-orc e Teimosia seguram com 1 PV: bate até cair) */
+      for (let i = 0; i < 4 && g.nec.pv > 0; i++) R.CB.dano(g.nec, 9999, 'cort', { fonte: R.CB.inimAtivos()[0] });
+      ok(!R.G.combate.npc.some(x => x.necSombra && x.pv > 0), 'necromante caída: as sombras saem de campo');
+      const ids = R.CB.acoes(g.nec).map(a => a.id);
+      ok(ids.length === 1 && ids[0] === 'fim', 'o turno que esperava vira só "Seguir"');
+      tenta('painel da sombra que saiu', () => R.CBUI.html());
+      R.CB.executar(g.nec, { id: 'fim' });
+      ok(!R.G.combate.sombraVez, 'e o combate segue');
+      n = 0; while (!R.G.combate.fim && n++ < 3000) tenta('turno', autoTurno);
+      ok(R.G.combate.fim, 'a luta termina depois');
+    }
+    ev('G.combate = null; CB.st = null;');
+    /* 7. lutas inteiras no modo manual (o autoplay comanda as sombras): sem exceção e sem luta infinita */
+    let lutas = 0, turnos = 0;
+    for (const [nv, inim, bases] of [[1, [['inquieto', 2]], ['esqueleto']], [5, [['juramentado', 3]], ['srd_cavaleiro', 'lobo_atroz']], [10, [['srd_gigante_fogo', 1], ['srd_cavaleiro', 2]], ['srd_dragao_verde_jovem', 'srd_gladiador', 'lobo']]]) {
+      for (let r = 0; r < 3; r++) {
+        novaLuta(nv, inim, bases);
+        n = 0;
+        while (!R.G.combate.fim && n++ < 4000) { if (R.G.combate.sombraVez) turnos++; tenta('turno manual', autoTurno); if (n % 9 === 0) tenta('html', () => R.CBUI.html()); }
+        ok(R.G.combate.fim, 'luta manual termina');
+        lutas++;
+        ev('G.combate = null; CB.st = null;');
+      }
+    }
+    console.log(`  ${lutas} lutas no modo manual, ${turnos} turnos de sombra comandados`);
+    ok(turnos > 0 && iaSombra === 0, 'no modo manual a IA nunca agiu pelas sombras');
+  } finally { R.CB.turnoIA = ia0; }
 });
 
 /* ---------- 5. destruição e volta ---------- */
@@ -423,7 +574,9 @@ if (!SO_BALANCO) tenta('interface', () => {
 
 /* ---------- 7. mini-balanço ---------- */
 secao('Mini-balanço');
-tenta('balanço', () => {
+/* o balanço mede a IA das sombras (o modo de antes), para comparar com os números já registrados */
+if (!args.includes('--sem-balanco')) tenta('balanço', () => {
+  R.NEC.MANUAL = false;
   const rep = +(args[args.indexOf('--rep') + 1]) || (args.includes('--balanco') ? 40 : 12);
   /* Procissão típica de cada nível: o que dá para colher pelo caminho, no teto */
   const PROC = { 1: ['esqueleto'], 5: ['srd_cavaleiro', 'lobo_atroz'], 10: ['srd_dragao_verde_jovem', 'srd_gladiador'] };

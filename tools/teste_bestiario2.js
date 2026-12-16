@@ -219,9 +219,17 @@ else {
   const encB = () => B.ev('Object.values(REGIOES).reduce((s, r) => s + r.enc.length, 0)');
   const n0 = encB();
   const doms = B.ouvintes.filter(([ev]) => ev === 'DOMContentLoaded');
-  if (!doms.length) falha('no navegador, bestiario_2.js não se inscreveu no DOMContentLoaded');
-  doms.forEach(([, f]) => tenta('DOMContentLoaded', () => f()));
-  if (encB() - n0 !== Object.values(ENC).flat().length) falha('no navegador, o DOMContentLoaded não acrescentou as entradas novas');
+  const novasB = () => B.ev(`(() => { const s = new Set(Object.values(ENC_SRD).flat()); return Object.values(REGIOES).reduce((n, r) => n + r.enc.filter(e => s.has(e)).length, 0); })()`);
+  if (B.ev('!!aplicarEncSRD.feito')) {
+    /* a ordem atual carrega bestiario_2.js depois do mundo: aplica na hora, uma vez só, sem precisar do evento */
+    if (novasB() !== Object.values(ENC).flat().length) falha('no navegador, as entradas novas não entraram (ou entraram repetidas) na carga');
+    doms.forEach(([, f]) => tenta('DOMContentLoaded', () => f()));
+    if (encB() !== n0) falha('no navegador, o DOMContentLoaded duplicou entradas já aplicadas');
+  } else {
+    if (!doms.length) falha('no navegador, bestiario_2.js não se inscreveu no DOMContentLoaded');
+    doms.forEach(([, f]) => tenta('DOMContentLoaded', () => f()));
+    if (encB() - n0 !== Object.values(ENC).flat().length) falha('no navegador, o DOMContentLoaded não acrescentou as entradas novas');
+  }
   /* caminho do validar.js: contexto só com console */
   const V = ambiente({ soConsole: true, sufixo: '#validar' });
   tenta('carga dos dados no contexto do validar.js', () => { for (const n of ORDEM.base()) V.carregar(n); });

@@ -3,10 +3,12 @@
    Imagens em assets/itens/<id>.jpg (cartão 720×720: o objeto sobre fundo escuro com vinheta, cor real);
    créditos completos em docs/CREDITOS_ITENS.md.
 
-     ITENS_IMG.de(id)         -> { src, credito, fonte, licenca, de? } | null   (de: parente que emprestou a imagem)
+     ITENS_IMG.de(id)         -> { src, credito, fonte, licenca, de?, enviada? } | null   (de: parente que emprestou a imagem)
      ITENS_IMG.html(id, tam)  -> '<img class="item-img item-img-<tam>" ...>' | ''   (tam: 'p' 44 px, 'm' 120 px, 'g' ficha)
-   Item novo do conteúdo, sem imagem própria, herda em tempo de execução a de um parente (a base, a mesma família
-   de nome, o mesmo tipo) até ganhar uma escolha em tools/itens/escolhas.py. */
+     ITENS_IMG.registrar(id, { src, credito, fonte?, licenca? }) -> true | false   (outro módulo registra em tempo de execução)
+   Ordem: SRD.itens[id].img (dataURL enviada pelo jogador para o item que forjou; crédito "imagem enviada por <autor>"),
+   a registrada, a do acervo abaixo. Item novo do conteúdo, sem nenhuma delas, herda em tempo de execução a de um
+   parente (a base, a mesma família de nome, o mesmo tipo) até ganhar uma escolha em tools/itens/escolhas.py. */
 'use strict';
 
 const ACERVO_ITENS = {
@@ -164,6 +166,10 @@ const ACERVO_ITENS = {
 const ITENS_IMG = {
   dados: ACERVO_ITENS,
   _par: {},
+  /* imagens registradas em tempo de execução por outros módulos (a forja, js/acervo_materiais.js...) */
+  _reg: {},
+  /* só caminho de asset do jogo ou imagem embutida (data:image/...;base64); nada de javascript:, http nem svg */
+  SRC_OK: /^(assets\/[A-Za-z0-9_\/.\-]+\.(jpe?g|png|webp|gif)|data:image\/(jpeg|png|webp|gif);base64,[A-Za-z0-9+\/=]+)$/i,
   /* famílias por nome, para um item novo sem imagem própria herdar a de um parente parecido */
   FAMILIAS: [
     ['frasco', /frasco|garrafa|po[cç][aã]o|elixir|ampola|seiva|tributo/i], ['livro', /livro|caderno|di[aá]rio|registro|anota/i],
@@ -174,6 +180,25 @@ const ITENS_IMG = {
   ],
   familia(n) { const f = ITENS_IMG.FAMILIAS.find(([, re]) => re.test(n || '')); return f ? f[0] : null; },
   _h(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; },
+  /* registra (ou troca) a imagem de um item: ITENS_IMG.registrar(id, { src, credito, fonte?, licenca? }) -> true | false */
+  registrar(id, d) {
+    if (!id || !d || typeof d.src !== 'string' || !ITENS_IMG.SRC_OK.test(d.src)) return false;
+    ITENS_IMG._reg[id] = { src: d.src, credito: String(d.credito || ''), fonte: d.fonte || '', licenca: d.licenca || '' };
+    ITENS_IMG._par = {};
+    return true;
+  },
+  /* imagem enviada pelo jogador para o item que ele forjou: SRD.itens[id].img (dataURL, ou { src, autor }) */
+  enviada(id) {
+    const S = (typeof SRD !== 'undefined' && SRD.itens) || {}, it = S[id];
+    if (!it || !it.img) return null;
+    const src = typeof it.img === 'string' ? it.img : it.img.src;
+    if (typeof src !== 'string' || !ITENS_IMG.SRC_OK.test(src)) return null;
+    const autor = (typeof it.img === 'object' && it.img.autor) || it.imgAutor || it.autor || 'um jogador';
+    return { src, credito: 'imagem enviada por ' + autor, fonte: '', licenca: '', enviada: 1 };
+  },
+  /* imagem própria (sem herdar): a enviada pelo jogador, a registrada, a do acervo */
+  propria(id) { return ITENS_IMG.enviada(id) || ITENS_IMG._reg[id] || ACERVO_ITENS[id] || null; },
+  comImagem: o => !!(ITENS_IMG._reg[o] || ACERVO_ITENS[o]),
   /* parente com imagem própria: a base (arma mágica -> arma comum), depois a mesma família de nome e tipo,
      depois o mesmo tipo e categoria, depois o mesmo tipo */
   parente(id) {
@@ -181,9 +206,9 @@ const ITENS_IMG = {
     const S = (typeof SRD !== 'undefined' && SRD.itens) || {}, it = S[id];
     let p = null;
     if (it) {
-      if (it.base && ACERVO_ITENS[it.base]) p = it.base;
+      if (it.base && ITENS_IMG.comImagem(it.base)) p = it.base;
       else {
-        const com = Object.keys(ACERVO_ITENS).filter(o => o !== id && S[o]);
+        const com = Object.keys(ACERVO_ITENS).concat(Object.keys(ITENS_IMG._reg).filter(o => !ACERVO_ITENS[o])).filter(o => o !== id && S[o]);
         const fam = ITENS_IMG.familia(it.n);
         const mesmoK = com.filter(o => S[o].k === it.k);
         const porFam = fam ? mesmoK.filter(o => ITENS_IMG.familia(S[o].n) === fam) : [];
@@ -196,13 +221,13 @@ const ITENS_IMG = {
     ITENS_IMG._par[id] = p;
     return p;
   },
-  /* { src, credito, fonte, licenca, de? } | null  (de: id do parente, quando a imagem é emprestada) */
+  /* { src, credito, fonte, licenca, de?, enviada? } | null  (de: id do parente, quando a imagem é emprestada) */
   de(id) {
     if (!id) return null;
-    const a = ACERVO_ITENS[id];
+    const a = ITENS_IMG.propria(id);
     if (a) return a;
     const p = ITENS_IMG.parente(id);
-    return p ? Object.assign({ de: p }, ACERVO_ITENS[p]) : null;
+    return p ? Object.assign({ de: p }, ITENS_IMG._reg[p] || ACERVO_ITENS[p]) : null;
   },
   _esc: s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])),
   /* <img class="item-img item-img-<tam>"> (tam: 'p' miniatura de lista, 'm' cartão, 'g' ficha) ou '' */

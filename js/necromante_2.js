@@ -130,7 +130,8 @@ const NEC_UI = {
     const rec = [];
     if (h.nivel >= 6) rec.push(`Passo da Sombra <b>${(h.rec && h.rec.passo) || 0}/1</b>`);
     if (h.nivel >= 10) rec.push(`Cortejo <b>${(h.rec && h.rec.cortejo) || 0}/1</b>`);
-    const mort = h.nivel >= 3 && !previa ? `<div class="chips"><button class="chip${h.necMortalha !== false ? ' sel' : ''}" data-a="nec_mortalha" data-v="${h.id}:1">Mortalha ligada</button><button class="chip${h.necMortalha === false ? ' sel' : ''}" data-a="nec_mortalha" data-v="${h.id}:0">Mortalha desligada</button></div>` : '';
+    const mort = (h.nivel >= 3 && !previa ? `<div class="chips"><button class="chip${h.necMortalha !== false ? ' sel' : ''}" data-a="nec_mortalha" data-v="${h.id}:1">Mortalha ligada</button><button class="chip${h.necMortalha === false ? ' sel' : ''}" data-a="nec_mortalha" data-v="${h.id}:0">Mortalha desligada</button></div>` : '')
+      + (previa ? '' : `<div class="chips"><button class="chip${h.necSozinhas ? '' : ' sel'}" data-a="nec_modo" data-v="${h.id}:0" title="No turno de cada sombra, você escolhe o que ela faz.">Você dá as ordens às sombras</button><button class="chip${h.necSozinhas ? ' sel' : ''}" data-a="nec_modo" data-v="${h.id}:1" title="As sombras agem sozinhas, mais rápido.">Sombras agem sozinhas</button></div>`);
     const emLuta = !!(G && G.combate && !G.combate.fim);
     const itens = lista.map(s => {
       const b = BEST[s.base] || { n: '?' };
@@ -158,6 +159,38 @@ const NEC_UI = {
   },
 
   /* ---------- combate ---------- */
+  /* o painel do turno de uma sombra: os comandos dela, para o jogador dono da necromante */
+  painelSombra(h, m) {
+    const sel = UI.cbSel;
+    const nome = NEC_UI.esc(m ? m.n : 'A sombra');
+    const de = `sombra de ${NEC_UI.esc(h.nome)}`;
+    const jog = h.jogador ? ` <span class="mini">(${NEC_UI.esc(h.jogador)})</span>` : '';
+    if (!m || !NEC.vezValida(m)) {
+      return `<div class="cb-painel nec-vez"><p class="cb-vez">Turno de <b>${nome}</b> (${de})${jog}</p><p class="mini">A sombra saiu da luta antes de agir.</p>
+        <div class="cb-botoes"><button data-a="cb_acao" data-v="fim" data-foco>Seguir</button><button class="sec" data-a="ficha" data-v="${h.id}">Ver a ficha de ${NEC_UI.primeiro(h)}</button></div></div>`;
+    }
+    if (sel) {
+      const n = sel.escolhidos.length;
+      const msg = { inimigo: 'Escolha um inimigo.', aliado: 'Escolha um aliado.', varios_inim: `Escolha até ${sel.max} inimigos (${n}).`, varios_ali: `Escolha até ${sel.max} aliados (${n}).` }[sel.precisa] || '';
+      return `<div class="cb-painel nec-vez"><p class="cb-vez">Turno de <b>${nome}</b> (${de}): ${NEC_UI.esc(sel.rotulo)}. ${msg}</p>
+        <div class="cb-botoes">${String(sel.precisa).startsWith('varios') ? `<button data-a="cb_confirmar" ${n ? '' : 'disabled'}>Confirmar</button>` : ''}<button class="sec" data-a="cb_cancelar">Cancelar</button></div></div>`;
+    }
+    const acoes = CB.acoes(h);
+    const grupos = { atk: 'Atacar', hab: 'Habilidades da sombra', def: 'Defesa', fim: '' };
+    const blocos = Object.entries(grupos).map(([g, n]) => {
+      const xs = acoes.filter(a => a.grupo === g);
+      if (!xs.length) return '';
+      return `<div class="cb-grupo">${n ? `<h4>${n}</h4>` : ''}${xs.map(a => `<button class="${a.id === 'fim' ? 'sec' : ''}" data-a="cb_acao" data-v="${a.id}" title="${NEC_UI.esc(a.desc || '')}">${NEC_UI.esc(a.n)}${a.custo ? `<small>${a.custo}</small>` : ''}</button>`).join('')}</div>`;
+    }).join('');
+    const al = NEC.apontado(h);
+    const info = [NEC_UI.esc(m.sombraDe || ''), `CA ${CB.caDe(m)}`, `PV ${Math.max(0, m.pv)}/${m.pvMax}`];
+    if (al) info.push(`apontada para ${NEC_UI.esc(al.n)}`);
+    for (const a of NEC.semFolego(m)) info.push(`${NEC_UI.esc(a.n)}: sem fôlego`);
+    return `<div class="cb-painel nec-vez"><p class="cb-vez">Turno de <b>${nome}</b> (${de})${jog} <span class="rec on">Ação</span></p>
+      <div class="nec-vez-quem">${NEC_UI.retrato(m.id, 'p')}<span class="mini">${info.join(' · ')}</span></div>
+      <div class="cb-acoes">${blocos}</div>
+      <div class="chips nec-modo"><button class="chip sel" data-a="nec_modo" data-v="${h.id}:0">${NEC_UI.primeiro(h)} dá as ordens</button><button class="chip" data-a="nec_modo" data-v="${h.id}:1">Sombras agem sozinhas</button></div></div>`;
+  },
   menuCombate(h, id) {
     if (!h) return;
     const ops = id === 'nec_chamar'
@@ -170,7 +203,7 @@ const NEC_UI = {
     const b = BEST[base];
     if (!b) return;
     const dona = NEC.necros()[0] || { nivel: 1 };
-    const pvMax = NEC.pvSombra(b);
+    const pvMax = NEC.pvSombra(b, NEC.necros()[0]);
     const m = NEC.fichaCombate(dona, { id: 'x', base, nome: 'Sombra de ' + b.n, pvMax, pv: pvMax, nd: b.nd });
     const atk = m.ac.map(a => `<li><b>${NEC_UI.esc(a.n)}</b> ${a.a !== undefined ? U.sinal(a.a) + ' para acertar' : ''}${a.sv ? `salvaguarda de ${SRD.ab[a.sv]} CD ${a.cd}` : ''}${a.d ? ` · ${a.d} ${SRD.dano[a.t] || ''} (× ${String(Math.round(m.dmgF * 100) / 100).replace('.', ',')})` : ''}${a.rec ? ' · recarga' : ''}</li>`).join('');
     const lista = (t, xs) => (xs && xs.length ? `<p class="mini">${t}: ${xs.map(x => SRD.dano[x] || x).join(', ')}</p>` : '');
@@ -213,6 +246,10 @@ const NEC_UI = {
 .nec-batismo{display:flex;gap:14px;align-items:flex-start}
 .nec-batismo .retrato img{width:96px;height:120px;object-fit:cover;display:block}
 .nec-aviso{font-style:italic;border-left:3px solid var(--trevas,#6b4f8a);padding-left:10px}
+.cb-painel.nec-vez{border-left:3px solid var(--trevas,#6b4f8a);background:linear-gradient(90deg,rgba(107,79,138,.16),transparent 60%)}
+.nec-vez-quem{display:flex;gap:10px;align-items:center;margin:2px 0 6px}
+.nec-vez-quem .retrato img{width:40px;height:50px;object-fit:cover;display:block}
+.nec-modo{margin-top:6px}
 `;
     document.head.appendChild(s);
   }
@@ -230,6 +267,12 @@ const NEC_UI = {
   if (typeof CBUI !== 'undefined') {
     const cbHtml = CBUI.html;
     CBUI.html = function () { NEC_UI.tardio(); return cbHtml.apply(this, arguments); };
+    /* no turno de uma sombra, o painel mostra os comandos dela */
+    const painel = CBUI.painel;
+    CBUI.painel = function (h) {
+      try { if (NEC.vezPendente() && h && CB.st.aguardando === h.id) return NEC_UI.painelSombra(h, NEC.vezSombra()); } catch (e) { console.error(e); }
+      return painel.apply(this, arguments);
+    };
     const acao = CBUI.acao;
     CBUI.acao = function (id) {
       if (id === 'nec_chamar' || id === 'nec_passo') {
@@ -340,6 +383,17 @@ if (typeof ACOES2 !== 'undefined') {
     nec_dispensar(v) { const [hid, sid] = par(v); NEC_UI.abrirDispensar(hid, sid); },
     nec_dispensar_ok(v) { const [hid, sid] = par(v); const h = H.porId(hid); const s = h && NEC.dispensar(h, sid); UI.modais.pop(); if (s) UI.toast(`${s.nome} deita e não anda mais.`); Salvar.gravar(); UI.render(); },
     nec_mortalha(v) { const [hid, q] = par(v); const h = H.porId(hid); if (h) h.necMortalha = q === '1'; UI.render(); },
+    /* "Sombras agem sozinhas" (1) ou o jogador dá as ordens (0); no meio do turno de uma sombra, a IA faz esse turno */
+    nec_modo(v) {
+      const [hid, q] = par(v);
+      const h = H.porId(hid);
+      if (!h) return;
+      if (G && G.combate) CB.st = G.combate;
+      NEC.modo(h, q === '1');
+      UI.cbSel = null;
+      UI.toast(q === '1' ? `As sombras de ${h.nome} agem sozinhas.` : `${h.nome} dá as ordens às sombras.`);
+      UI.render();
+    },
     nec_cb(v) {
       const [k, x] = par(v);
       UI.modais.pop();

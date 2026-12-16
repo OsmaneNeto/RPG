@@ -36,7 +36,8 @@ const U = {
     return { total, dados, texto: `${n}d${f}${b ? U.sinal(b) : ''}` };
   },
   media(expr) { const m = String(expr).match(/^(\d*)d(\d+)([+-]\d+)?$/); if (!m) return +expr || 0; return Math.floor(+(m[1] || 1) * (+m[2] + 1) / 2 + +(m[3] || 0)); },
-  ndNum: nd => (nd.includes('/') ? eval(nd) : +nd), // eslint-disable-line no-eval
+  /* "1/4" -> 0.25 sem eval (a Content-Security-Policy do index.html proíbe eval) */
+  ndNum: nd => { const m = /^\s*(\d+)\s*\/\s*(\d+)\s*$/.exec(String(nd)); return m ? +m[1] / +m[2] : +nd; },
   lista: nomes => nomes.length <= 1 ? (nomes[0] || '') : nomes.slice(0, -1).join(', ') + ' e ' + nomes[nomes.length - 1]
 };
 
@@ -1055,9 +1056,14 @@ function prepararMagias(h, lista) {
   h.magias = lista.slice(0, max);
 }
 
-/* ---------- Salvamento ---------- */
+/* ---------- Salvamento ----------
+   Com o ARMAZEM (js/guarda.js) ativo, os saves moram no IndexedDB (lista, gravar, carregar e apagar delegam para
+   lá; carregar devolve uma Promise). Sem ele (Node, navegador sem IndexedDB), tudo segue no localStorage. */
+const armazemAtivo = () => typeof ARMAZEM !== 'undefined' && ARMAZEM.ativo();
+const IMAGEM_OK = /^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/]+={0,2}$/;
 const Salvar = {
   lista() {
+    if (armazemAtivo()) return ARMAZEM.listaSaves();
     const out = [];
     try {
       for (let i = 0; i < localStorage.length; i++) {
@@ -1072,13 +1078,31 @@ const Salvar = {
   gravar() {
     if (!G) return false;
     G.salvo = Date.now();
-    try { localStorage.setItem(SAVE_PREFIXO + G.id, JSON.stringify(G)); return true; } catch (e) { return false; }
+    if (armazemAtivo()) return ARMAZEM.gravarJogo(G);
+    try { localStorage.setItem(SAVE_PREFIXO + G.id, JSON.stringify(G)); return true; } catch (e) { if (typeof ARMAZEM !== 'undefined') ARMAZEM.avisarFalha(e); return false; }
   },
   carregar(chave) {
+    if (armazemAtivo()) return ARMAZEM.ler(chave).then(json => { try { return Salvar.abrir(JSON.parse(json)); } catch (e) { return false; } }, () => false);
     try { const s = JSON.parse(localStorage.getItem(chave)); return Salvar.abrir(s); } catch (e) { return false; }
+  },
+  /* o mínimo para abrir sem quebrar o jogo nem a tela (save importado, ponto de restauração, cópia da mesa):
+     devolve o motivo da recusa, ou null. A imagem de herói fora do formato seguro é retirada, não recusa o save. */
+  validar(s) {
+    if (!s || typeof s !== 'object' || Array.isArray(s)) return 'não é um save';
+    if (!s.v || !Array.isArray(s.herois) || !s.herois.length || s.herois.length > 60) return 'sem heróis';
+    for (const h of s.herois) {
+      if (!h || typeof h !== 'object' || typeof h.id !== 'string' || h.id.length > 40) return 'herói sem identidade';
+      if (typeof h.nome !== 'string' || h.nome.length > 200) return 'herói sem nome';
+      if (h.imagem != null && !(typeof h.imagem === 'string' && h.imagem.length < 2200000 && IMAGEM_OK.test(h.imagem))) delete h.imagem;
+    }
+    if (s.grupo != null && !Array.isArray(s.grupo)) return 'grupo inválido';
+    if (s.local != null && typeof s.local !== 'string') return 'lugar inválido';
+    if (s.dia != null && typeof s.dia !== 'number') return 'dia inválido';
+    return null;
   },
   abrir(s) {
     if (!s || !s.herois || !s.v) return false;
+    if (Salvar.validar(s)) return false;
     G = s;
     limparLocaisDin();
     G.locaisDin = G.locaisDin || {};
@@ -1107,7 +1131,7 @@ const Salvar = {
     for (const k of Object.keys(C.ASPECTOS)) if (!G.aspectos[k]) G.aspectos[k] = 'vivo';
     return true;
   },
-  apagar(chave) { try { localStorage.removeItem(chave); } catch (e) { /* nada */ } },
+  apagar(chave) { if (armazemAtivo()) { ARMAZEM.apagarJogo(chave); return; } try { localStorage.removeItem(chave); } catch (e) { /* nada */ } },
   exportar() {
     const json = JSON.stringify(G);
     return 'VAELMOR1:' + btoa(unescape(encodeURIComponent(json)));

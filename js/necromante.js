@@ -21,7 +21,17 @@
    - Escalonamento: a Procissão pesa como heróis a mais, pelo peso (ND em campo ÷ teto × 0,1 de herói por nível: 0,1 no 1º, 1 no 10º):
      entra no CB.iniciar como marcadores de meio aliado (o mesmo 0,5 dos aliados de história), no CB.escalar (chefes e grupos
      pequenos) e no GER.orcar (encontros orçados). Só o 0,5 por sombra do motor não segurava: some no arredondamento das
-     quantidades e não chega nos chefes nem nos encontros orçados. */
+     quantidades e não chega nos chefes nem nos encontros orçados.
+   - O turno da sombra: cada sombra tem a própria iniciativa e o próprio turno, mas quem age por ela é o jogador dono da
+     necromante. No turno dela, G.combate.sombraVez guarda o uid da sombra e G.combate.aguardando o id da necromante dona
+     (quem dá a ordem); os comandos saem por CB.acoes/CB.executar como os de um herói: atacar (os ataques dela), usar uma
+     habilidade, Esquivar, Proteger a necromante (se põe na frente do primeiro golpe de inimigo até o próximo turno dela)
+     ou passar. NEC.donoDe(m) devolve o id da dona (para a mesa online: só o jogador dela comanda). Na ficha ou no próprio
+     turno dá para escolher "Sombras agem sozinhas" (h.necSozinhas): aí a IA volta a agir por elas. Se a dona estiver
+     incapacitada, a sombra age sozinha; se cair, a Procissão se recolhe. O Cortejo e o Apontar o Morto valem como antes.
+   - Aprimoramentos (js/aprimoramentos.js): "Mais um espaço na Procissão" (+1 de ND guardado no 3º ou no 6º; +1 sombra em
+     campo no 9º, uma vez), "Sombras mais firmes" (+10% de PV) e "Colheita mais segura" (+2 no teste). Nenhum mexe no
+     TETO, no NUNCA nem nos PROIBIDOS. */
 'use strict';
 
 const NEC = {
@@ -34,6 +44,8 @@ const NEC = {
   PV_F: 0.5,
   DANO_F: 0.75,
   ESCALA: true,
+  /* turno da sombra no comando do jogador (os testes de equilíbrio desligam para medir com a IA) */
+  MANUAL: true,
   SEM_SOMBRA: ['constructo', 'gosma', 'elemental', 'planta'],
   NUNCA: ['aspecto', 'imperador'],
   /* crianças e quase-crianças nunca viram sombra (não aparecem nem como opção) */
@@ -54,8 +66,10 @@ const NEC = {
   eNec: h => !!(h && h.classe === NEC.ID && !h.morto),
   nv: h => U.clamp((h && h.nivel) || 1, 1, 10),
   teto: h => NEC.TETO[NEC.nv(h)],
-  orcamento: h => NEC.ORCAMENTO[NEC.nv(h)],
-  campoMax: h => NEC.CAMPO[NEC.nv(h)],
+  /* aprimoramentos escolhidos (js/aprimoramentos.js): quantas vezes a trilha foi escolhida, ou em que marcos */
+  apr: (h, id, marcos) => (typeof APR !== 'undefined' && h ? APR.n(h, id, marcos) : 0),
+  orcamento: h => NEC.ORCAMENTO[NEC.nv(h)] + NEC.apr(h, 'procissao', [3, 6]),
+  campoMax: h => NEC.CAMPO[NEC.nv(h)] + Math.min(1, NEC.apr(h, 'procissao', [9])),
   guardaMax: h => NEC.campoMax(h) + 2,
   ndNum: nd => U.ndNum(String(nd)),
   ndTxt(v) { const s = { 0.125: '1/8', 0.25: '1/4', 0.5: '1/2' }[v]; return s || String(Math.round(v * 100) / 100).replace('.', ','); },
@@ -66,8 +80,21 @@ const NEC = {
     const perda = U.clamp((NEC.ndNum(nd) - 4) * 0.06, 0, 0.24);
     return { pv: NEC.PV_F - perda / 2, dano: NEC.DANO_F - perda };
   },
-  pvSombra: (b) => Math.max(1, Math.floor(b.pv * NEC.fatores(b.nd).pv)),
-  bonus: h => H.atkMagia(h),
+  /* "Sombras mais firmes": +10% de PV por escolha */
+  pvSombra: (b, h) => Math.max(1, Math.floor(b.pv * NEC.fatores(b.nd).pv * (1 + 0.1 * NEC.apr(h, 'firmes')))),
+  /* "Colheita mais segura": +2 no teste por escolha */
+  bonus: h => H.atkMagia(h) + 2 * NEC.apr(h, 'colheita'),
+  /* depois de "Sombras mais firmes", as sombras já guardadas crescem na mesma proporção */
+  reajustarPV(h) {
+    for (const s of NEC.lista(h)) {
+      const b = BEST[s.base];
+      if (!b) continue;
+      const novo = NEC.pvSombra(b, h);
+      if (novo === s.pvMax) continue;
+      s.pv = s.pv > 0 ? U.clamp(Math.round(s.pv * novo / Math.max(1, s.pvMax)), 1, novo) : 0;
+      s.pvMax = novo;
+    }
+  },
   lista(h) { if (!Array.isArray(h.procissao)) h.procissao = []; return h.procissao; },
   sombra: (h, sid) => (h ? NEC.lista(h).find(s => s.id === sid) : null) || null,
   usado: h => NEC.lista(h).reduce((t, s) => t + NEC.ndNum(s.nd), 0),
@@ -134,7 +161,7 @@ const NEC = {
   },
   novaSombra(h, baseId, nome) {
     const b = BEST[baseId];
-    const pvMax = NEC.pvSombra(b);
+    const pvMax = NEC.pvSombra(b, h);
     return { id: 's' + U.uid(), base: baseId, nome: nome || NEC.sugerirNome(b, h), nd: String(b.nd), tipo: b.tipo, pv: pvMax, pvMax, estado: 'pronta', escolta: false, campo: false, dia: Math.floor((G && G.dia) || 1), onde: (G && G.local) || null, abates: 0 };
   },
   sugerirNome(b, h) {
@@ -347,6 +374,147 @@ const NEC = {
     if (al && !Object.values(st.necMarca).some(o => o.alvo === al.uid)) CB.tira(al, 'apontado');
   },
 
+  /* ---------- o turno da sombra (comandado pelo jogador dono da necromante) ---------- */
+  /* id do herói dono da sombra (para a mesa online saber quem comanda), ou null */
+  donoDe: m => (m && m.necSombra && m.necSombra.dono) || null,
+  manual: h => !!(NEC.MANUAL && h && h.necSozinhas !== true),
+  /* há um turno de sombra esperando o comando? (a sombra pode ter saído de campo: aí o comando é só seguir) */
+  vezPendente: () => !!(CB.st && !CB.st.fim && CB.st.sombraVez),
+  /* a sombra cujo turno espera o comando agora (ou null) */
+  vezSombra() {
+    const st = CB.st;
+    if (!st || st.fim || !st.sombraVez) return null;
+    return st.npc.find(x => x.uid === st.sombraVez) || null;
+  },
+  /* a vez anotada ainda vale? (a sombra de pé, em campo, e a dona de pé) */
+  vezValida(m) {
+    const h = m && H.porId(NEC.donoDe(m));
+    return !!(m && m.pv > 0 && h && !h.morto && !h.caiuMorto && h.pv > 0 && CB.st.npc.includes(m));
+  },
+  /* chamado pelo CB.esperaComando no começo do turno da sombra: se a dona comanda, o turno espera a interface */
+  esperar(m) {
+    const st = CB.st;
+    const h = H.porId(NEC.donoDe(m));
+    if (!st || !h || !NEC.manual(h) || h.morto || h.caiuMorto || h.pv <= 0 || CB.incap(h) || !CB.inimAtivos().length) return false;
+    st.sombraVez = m.uid;
+    st.aguardando = h.id;
+    return true;
+  },
+  /* o inimigo apontado pela dona (Apontar o Morto), se ainda estiver na luta */
+  apontado(h) {
+    const st = CB.st;
+    const mk = st && st.necMarca && h && st.necMarca[h.id];
+    const al = mk && st.inim.find(x => x.uid === mk.alvo);
+    return al && CB.depe(al) && !CB.tem(al, 'banido') && !CB.tem(al, 'expulso') ? al : null;
+  },
+  /* a rotina de ataque da sombra (a mesma que a IA usa) */
+  rotina(m) {
+    if (m.multi && m.multi.length) return m.multi.filter(n => m.ac.some(a => a.n === n));
+    const a = m.ac.find(x => !x.rec && !x.cura) || m.ac[0];
+    return a ? [a.n] : [];
+  },
+  textoAtaque(a) {
+    if (!a) return '';
+    const partes = [];
+    if (a.a !== undefined) partes.push(`${U.sinal(a.a)} para acertar`);
+    if (a.sv) partes.push(`salvaguarda de ${SRD.ab[a.sv]} CD ${a.cd}${a.alvos > 1 ? `, até ${a.alvos >= 99 ? 'todos os' : a.alvos} alvos` : ''}`);
+    if (a.d) partes.push(`${a.d} ${SRD.dano[a.t] || ''}`.trim());
+    if (a.c) partes.push(SRD.cond[a.c[0]] ? SRD.cond[a.c[0]].n.toLowerCase() : a.c[0]);
+    return partes.join(', ');
+  },
+  /* os comandos do turno da sombra (mesmo formato de CB.acoes) */
+  acoesSombra(h, m) {
+    const st = CB.st, t = st && st.turno;
+    if (!t || !h || st.aguardando !== h.id || !NEC.vezValida(m)) return [];
+    const out = [];
+    const al = NEC.apontado(h);
+    const mira = al ? `Vai em ${al.n}, com vantagem (Apontar o Morto).` : '';
+    const rot = NEC.rotina(m);
+    if (rot.length && CB.inimAtivos().length) {
+      const cont = {};
+      rot.forEach(n => { cont[n] = (cont[n] || 0) + 1; });
+      const nomes = Object.entries(cont).map(([n, q]) => (q > 1 ? `${n} ×${q}` : n)).join(' + ');
+      const desc = Object.keys(cont).map(n => `${n}: ${NEC.textoAtaque(m.ac.find(a => a.n === n))}`).join(' · ');
+      out.push({ id: 'atacar', n: `Atacar: ${nomes}`, custo: 'ação', alvo: al ? undefined : 'inimigo', grupo: 'atk', desc: [mira, desc].filter(Boolean).join(' ') });
+      /* sem rotina de vários ataques: os outros ataques comuns também ficam à mão (o arco do esqueleto, por exemplo) */
+      if (!(m.multi && m.multi.length)) {
+        m.ac.forEach((a, i) => {
+          if (a.n === rot[0] || a.rec || a.cura || a.inv || a.sv || a.auto || a.a === undefined) return;
+          out.push({ id: `som_atk:${i}`, n: `Atacar com ${a.n}`, custo: 'ação', alvo: al ? undefined : 'inimigo', grupo: 'atk', desc: [mira, NEC.textoAtaque(a)].filter(Boolean).join(' ') });
+        });
+      }
+      /* habilidades: recargas prontas, salvaguardas e golpes certeiros fora da rotina */
+      m.ac.forEach((a, i) => {
+        if (rot.includes(a.n) || a.cura || a.inv || !(a.rec || a.sv || a.auto)) return;
+        if (a.rec && !m.rec[a.n]) return;
+        const alvo = a.auto && !al ? 'inimigo' : undefined;
+        out.push({ id: `som_hab:${i}`, n: a.n, custo: 'ação', alvo, grupo: 'hab', desc: [a.auto ? mira : '', NEC.textoAtaque(a), a.rec ? 'depois precisa recuperar o fôlego' : ''].filter(Boolean).join('. ') });
+      });
+    }
+    out.push({ id: 'esquivar', n: 'Esquivar', custo: 'ação', grupo: 'def', desc: 'Ataques contra a sombra têm desvantagem até o próximo turno dela.' });
+    out.push({ id: 'som_proteger', n: `Proteger ${String(h.nome || '').split(' ')[0]}`, custo: 'ação', grupo: 'def', desc: `Fica na frente de ${h.nome} até o próximo turno dela: o primeiro golpe de inimigo que acertar ${h.nome} cai nesta sombra, inteiro, com os efeitos.` });
+    out.push({ id: 'fim', n: 'Passar', custo: '', grupo: 'fim', desc: 'A sombra espera e não faz nada neste turno.' });
+    return out;
+  },
+  /* habilidades em recarga (só para mostrar no painel) */
+  semFolego: m => m.ac.filter(a => a.rec && !a.cura && !a.inv && !m.rec[a.n]),
+  executarSombra(h, m, a) {
+    const st = CB.st;
+    if (!NEC.vezValida(m)) { NEC.fimSombra(m); return; }
+    const id = String((a && a.id) || '');
+    if (!NEC.acoesSombra(h, m).some(x => x.id === id)) return;
+    const al = NEC.apontado(h);
+    const alvo = al ? al.uid : (a.alvo || (Array.isArray(a.alvos) && a.alvos[0]) || null);
+    const golpe = at => {
+      NEC._alvo = alvo ? { m: m.uid, alvo } : null;
+      try { CB.usarAtaqueMonstro(m, at); } finally { NEC._alvo = null; }
+    };
+    if (id === 'atacar') {
+      for (const n of NEC.rotina(m)) {
+        if (st.fim || !CB.inimigosDe(m).length) break;
+        golpe(m.ac.find(x => x.n === n) || m.ac[0]);
+      }
+    } else if (id.startsWith('som_atk:') || id.startsWith('som_hab:')) {
+      const at = m.ac[+id.split(':')[1]];
+      if (at) { if (at.rec) m.rec[at.n] = false; golpe(at); }
+    } else if (id === 'esquivar') {
+      CB.addCond(m, 'esquivando', 1);
+      CB.log(`${m.n} se encolhe rente ao chão e só esquiva.`);
+    } else if (id === 'som_proteger') {
+      CB.addCond(m, 'protegendo', 2);
+      CB.log(`${m.n} se põe na frente de ${h.nome}.`, 'bom');
+    } else CB.log(`${m.n} espera, imóvel atrás de ${h.nome}.`);
+    NEC.fimSombra(m);
+  },
+  /* fim do turno da sombra: o mesmo caminho do turno da IA (recarga, efeitos de fim de turno, próximo) */
+  fimSombra(m) {
+    const st = CB.st;
+    st.sombraVez = null;
+    st.aguardando = null;
+    if (st.fim) return;
+    if (m && m.pv > 0) CB.recarregar(m);
+    if (m && CB.vivo(m)) CB.fimDeTurnoEfeitos(m);
+    CB.proximo();
+  },
+  /* "Sombras agem sozinhas" no meio do turno: a IA faz o turno que estava esperando */
+  agirSozinha(m) {
+    const st = CB.st;
+    st.sombraVez = null;
+    st.aguardando = null;
+    if (st.fim) return;
+    if (NEC.vezValida(m)) CB.turnoIA(m);
+    if (st.fim) return;
+    if (m && CB.vivo(m)) CB.fimDeTurnoEfeitos(m);
+    CB.proximo();
+  },
+  /* liga ou desliga o comando manual da Procissão de uma necromante */
+  modo(h, sozinhas) {
+    if (!h) return;
+    h.necSozinhas = !!sozinhas;
+    const m = NEC.vezSombra();
+    if (sozinhas && m && NEC.donoDe(m) === h.id) NEC.agirSozinha(m);
+  },
+
   /* ---------- ações de combate da necromante ---------- */
   executar(h, a, t) {
     const st = CB.st;
@@ -436,7 +604,7 @@ const NEC = {
       h.necCinza = +h.necCinza || 0;
       const vistos = new Set();
       h.procissao = NEC.lista(h).filter(s => s && typeof s === 'object' && s.base && BEST[s.base] && !vistos.has(s.id) && vistos.add(s.id)).map(s => {
-        const pvMax = Math.max(1, +s.pvMax || NEC.pvSombra(BEST[s.base]));
+        const pvMax = Math.max(1, +s.pvMax || NEC.pvSombra(BEST[s.base], h));
         const emLuta = !!(st && !st.fim && (st.npc || []).some(m => m.necSombra && m.necSombra.sid === s.id && m.pv > 0));
         const pv = s.pv === undefined || s.pv === null ? pvMax : U.clamp(+s.pv || 0, 0, pvMax);
         return Object.assign({ abates: 0, dia: 1, onde: null }, s, {
@@ -451,6 +619,7 @@ const NEC = {
 
 /* ---------- a classe ---------- */
 SRD.cond.apontado = { n: 'Apontado', d: 'Uma necromante apontou este alvo: as sombras dela atacam só ele, com vantagem.' };
+SRD.cond.protegendo = { n: 'Protegendo', d: 'Na frente da necromante até o próximo turno da sombra: o primeiro golpe de inimigo que a acertar cai nesta sombra.', bom: 1 };
 SRD.classes[NEC.ID] = {
   n: 'Necromante', dv: 8, prim: 'int', sv: ['con', 'int'], arm: ['leve'], armas: ['simples'],
   nPer: 2, per: ['arcanismo', 'furtividade', 'historia', 'intimidacao', 'intuicao', 'investigacao', 'medicina', 'religiao'],
@@ -460,7 +629,7 @@ SRD.classes[NEC.ID] = {
   carac: {
     1: [['Conjuração', 'Magias de necromante com Inteligência: truques desde o 1º nível, magias conhecidas e espaços de meia conjuração a partir do 2º.'],
       ['Colher a Sombra', 'Depois de vencer uma luta, tenta prender a sombra de um inimigo derrotado: d20 + INT + proficiência contra CD 10 + 1,5 × ND, com vantagem se você ou uma sombra sua o derrubou. Uma tentativa por corpo; se falhar, o corpo vira cinza. O ND máximo sobe com o nível (1/4 no 1º, 8 no 10º). Chefes, Aspectos, Imperadores, invocados e o que nunca foi carne (constructos, gosmas, elementais e plantas) não deixam sombra. Cada colheita custa trevas, e colher gente custa mais.'],
-      ['A Procissão', 'Você guarda sombras até um orçamento de ND (1/2 no 1º, 14 no 10º) e leva para a luta uma delas (duas no 5º, três no 9º), com o ND somado até o seu teto. A sombra tem metade dos PV de quem foi e bate com três quartos da força (as maiores perdem mais: de ND 5 para cima, um pouco a cada ponto; uma de ND 8 fica com 38% dos PV e 51% da força), entra na luta sem fôlego para os poderes de recarga (sopros e afins), é morta-viva e vulnerável a radiante, e curas comuns fecham só metade nela. A Procissão também atrai mais inimigos, como qualquer aliado. Caída, volta no descanso longo; morta por luz radiante, se desfaz de vez. Se você cair, a Procissão se recolhe.'],
+      ['A Procissão', 'Você guarda sombras até um orçamento de ND (1/2 no 1º, 14 no 10º) e leva para a luta uma delas (duas no 5º, três no 9º), com o ND somado até o seu teto. A sombra tem metade dos PV de quem foi e bate com três quartos da força (as maiores perdem mais: de ND 5 para cima, um pouco a cada ponto; uma de ND 8 fica com 38% dos PV e 51% da força), entra na luta sem fôlego para os poderes de recarga (sopros e afins), é morta-viva e vulnerável a radiante, e curas comuns fecham só metade nela. A Procissão também atrai mais inimigos, como qualquer aliado. Caída, volta no descanso longo; morta por luz radiante, se desfaz de vez. Se você cair, a Procissão se recolhe. Cada sombra tem iniciativa e turno próprios, e quem dá a ordem é você: atacar, usar uma habilidade dela, esquivar, proteger você ou esperar. Se preferir rapidez, deixe na ficha que as sombras ajam sozinhas.'],
       ['Chamar a Sombra', 'Ação: traz para a luta uma sombra pronta que caiba em campo.']],
     2: [['Apontar o Morto', 'Ação bônus: escolha um inimigo. Até o seu próximo turno, suas sombras atacam só ele, e com vantagem.']],
     3: [['Mortalha', 'Uma vez por rodada, quando um inimigo fere você, uma sombra em campo se põe na frente e recebe o golpe no seu lugar (o golpe inteiro daquele inimigo nesta vez, com os efeitos). O que passar dos PV dela chega em você. Dá para desligar na ficha.']],
@@ -541,10 +710,20 @@ if (typeof RECARGA_CURTA !== 'undefined' && !RECARGA_CURTA.includes('passo')) RE
     const st = CB.st;
     NEC._mort = null;
     try {
+      if (st) st.sombraVez = null;
       if (st && NEC._plano && !st.necInj) { st.necInj = 1; NEC.injetar(st, NEC._plano); }
       if (st && st.necMarca && !st.fim) { const ref = st.ordem[st.idx]; if (ref && ref.k === 'h' && st.necMarca[ref.id]) NEC.limparMarca(st, ref.id); }
+      /* "Proteger" dura até o próximo turno da própria sombra */
+      if (st && !st.fim) { const ref = st.ordem[st.idx]; const e = ref && ref.k === 'm' ? CB.porRef(ref) : null; if (e && e.necSombra) CB.tira(e, 'protegendo'); }
     } catch (e) { console.error(e); }
     return iniciarTurno.apply(this, arguments);
+  };
+
+  /* o turno da sombra espera o comando do jogador dono da necromante */
+  const espera = CB.esperaComando;
+  CB.esperaComando = function (e) {
+    try { if (e && e.necSombra && NEC.esperar(e)) return true; } catch (err) { console.error(err); }
+    return espera.apply(this, arguments);
   };
 
   /* sem a dona de pé, a sombra não age (e sai de campo) */
@@ -560,6 +739,11 @@ if (typeof RECARGA_CURTA !== 'undefined' && !RECARGA_CURTA.includes('passo')) RE
   /* Apontar o Morto: as sombras vão no alvo apontado, com vantagem */
   const escolherAlvo = CB.escolherAlvo;
   CB.escolherAlvo = function (m) {
+    /* o alvo que o jogador escolheu no turno da sombra (se caiu no meio da rotina, a sombra segue sozinha) */
+    if (m && m.necSombra && CB.st && NEC._alvo && NEC._alvo.m === m.uid) {
+      const al = CB.st.inim.find(x => x.uid === NEC._alvo.alvo);
+      if (al && al.pv > 0 && CB.depe(al) && !CB.tem(al, 'banido')) return al;
+    }
     if (m && m.necSombra && CB.st && CB.st.necMarca) {
       const mk = CB.st.necMarca[m.necSombra.dono];
       const al = mk && CB.st.inim.find(x => x.uid === mk.alvo);
@@ -579,18 +763,26 @@ if (typeof RECARGA_CURTA !== 'undefined' && !RECARGA_CURTA.includes('passo')) RE
   CB.dano = function (alvo, valor, tipo, op) {
     op = op || {};
     const st = CB.st;
-    if (st && alvo && valor > 0 && CB.eHeroi(alvo) && alvo.classe === NEC.ID && alvo.nivel >= 3 && alvo.pv > 0 && alvo.necMortalha !== false
+    if (st && alvo && valor > 0 && CB.eHeroi(alvo) && alvo.classe === NEC.ID && alvo.pv > 0
       && !op._necMortalha && op.fonte && !CB.eHeroi(op.fonte) && op.fonte.lado === 'inim') {
       st.necMort = st.necMort || {};
       const marca = st.necMort[alvo.id];
-      const mesma = marca && marca.r === st.rodada && NEC._mort && NEC._mort.alvo === alvo.id && NEC._mort.fonte === op.fonte.uid;
-      let guarda = null;
+      /* o resto do mesmo golpe (o mesmo inimigo, no mesmo turno) vai para a mesma sombra */
+      const mesma = !!(NEC._mort && NEC._mort.alvo === alvo.id && NEC._mort.fonte === op.fonte.uid);
+      let guarda = null, porque = '';
       if (mesma) guarda = NEC.emCampo(alvo).find(m => m.uid === NEC._mort.guarda) || null;
-      else if (!marca || marca.r !== st.rodada) guarda = NEC.emCampo(alvo).filter(m => !CB.incap(m)).sort((a, b) => b.pv - a.pv)[0] || null;
+      if (!guarda) {
+        /* a sombra que recebeu a ordem de proteger vem primeiro (uma vez, em qualquer nível) */
+        const prot = NEC.emCampo(alvo).find(m => CB.tem(m, 'protegendo') && !CB.incap(m));
+        if (prot) { guarda = prot; porque = 'protegendo'; CB.tira(prot, 'protegendo'); }
+        else if (alvo.nivel >= 3 && alvo.necMortalha !== false && !mesma && (!marca || marca.r !== st.rodada)) {
+          guarda = NEC.emCampo(alvo).filter(m => !CB.incap(m)).sort((a, b) => b.pv - a.pv)[0] || null;
+          if (guarda) { porque = 'Mortalha'; st.necMort[alvo.id] = { r: st.rodada, f: op.fonte.uid }; }
+        }
+      }
       if (guarda) {
-        st.necMort[alvo.id] = { r: st.rodada, f: op.fonte.uid };
         NEC._mort = { alvo: alvo.id, fonte: op.fonte.uid, guarda: guarda.uid };
-        if (!mesma) CB.log(`${guarda.n} se põe na frente de ${alvo.nome} (Mortalha).`, 'bom');
+        if (porque) CB.log(`${guarda.n} se põe na frente de ${alvo.nome} (${porque === 'Mortalha' ? 'Mortalha' : 'por ordem dela'}).`, 'bom');
         const pvAntes = guarda.pv;
         const ap = CB.dano(guarda, valor, tipo, Object.assign({}, op, { _necMortalha: 1 }));
         let resto = 0;
@@ -644,6 +836,13 @@ if (typeof RECARGA_CURTA !== 'undefined' && !RECARGA_CURTA.includes('passo')) RE
   /* ações da necromante no painel de combate */
   const acoes = CB.acoes;
   CB.acoes = function (h) {
+    /* no turno de uma sombra, quem aguarda é a dona, e os comandos são os da sombra */
+    if (NEC.vezPendente()) {
+      if (!h || CB.st.aguardando !== h.id) return [];
+      const m = NEC.vezSombra();
+      if (m && NEC.vezValida(m)) return NEC.acoesSombra(h, m);
+      return [{ id: 'fim', n: 'Seguir', custo: '', grupo: 'fim', desc: 'A sombra saiu da luta antes de agir.' }];
+    }
     const out = acoes.apply(this, arguments);
     try {
       const st = CB.st, t = st && st.turno;
@@ -665,6 +864,13 @@ if (typeof RECARGA_CURTA !== 'undefined' && !RECARGA_CURTA.includes('passo')) RE
   };
   const executar = CB.executar;
   CB.executar = function (h, a) {
+    if (NEC.vezPendente()) {
+      if (!h || CB.st.aguardando !== h.id) return undefined;
+      const m = NEC.vezSombra();
+      if (m && NEC.vezValida(m)) NEC.executarSombra(h, m, a || {});
+      else NEC.fimSombra(m);
+      return undefined;
+    }
     if (a && typeof a.id === 'string' && a.id.startsWith('nec_')) {
       const st = CB.st, t = st && st.turno;
       if (!t || st.aguardando !== (h && h.id) || st.fim) return undefined;
